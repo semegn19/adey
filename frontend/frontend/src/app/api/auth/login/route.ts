@@ -24,8 +24,8 @@ export async function POST(request: NextRequest) {
     const clientIp = clientRateLimitIp(request);
     const identifier = input.method === "email" ? input.email : input.phoneNumber;
     if (
-      !consumeAuthLimit(`bff:login:ip:${clientIp}`, 20, 60_000) ||
-      !consumeAuthLimit(`bff:login:id:${identifier.toLowerCase()}`, 10, 60_000)
+      !(await consumeAuthLimit(`bff:login:ip:${clientIp}`, 20, 60_000)) ||
+      !(await consumeAuthLimit(`bff:login:id:${identifier.toLowerCase()}`, 10, 60_000))
     ) {
       throw new AuthError("try_later", 429);
     }

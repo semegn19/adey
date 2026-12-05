@@ -20,7 +20,7 @@ export async function POST(request: NextRequest) {
     if (current) {
       if (!current.session.user.email?.endsWith("@preview.invalid") || previewEnabled()) {
         try {
-          communityMutate(current.session.user.id, { type: "stopSharing" }, randomUUID());
+          (await communityMutate(current.session.user.id, { type: "stopSharing" }, randomUUID()));
         } catch {
           // Best-effort transitional cleanup
         }
@@ -38,9 +38,9 @@ export async function POST(request: NextRequest) {
             // Always clear local BFF session even if backend token was already revoked
           }
         }
-        deleteBffSession(current.bff.id);
+        (await deleteBffSession(current.bff.id));
       } else {
-        authDatabase().prepare("DELETE FROM auth_sessions WHERE id=?").run(current.id);
+        (await authDatabase().prepare("DELETE FROM auth_sessions WHERE id=?").run(current.id));
       }
     }
     return clearSessionCookie(noStore(new NextResponse(null, { status: 204 })));

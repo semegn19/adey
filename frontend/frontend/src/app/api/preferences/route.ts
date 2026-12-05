@@ -71,19 +71,19 @@ export async function PATCH(request: NextRequest) {
       );
       language = (data.preferred_lang as SupportedLanguage) || language;
       camouflageEnabled = data.camouflage_enabled;
-      updateBffSessionMeta(bff.id, {
+      (await updateBffSessionMeta(bff.id, {
         preferredLang: language,
         camouflageEnabled,
-      });
+      }));
     } else if (current?.bff) {
       if (parsed.data.language) language = parsed.data.language;
       if (parsed.data.camouflageEnabled !== undefined) {
         camouflageEnabled = parsed.data.camouflageEnabled;
       }
-      updateBffSessionMeta(current.bff.id, {
+      (await updateBffSessionMeta(current.bff.id, {
         preferredLang: language,
         camouflageEnabled,
-      });
+      }));
     } else if (parsed.data.language) {
       language = parsed.data.language;
     }

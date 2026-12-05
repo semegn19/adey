@@ -1,5 +1,7 @@
 # Adey frontend
 
+> **PostgreSQL storage update:** The current frontend uses shared PostgreSQL for sessions, rate limits, feature state, and community data. Start with the [Vercel and PostgreSQL setup guide](docs/VERCEL.md). Run `npm run db:migrate` before starting the app. The SQLite descriptions below document the earlier prototype and no longer describe the current storage implementation.
+
 A mobile-first Next.js frontend for Adey, with public pages and email/phone account authentication.
 
 Run `npm install` and `npm run dev` in this directory, then open http://localhost:3000.

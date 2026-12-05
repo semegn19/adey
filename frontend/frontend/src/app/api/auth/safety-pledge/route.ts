@@ -20,7 +20,7 @@ export async function POST(request: NextRequest) {
     if (bff.subject_type !== "user") {
       throw new AuthError("registered_account_required", 403);
     }
-    updateBffSessionMeta(bff.id, { safetyPledgeAcceptedAt: data.accepted_at });
+    (await updateBffSessionMeta(bff.id, { safetyPledgeAcceptedAt: data.accepted_at }));
     return privateResponse(data, 200);
   } catch (error) {
     return authFailure(error);

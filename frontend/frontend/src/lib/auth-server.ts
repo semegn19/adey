@@ -1,4 +1,5 @@
 import "server-only";
+import { logServerFailure } from "./server-diagnostics";
 import { randomUUID } from "node:crypto";
 import { SignJWT, jwtVerify, errors } from "jose";
 import { NextRequest, NextResponse } from "next/server";
@@ -32,7 +33,9 @@ const ISSUER = "adey-auth",
   AUDIENCE = "adey-web";
 
 export const sessionCookieName = () =>
-  process.env.NODE_ENV === "production" ? "__Host-adey_session" : "adey_session";
+  process.env.NODE_ENV === "production"
+    ? "__Host-adey_session"
+    : "adey_session";
 
 const cookieOptions = () => ({
   httpOnly: true,
@@ -102,7 +105,9 @@ export function clientRateLimitIp(request: NextRequest): string {
   return realIp || "loopback";
 }
 
-export function forwardReauthHeaders(request: NextRequest): Record<string, string> {
+export function forwardReauthHeaders(
+  request: NextRequest,
+): Record<string, string> {
   const headers: Record<string, string> = {};
   const stepUp = request.headers.get("x-step-up-token")?.trim();
   if (stepUp) headers["X-Step-Up-Token"] = stepUp;
@@ -146,7 +151,10 @@ export async function readCredentials(
   request: NextRequest,
   registering = false,
 ): Promise<SignUpRequest> {
-  if (request.headers.get("content-type")?.split(";")[0].trim() !== "application/json") {
+  if (
+    request.headers.get("content-type")?.split(";")[0].trim() !==
+    "application/json"
+  ) {
     throw new AuthError("json_required", 415);
   }
   let value: unknown;
@@ -172,7 +180,10 @@ export async function readCredentials(
     data.password.length > 128 ||
     data.password.length < (registering ? 12 : 1)
   ) {
-    throw new AuthError(registering ? "invalid_registration" : "invalid_request", 400);
+    throw new AuthError(
+      registering ? "invalid_registration" : "invalid_request",
+      400,
+    );
   }
   let credentials: SignInRequest;
   if (data.method === "email" && typeof data.email === "string") {
@@ -192,59 +203,60 @@ export async function readCredentials(
   }
   if (
     data.displayName !== undefined &&
-    (typeof data.displayName !== "string" || data.displayName.trim().length > 80)
+    (typeof data.displayName !== "string" ||
+      data.displayName.trim().length > 80)
   ) {
     throw new AuthError("invalid_registration", 400);
   }
   return {
     ...credentials,
-    ...(typeof data.displayName === "string" ? { displayName: data.displayName.trim() } : {}),
+    ...(typeof data.displayName === "string"
+      ? { displayName: data.displayName.trim() }
+      : {}),
   };
 }
-
-const refreshLocks = new Map<string, Promise<BffSessionRow | null>>();
 
 async function refreshBffSessionRow(
   row: BffSessionRow,
   ipHeaders: Record<string, string> = {},
 ): Promise<BffSessionRow | null> {
   if (row.subject_type !== "user" || !row.refresh_token_enc) return row;
-  const inflight = refreshLocks.get(row.id);
-  if (inflight) return inflight;
-
-  const task = (async (): Promise<BffSessionRow | null> => {
+  // An advisory lock coordinates rotation across Vercel function instances.
+  return authDatabase().transaction(async () => {
+    const latest = await getBffSession(row.id, row.user_id);
+    if (!latest) return null;
+    if (latest.access_token_enc !== row.access_token_enc) return latest;
     try {
-      const rawRefresh = decryptSecret(row.refresh_token_enc!);
-      const rotated = await backendFetch<BackendTokenPairResponse>("auth/refresh", {
-        method: "POST",
-        body: { refresh_token: rawRefresh },
-        headers: ipHeaders,
-      });
-      const nextAccessEnc = encryptSecret(rotated.access_token);
-      const nextRefreshEnc = encryptSecret(rotated.refresh_token);
-      const nextAccessExpiresAt = Date.now() + rotated.expires_in * 1000;
-      const nextRolesJson = JSON.stringify(rotated.roles);
-      updateBffSessionTokens(
-        row.id,
-        nextAccessEnc,
-        nextRefreshEnc,
-        nextAccessExpiresAt,
-        nextRolesJson,
+      const rawRefresh = decryptSecret(latest.refresh_token_enc!);
+      const rotated = await backendFetch<BackendTokenPairResponse>(
+        "auth/refresh",
+        {
+          method: "POST",
+          body: { refresh_token: rawRefresh },
+          headers: ipHeaders,
+        },
       );
-      return getBffSession(row.id, row.user_id) ?? null;
+      await updateBffSessionTokens(
+        row.id,
+        encryptSecret(rotated.access_token),
+        encryptSecret(rotated.refresh_token),
+        Date.now() + rotated.expires_in * 1000,
+        JSON.stringify(rotated.roles),
+      );
+      return (await getBffSession(row.id, row.user_id)) ?? null;
     } catch (error) {
-      if (error instanceof BackendError && (error.status === 401 || error.status === 403)) {
-        deleteBffSession(row.id);
+      if (
+        error instanceof BackendError &&
+        (error.status === 401 || error.status === 403)
+      ) {
+        await deleteBffSession(row.id);
         return null;
       }
-      return row;
-    } finally {
-      refreshLocks.delete(row.id);
+      // A network failure does not revoke a valid session. Storage failures propagate.
+      if (error instanceof BackendError) return latest;
+      throw error;
     }
-  })();
-
-  refreshLocks.set(row.id, task);
-  return task;
+  }, `bff-refresh:${row.id}`);
 }
 
 export async function authenticatedSession(
@@ -275,11 +287,16 @@ export async function authenticatedSession(
     return null;
   }
 
-  let bff = getBffSession(payload.jti, payload.sub);
+  let bff = await getBffSession(payload.jti, payload.sub);
   if (bff) {
     if (bff.expires_at !== payload.exp * 1000) return null;
-    if (bff.subject_type === "user" && Date.now() >= bff.access_expires_at - 60_000) {
-      bff = (await refreshBffSessionRow(bff, forwardIpHeaders(request))) ?? undefined;
+    if (
+      bff.subject_type === "user" &&
+      Date.now() >= bff.access_expires_at - 60_000
+    ) {
+      bff =
+        (await refreshBffSessionRow(bff, forwardIpHeaders(request))) ??
+        undefined;
       if (!bff) return null;
     }
     return {
@@ -289,18 +306,27 @@ export async function authenticatedSession(
     };
   }
 
-  // Transitional fallback for preview/legacy SQLite rows if present
-  const row = authDatabase()
+  // Preview sessions use the same shared store in a separate preview schema.
+  const row = (await authDatabase()
     .prepare(
       `SELECT a.*, s.expires_at FROM auth_sessions s JOIN accounts a ON a.id=s.user_id
        WHERE s.id=? AND s.user_id=? AND s.expires_at>?`,
     )
-    .get(payload.jti, payload.sub, Date.now()) as (AccountRow & { expires_at: number }) | undefined;
+    .get(payload.jti, payload.sub, Date.now())) as
+    | (AccountRow & { expires_at: number })
+    | undefined;
   if (!row || row.expires_at !== payload.exp * 1000) return null;
-  return { id: payload.jti, session: { user: publicUser(row), expiresAt: row.expires_at } };
+  return {
+    id: payload.jti,
+    session: { user: publicUser(row), expiresAt: row.expires_at },
+  };
 }
 
-async function signSessionCookieJwt(userId: string, sessionId: string, ttlSeconds: number) {
+async function signSessionCookieJwt(
+  userId: string,
+  sessionId: string,
+  ttlSeconds: number,
+) {
   const now = Math.floor(Date.now() / 1000);
   const expires = now + ttlSeconds;
   const jwt = await new SignJWT({})
@@ -323,7 +349,7 @@ export async function createUserBffSessionResponse(
 ): Promise<NextResponse<AuthSession>> {
   const old = await authenticatedSession(request);
   if (old?.bff) {
-    deleteBffSession(old.bff.id);
+    await deleteBffSession(old.bff.id);
   }
   const sessionId = randomUUID();
   const { jwt, expiresMs } = await signSessionCookieJwt(
@@ -350,7 +376,7 @@ export async function createUserBffSessionResponse(
     access_expires_at: Date.now() + tokens.expires_in * 1000,
     expires_at: expiresMs,
   };
-  saveBffSession(row);
+  await saveBffSession(row);
   const response = privateResponse<AuthSession>(
     { user: bffSessionToAuthUser(row), expiresAt: expiresMs },
     options.status ?? 200,
@@ -376,11 +402,15 @@ export async function createGuestBffSessionResponse(
 ): Promise<NextResponse<AuthSession>> {
   const old = await authenticatedSession(request);
   if (old?.bff) {
-    deleteBffSession(old.bff.id);
+    await deleteBffSession(old.bff.id);
   }
   const sessionId = randomUUID();
   const ttl = Math.min(GUEST_SESSION_SECONDS, Math.max(60, guest.expires_in));
-  const { jwt, expiresMs } = await signSessionCookieJwt(guest.guest_id, sessionId, ttl);
+  const { jwt, expiresMs } = await signSessionCookieJwt(
+    guest.guest_id,
+    sessionId,
+    ttl,
+  );
   const row: BffSessionRow = {
     id: sessionId,
     subject_type: "guest",
@@ -400,7 +430,7 @@ export async function createGuestBffSessionResponse(
     access_expires_at: expiresMs,
     expires_at: expiresMs,
   };
-  saveBffSession(row);
+  await saveBffSession(row);
   const response = privateResponse<AuthSession>(
     { user: bffSessionToAuthUser(row), expiresAt: expiresMs },
     status,
@@ -439,19 +469,13 @@ export async function sessionResponse(
     .sign(signingKey());
   const old = await authenticatedSession(request);
   const db = authDatabase();
-  db.exec("BEGIN IMMEDIATE");
-  try {
-    if (old) db.prepare("DELETE FROM auth_sessions WHERE id=?").run(old.id);
-    db.prepare("INSERT INTO auth_sessions(id,user_id,expires_at) VALUES(?,?,?)").run(
-      id,
-      account.id,
-      expires * 1000,
-    );
-    db.exec("COMMIT");
-  } catch (error) {
-    db.exec("ROLLBACK");
-    throw error;
-  }
+  await db.transaction(async () => {
+    if (old)
+      await db.prepare("DELETE FROM auth_sessions WHERE id=?").run(old.id);
+    await db
+      .prepare("INSERT INTO auth_sessions(id,user_id,expires_at) VALUES(?,?,?)")
+      .run(id, account.id, expires * 1000);
+  });
   const response = privateResponse<AuthSession>(
     { user: publicUser(account), expiresAt: expires * 1000 },
     status,
@@ -603,18 +627,29 @@ export function resolveRequestLang(
   return "en";
 }
 
-export async function readJsonBody(request: NextRequest, maxBytes = 16_384): Promise<unknown> {
-  if (request.headers.get("content-type")?.split(";")[0].trim() !== "application/json") {
+export async function readJsonBody(
+  request: NextRequest,
+  maxBytes = 16_384,
+): Promise<unknown> {
+  if (
+    request.headers.get("content-type")?.split(";")[0].trim() !==
+    "application/json"
+  ) {
     throw new AuthError("json_required", 415);
   }
   try {
-    return JSON.parse(new TextDecoder().decode(await readBoundedBody(request, maxBytes)));
+    return JSON.parse(
+      new TextDecoder().decode(await readBoundedBody(request, maxBytes)),
+    );
   } catch {
     throw new AuthError("invalid_request", 400);
   }
 }
 
 export function authFailure(error: unknown): NextResponse {
+  if (!(error instanceof AuthError) && !(error instanceof BackendError)) {
+    logServerFailure("storage_or_auth", error);
+  }
   if (error instanceof BackendError) {
     const code = error.status === 429 ? "try_later" : error.code;
     const response = privateResponse(

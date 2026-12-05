@@ -23,7 +23,7 @@ export async function POST(request: NextRequest) {
   try {
     assertSameOrigin(request);
     const clientIp = clientRateLimitIp(request);
-    if (!consumeAuthLimit(`bff:pwdreset-confirm:ip:${clientIp}`, 10, 60_000)) {
+    if (!(await consumeAuthLimit(`bff:pwdreset-confirm:ip:${clientIp}`, 10, 60_000))) {
       throw new AuthError("try_later", 429);
     }
 

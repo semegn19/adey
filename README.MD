@@ -24,7 +24,7 @@ Feature modules implement application workflows; external notification, identity
 ```text
 Browser
   └─ Next.js UI and same-origin /api routes              :3000
-       ├─ Local SQLite session / legacy feature storage
+       ├─ PostgreSQL session / legacy feature storage
        └─ FastAPI /api/v1                               :8000
             ├─ PostgreSQL 16 + pgvector                 :5433 (host)
             ├─ Redis (optional shared rate limiting)    :6379
@@ -32,13 +32,13 @@ Browser
             └─ Optional Gemini and Telegram services
 ```
 
-Next.js acts as a backend for frontend (BFF): current registration and login routes call FastAPI, then keep encrypted backend tokens in a server-side SQLite session store. The browser uses an HttpOnly session cookie. Some earlier local feature/community stores remain in the frontend alongside the newer FastAPI-backed routes.
+Next.js acts as a backend for frontend (BFF): current registration and login routes call FastAPI, then keep encrypted backend tokens in a server-side PostgreSQL session store. The browser uses an HttpOnly session cookie. Frontend session, rate-limit, and legacy feature/community tables live in a private PostgreSQL schema alongside the newer FastAPI-backed routes.
 
 | Layer | Technology |
 | --- | --- |
 | Web application | Next.js 16, React 19, TypeScript, Tailwind CSS 4, Leaflet |
 | API | Python 3.12+, FastAPI, Pydantic, SQLAlchemy async, Alembic |
-| Data | PostgreSQL 16, pgvector, SQLite for frontend sessions |
+| Data | PostgreSQL 16, pgvector, private schema for frontend sessions |
 | Supporting services | Redis 7, optional S3-compatible storage / MinIO |
 | Assistant | fastembed multilingual embeddings, Gemini, PostgreSQL hybrid retrieval |
 | Tests | pytest, Node.js test runner, browser automation scripts |
@@ -117,12 +117,15 @@ In another terminal, from the repository root:
 cd frontend/frontend
 cp .env.example .env.local
 npm ci
+npm run db:migrate
 npm run dev
 ```
 
+Set `DATABASE_URL` in `.env.local` before running the migration. Use a stable `ADEY_AUTH_SECRET` on every instance sharing the database. See the [Vercel deployment guide](frontend/frontend/docs/VERCEL.md) for hosted configuration.
+
 Open <http://localhost:3000>. Use `/signup` to create an account and `/signin` to sign in. The default `BACKEND_API_URL=http://127.0.0.1:8000/api/v1` connects Next.js to the API; normal account flows require the backend to be running.
 
-For local UI review, `npm run preview` enables the separate development preview store. Preview mode is disabled in production and does not replace the backend needed by connected workflows.
+For local UI review, `NODE_ENV=development ADEY_UI_PREVIEW=true npm run db:migrate` initializes a separate preview schema, and `npm run preview` enables it. Preview mode is disabled in production and does not replace the backend needed by connected workflows.
 
 ### Configuration reference
 
@@ -136,7 +139,7 @@ For local UI review, `npm run preview` enables the separate development preview 
 | `backend/.env` | `RATE_LIMIT_BACKEND`, `REDIS_URL` | Selects and configures shared Redis rate limiting |
 | `backend/.env` | `STORAGE_BACKEND`, `S3_*`, `KMS_PROVIDER` | Selects local or object storage and key management |
 | `frontend/frontend/.env.local` | `BACKEND_API_URL` | Server-only FastAPI base URL |
-| `frontend/frontend/.env.local` | `ADEY_AUTH_DATA_DIR` | Persistent frontend SQLite/session directory; defaults to `.adey-auth` |
+| `frontend/frontend/.env.local` | `DATABASE_URL`, `ADEY_DATABASE_SCHEMA` | Shared PostgreSQL frontend storage; defaults to the private `adey_web` schema |
 | `frontend/frontend/.env.local` | `ADEY_AUTH_SECRET`, `ADEY_APP_ORIGIN` | Production session secret and public HTTPS origin |
 
 See the [backend environment example](backend/.env.example), [backend settings](backend/app/core/config.py), and [frontend environment example](frontend/frontend/.env.example) for defaults. Environment files and local session data are ignored by Git. Keep secrets out of `NEXT_PUBLIC_*` variables.
@@ -196,7 +199,7 @@ Read each integration test's setup requirements before running it; these tests c
 
 ## Deployment notes and current limits
 
-The frontend requires a Node.js server and durable private storage for its SQLite session database. It cannot run as a static GitHub Pages site. Set a stable 64-character hexadecimal `ADEY_AUTH_SECRET` (generate with `openssl rand -hex 32`) and `ADEY_APP_ORIGIN` before running `npm start` against a production build.
+The frontend requires a Node.js runtime and a shared PostgreSQL connection. It supports Vercel Functions after running the frontend database migration. It cannot run as a static GitHub Pages site. Set a stable 64-character hexadecimal `ADEY_AUTH_SECRET` (generate with `openssl rand -hex 32`) and `ADEY_APP_ORIGIN` before running `npm start` against a production build.
 
 Backend production settings enforce stronger secrets, S3 storage, persistent key configuration, Redis rate limiting, and an enabled retention worker. Review [config.py](backend/app/core/config.py) and the [WAF deployment notes](backend/infra/waf/README.md) when configuring a deployment. The included Compose configuration is for local development; migrations must be run explicitly.
 

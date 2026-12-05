@@ -18,7 +18,7 @@ export async function GET(request: NextRequest) {
   try {
     const current = await authenticatedSession(request);
     if (!current) throw new AuthError("sign_in_required", 401);
-    return privateResponse(getFeatures(current.session.user.id));
+    return privateResponse((await getFeatures(current.session.user.id)));
   } catch (e) {
     return authFailure(e);
   }
@@ -28,7 +28,7 @@ export async function POST(request: NextRequest) {
     assertSameOrigin(request);
     const current = await authenticatedSession(request);
     if (!current) throw new AuthError("sign_in_required", 401);
-    if (!consumeAuthLimit(`features:${current.session.user.id}`, 120, 60_000))
+    if (!(await consumeAuthLimit(`features:${current.session.user.id}`, 120, 60_000)))
       throw new AuthError("try_later", 429);
     if (
       request.headers.get("content-type")?.split(";")[0] !== "application/json"
@@ -46,10 +46,10 @@ export async function POST(request: NextRequest) {
     if (!parsed.success) throw new AuthError("invalid_request", 400);
     const { command, version, requestId } = parsed.data;
     if ((!current.session.user.email?.endsWith("@preview.invalid") || previewEnabled()) && (command.type === "stopSharing" || command.type === "clearData" || (command.type === "permission" && ["sharing", "location"].includes(command.key) && !command.enabled))) {
-      communityMutate(current.session.user.id, { type: "stopSharing" }, randomUUID());
+      (await communityMutate(current.session.user.id, { type: "stopSharing" }, randomUUID()));
     }
     return privateResponse(
-      updateFeatures(current.session.user.id, command, version, requestId),
+      (await updateFeatures(current.session.user.id, command, version, requestId)),
     );
   } catch (e) {
     return authFailure(

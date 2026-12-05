@@ -24,7 +24,7 @@ export async function POST(request: NextRequest) {
           backendSessionFetch(request, "auth/quick-lock", { method: "POST" }),
         ]);
       }
-      deleteBffSession(current.bff.id);
+      (await deleteBffSession(current.bff.id));
     }
     return clearSessionCookie(noStore(new NextResponse(null, { status: 204 })));
   } catch (error) {

@@ -1,4 +1,5 @@
 import "server-only";
+import { logServerFailure } from "./server-diagnostics";
 
 export class BackendError extends Error {
   constructor(
@@ -147,6 +148,7 @@ export async function backendFetch<T>(
     return data as T;
   } catch (error) {
     if (error instanceof BackendError) throw error;
+    logServerFailure("backend_fetch", error);
     throw new BackendError("unavailable", 503);
   } finally {
     clearTimeout(timer);
@@ -204,6 +206,7 @@ export async function backendRawFetch(
     return { status: response.status, bytes: buf, contentType, json };
   } catch (error) {
     if (error instanceof BackendError) throw error;
+    logServerFailure("backend_fetch", error);
     throw new BackendError("unavailable", 503);
   } finally {
     clearTimeout(timer);

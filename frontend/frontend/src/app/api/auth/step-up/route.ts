@@ -24,7 +24,7 @@ export async function POST(request: NextRequest) {
     if (!current || current.session.user.isGuest) {
       throw new AuthError("sign_in_required", 401);
     }
-    if (!consumeAuthLimit(`bff:stepup:${current.session.user.id}`, 10, 60_000)) {
+    if (!(await consumeAuthLimit(`bff:stepup:${current.session.user.id}`, 10, 60_000))) {
       throw new AuthError("try_later", 429);
     }
 

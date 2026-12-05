@@ -112,7 +112,7 @@ export async function GET(request: NextRequest) {
   try {
     const current = await authenticatedSession(request);
     if (!current) throw new AuthError("sign_in_required", 401);
-    if (!consumeAuthLimit(`places:${current.session.user.id}`, 20, 60000))
+    if (!(await consumeAuthLimit(`places:${current.session.user.id}`, 20, 60000)))
       throw new AuthError("try_later", 429);
     const parsed = querySchema.safeParse(
       Object.fromEntries(request.nextUrl.searchParams),

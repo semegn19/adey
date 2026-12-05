@@ -21,18 +21,15 @@ export async function POST(request: NextRequest) {
     assertSameOrigin(request);
     const current = await authenticatedSession(request);
     if (current) return privateResponse(current.session);
-    if (!consumeAuthLimit("preview:global", 60, 900_000))
+    if (!(await consumeAuthLimit("preview:global", 60, 900_000)))
       throw new AuthError("try_later", 429);
     const db = authDatabase();
     // Preview identities have no usable credentials and expire with their demo data.
-    db.exec(
-      "CREATE TABLE IF NOT EXISTS preview_accounts(user_id TEXT PRIMARY KEY REFERENCES accounts(id) ON DELETE CASCADE, expires_at INTEGER NOT NULL)",
-    );
-    const expired = db
+    const expired = (await db
       .prepare("SELECT user_id FROM preview_accounts WHERE expires_at<=?")
-      .all(Date.now()) as { user_id: string }[];
+      .all(Date.now())) as { user_id: string }[];
     for (const row of expired)
-      db.prepare("DELETE FROM accounts WHERE id=?").run(row.user_id);
+      (await db.prepare("DELETE FROM accounts WHERE id=?").run(row.user_id));
     const id = randomUUID();
     const account: AccountRow = {
       id,
@@ -42,7 +39,7 @@ export async function POST(request: NextRequest) {
       password_hash: randomBytes(64).toString("hex"),
       password_salt: randomBytes(16).toString("hex"),
     };
-    db.prepare(
+    (await db.prepare(
       "INSERT INTO accounts(id,email,phone_number,display_name,password_hash,password_salt,created_at) VALUES(?,?,?,?,?,?,?)",
     ).run(
       id,
@@ -52,10 +49,10 @@ export async function POST(request: NextRequest) {
       account.password_hash,
       account.password_salt,
       Date.now(),
-    );
-    db.prepare(
+    ));
+    (await db.prepare(
       "INSERT INTO preview_accounts(user_id,expires_at) VALUES(?,?)",
-    ).run(id, Date.now() + 86400000);
+    ).run(id, Date.now() + 86400000));
     return await sessionResponse(account, request, 201);
   } catch (error) {
     return authFailure(error);

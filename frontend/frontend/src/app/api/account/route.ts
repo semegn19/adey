@@ -11,7 +11,7 @@ import {
   privateResponse,
   readJsonBody,
 } from "@/lib/auth-server";
-import { authDatabase, deleteBffSession } from "@/lib/auth-store";
+import { deleteFrontendAccount } from "@/lib/auth-store";
 import type { AccountProfileSnapshot, UserDataExportPayload } from "@/types/phase5";
 
 const updateProfileSchema = z
@@ -108,11 +108,7 @@ export async function DELETE(request: NextRequest) {
       headers: reauthHeaders,
     });
 
-    if (current?.bff) {
-      deleteBffSession(current.bff.id);
-    } else if (current) {
-      authDatabase().prepare("DELETE FROM auth_sessions WHERE id=?").run(current.id);
-    }
+    if (current) await deleteFrontendAccount(current.session.user.id);
     return clearSessionCookie(privateResponse({ deleted: true }));
   } catch (error) {
     return authFailure(error);

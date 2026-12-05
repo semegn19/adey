@@ -34,7 +34,7 @@ export async function POST(request: NextRequest) {
     const input = await readCredentials(request, true);
     const ipHeaders = forwardIpHeaders(request);
     const clientIp = clientRateLimitIp(request);
-    if (!consumeAuthLimit(`bff:register:ip:${clientIp}`, 20, 60_000)) {
+    if (!(await consumeAuthLimit(`bff:register:ip:${clientIp}`, 20, 60_000))) {
       throw new AuthError("try_later", 429);
     }
     const preferredLang = request.cookies.get("adey_language")?.value;

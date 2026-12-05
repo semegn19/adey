@@ -29,11 +29,11 @@ async function handle(request: NextRequest, mutate: boolean) {
       throw new AuthError("sign_in_required", 401);
     const user = current.session.user.id;
     if (
-      !consumeAuthLimit(
+      !(await consumeAuthLimit(
         `community:${mutate ? "write" : "read"}:${user}`,
         mutate ? 90 : 180,
         60000,
-      )
+      ))
     )
       throw new AuthError("try_later", 429);
     const query = querySchema.safeParse(
@@ -56,9 +56,9 @@ async function handle(request: NextRequest, mutate: boolean) {
       }
       const body = communityEnvelopeSchema.safeParse(raw);
       if (!body.success) throw new AuthError("invalid_request", 400);
-      communityMutate(user, body.data.command, body.data.requestId);
+      (await communityMutate(user, body.data.command, body.data.requestId));
     }
-    return privateResponse(communitySnapshot(user, query.data));
+    return privateResponse((await communitySnapshot(user, query.data)));
   } catch (error) {
     return authFailure(error);
   }

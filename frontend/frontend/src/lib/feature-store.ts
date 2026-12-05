@@ -19,27 +19,7 @@ import {
 } from "./feature-model";
 
 type Stored = { state: FeatureState; receipts: string[] };
-function database() {
-  const db = authDatabase();
-  db.exec(
-    `CREATE TABLE IF NOT EXISTS feature_workspaces(user_id TEXT PRIMARY KEY, payload TEXT NOT NULL, expires_at INTEGER NOT NULL);`,
-  );
-  const existing = db
-    .prepare(
-      "SELECT sql FROM sqlite_master WHERE type='table' AND name='feature_workspaces'",
-    )
-    .get() as { sql?: string } | undefined;
-  if (existing?.sql && /REFERENCES\s+accounts/i.test(existing.sql)) {
-    db.exec(`
-      CREATE TABLE feature_workspaces_new(user_id TEXT PRIMARY KEY, payload TEXT NOT NULL, expires_at INTEGER NOT NULL);
-      INSERT INTO feature_workspaces_new(user_id, payload, expires_at)
-        SELECT user_id, payload, expires_at FROM feature_workspaces;
-      DROP TABLE feature_workspaces;
-      ALTER TABLE feature_workspaces_new RENAME TO feature_workspaces;
-    `);
-  }
-  return db;
-}
+const database = authDatabase;
 function key(userId: string) {
   return createHmac("sha256", signingKey())
     .update(`adey-demo-features-v1:${userId}`)
@@ -75,35 +55,33 @@ function decode(userId: string, payload: string): Stored {
     receipts: data.receipts,
   };
 }
-function read(userId: string): Stored {
+async function read(userId: string): Promise<Stored> {
   const db = database();
-  db.prepare("DELETE FROM feature_workspaces WHERE expires_at<=?").run(
-    Date.now(),
-  );
-  const row = db
+  await db
+    .prepare("DELETE FROM feature_workspaces WHERE expires_at<=?")
+    .run(Date.now());
+  const row = (await db
     .prepare("SELECT payload FROM feature_workspaces WHERE user_id=?")
-    .get(userId) as { payload: string } | undefined;
+    .get(userId)) as { payload: string } | undefined;
   const value = row
     ? decode(userId, row.payload)
     : { state: initialFeatures(), receipts: [] };
   value.state = expireActivities(value.state);
   return value;
 }
-export function getFeatures(userId: string) {
-  return read(userId).state;
+export async function getFeatures(userId: string) {
+  return (await read(userId)).state;
 }
-export function updateFeatures(
+export async function updateFeatures(
   userId: string,
   command: FeatureCommand,
   version: number,
   requestId: string,
-): FeatureState {
+): Promise<FeatureState> {
   const db = database();
-  db.exec("BEGIN IMMEDIATE");
-  try {
-    const value = read(userId);
+  return db.transaction(async () => {
+    const value = await read(userId);
     if (value.receipts.includes(requestId)) {
-      db.exec("COMMIT");
       return value.state;
     }
     if (value.state.version !== version) throw new FeatureError("changed", 409);
@@ -114,13 +92,11 @@ export function updateFeatures(
     const payload = encode(userId, value);
     if (Buffer.byteLength(payload) > 1_000_000)
       throw new FeatureError("demo_limit_reached", 413);
-    db.prepare(
-      "INSERT INTO feature_workspaces(user_id,payload,expires_at) VALUES(?,?,?) ON CONFLICT(user_id) DO UPDATE SET payload=excluded.payload,expires_at=excluded.expires_at",
-    ).run(userId, payload, value.state.expiresAt);
-    db.exec("COMMIT");
+    await db
+      .prepare(
+        "INSERT INTO feature_workspaces(user_id,payload,expires_at) VALUES(?,?,?) ON CONFLICT(user_id) DO UPDATE SET payload=excluded.payload,expires_at=excluded.expires_at",
+      )
+      .run(userId, payload, value.state.expiresAt);
     return value.state;
-  } catch (error) {
-    db.exec("ROLLBACK");
-    throw error;
-  }
+  }, `features:${userId}`);
 }
