@@ -13,7 +13,7 @@ import {
   signUpSchema,
 } from "@/lib/auth-validation";
 import type { OrgTypeOption } from "@/types/phase5";
-import { Button } from "../ui/button";
+import { Button, ButtonLink } from "../ui/button";
 import { Input } from "../ui/input";
 import { PasswordInput } from "../ui/password-input";
 import { Alert } from "../ui/alert";
@@ -500,6 +500,9 @@ export function AuthForm({ mode }: { mode: "signin" | "signup" }) {
       </Button>
       <span className="sr-only" role="status">{pending ? tr("Please wait while we complete your request.") : ""}</span>
     </form>
+    <ButtonLink href="/dashboard" variant="secondary" className="button-full auth-guest-access">
+      {tr("Continue without signing in")}
+    </ButtonLink>
     {!signingUp && (
       <section className="demo-quick-signin" aria-label={tr("Quick demo sign-in")}>
         <span className="demo-quick-title">{tr("Quick demo sign-in (seeded showcase)")}</span>

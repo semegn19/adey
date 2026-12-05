@@ -129,6 +129,7 @@ h2 { font-size: 34px; }
 .alert > svg { margin-top: 2px; }
 .account-note { display: flex; align-items: start; gap: 10px; margin: 7px 0 24px; font-size: 12px; color: var(--muted); }
 .account-note svg { margin-top: 2px; width: 16px; }
+.auth-guest-access { margin-top: 14px; }
 .auth-switch { text-align: center; margin-top: 22px; font-size: 13px; }
 .auth-switch a { display: inline-block; padding: 4px 8px; border-radius: 8px; font-weight: 650; color: #793d55; text-decoration: underline; text-underline-offset: 4px; transition: background-color .16s ease, color .16s ease; }
 .auth-switch a:hover { background: #f5ecee; color: #563044; }
