@@ -6,10 +6,10 @@ import { once } from "node:events";
 import { execFile } from "node:child_process";
 import { promisify } from "node:util";
 import nextEnv from "@next/env";
+import pg from "pg";
 import { NextRequest } from "next/server";
 import {
   database,
-  databasePool,
   databaseConfig,
   databaseSchema,
   parameterize,
@@ -167,6 +167,7 @@ async function newUser() {
 }
 
 before(async () => {
+  console.info(`Isolated PostgreSQL test schema: ${schema}`);
   await migrateDatabase();
   await migrateDatabase(); // idempotent and safe on existing schema
   backend.listen(0, "127.0.0.1");
@@ -176,9 +177,20 @@ before(async () => {
 after(async () => {
   backend.closeAllConnections();
   await new Promise((resolve) => backend.close(resolve));
-  // schema was generated above, never taken from environment or user input.
-  await databasePool().query(`DROP SCHEMA IF EXISTS "${schema}" CASCADE`);
   await closeDatabase();
+  // A fresh connection can clean up even if a tested runtime pool timed out.
+  const cleanup = new pg.Client({
+    ...databaseConfig(),
+    connectionTimeoutMillis: 60_000,
+    query_timeout: 60_000,
+  });
+  try {
+    await cleanup.connect();
+    // schema was generated above, never taken from environment or user input.
+    await cleanup.query(`DROP SCHEMA IF EXISTS "${schema}" CASCADE`);
+  } finally {
+    await cleanup.end();
+  }
 });
 
 test("PostgreSQL sessions support signup, login, restart persistence, logout and quick lock without writable disk", async () => {
