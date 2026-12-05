@@ -1,0 +1,1 @@
+"""Digital incident diary module."""
