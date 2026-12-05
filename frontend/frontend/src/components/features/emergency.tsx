@@ -74,43 +74,19 @@ function getFastBrowserCoords(timeoutMs = 2500): Promise<{ lat: number; lng: num
   });
 }
 
-interface RecognitionLike {
-  lang: string;
-  continuous: boolean;
-  interimResults: boolean;
-  onresult: ((event: SpeechRecognitionEventLike) => void) | null;
-  onerror: ((event?: { error?: string }) => void) | null;
-  onend: (() => void) | null;
-  start(): void;
-  stop(): void;
-  abort?: () => void;
-}
-interface SpeechRecognitionEventLike {
-  resultIndex?: number;
-  results: ArrayLike<ArrayLike<{ transcript: string }>>;
-}
-type SpeechRecognitionCtor = new () => RecognitionLike;
-
-const SPEECH_LOCALE_MAP: Record<string, string> = {
-  en: "en-US",
-  am: "am-ET",
-  so: "so-SO",
-  om: "en-US",
-  ti: "am-ET",
-};
-
-function normalizePhrase(input: string): string {
-  return input.trim().toLowerCase().replace(/\s+/gu, " ");
-}
-
-function speechCtor(): SpeechRecognitionCtor | undefined {
-  if (typeof window === "undefined") return undefined;
-  const w = window as unknown as {
-    SpeechRecognition?: SpeechRecognitionCtor;
-    webkitSpeechRecognition?: SpeechRecognitionCtor;
-  };
-  return w.SpeechRecognition ?? w.webkitSpeechRecognition;
-}
+import {
+  DEFAULT_DURESS_PHRASE,
+  DEFAULT_SOS_PHRASE,
+  SPEECH_LOCALE_MAP,
+  checkMicrophoneReady,
+  normalizeVoicePhrase,
+  recognitionEventMatches,
+  speechCtor,
+  startWakeAudioSampler,
+  verifyWakePhraseAudio,
+  type MicStatus,
+  type WakeAudioSampler,
+} from "@/lib/voice-guard";
 
 const DIARY_CATEGORIES = [
   "physical",

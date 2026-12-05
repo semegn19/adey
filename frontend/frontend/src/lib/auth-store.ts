@@ -44,8 +44,10 @@ export interface BffSessionRow {
 
 // All preview accounts and feature/community data stay outside the normal store.
 const dataDirectory = () => {
-  const base = resolve(process.env.ADEY_AUTH_DATA_DIR || ".adey-auth");
-  return previewEnabled() ? resolve(base, "ui-preview") : base;
+  const base = resolve(
+    /*turbopackIgnore: true*/ process.env.ADEY_AUTH_DATA_DIR || ".adey-auth",
+  );
+  return previewEnabled() ? resolve(/*turbopackIgnore: true*/ base, "ui-preview") : base;
 };
 
 /** Production must supply a stable secret and persistent disk/shared database. */
