@@ -14,6 +14,7 @@ export const passwordResetConfirmSchema = z.object({
 }).refine(data => data.newPassword === data.confirmPassword, { message: "Your passwords don’t match.", path: ["confirmPassword"] });
 export function authErrorMessage(code: string): string {
   switch (code) {
+    case "backend_unavailable": return "We couldn’t reach the server yet. Check your connection, then try again.";
     case "invalid_credentials": return "We couldn’t sign you in. Check your email or phone number and password, then try again.";
     case "registration_unavailable": return "We couldn’t create an account with those details. If you already have an account, try signing in.";
     case "reauth_required": return "Please enter your current password to confirm this sensitive action.";

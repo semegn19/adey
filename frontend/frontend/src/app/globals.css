@@ -130,6 +130,11 @@ h2 { font-size: 34px; }
 .account-note { display: flex; align-items: start; gap: 10px; margin: 7px 0 24px; font-size: 12px; color: var(--muted); }
 .account-note svg { margin-top: 2px; width: 16px; }
 .auth-guest-access { margin-top: 14px; }
+.backend-wakeup-notice { position: fixed; top: 88px; right: 16px; z-index: 80; width: min(360px, calc(100vw - 32px)); padding: 20px; border: 1px solid #d7c3cb; border-radius: 18px; background: #fffdfb; color: #493040; box-shadow: 0 12px 36px #49304026; overflow-wrap: anywhere; }
+.backend-wakeup-notice h2 { display: flex; align-items: center; gap: 10px; margin: 0 0 10px; font-size: 18px; }
+.backend-wakeup-notice .spinner { flex-shrink: 0; }
+.backend-wakeup-notice p { margin: 0; font-size: 14px; line-height: 1.65; }
+.backend-wakeup-notice .button { margin-top: 14px; }
 .auth-switch { text-align: center; margin-top: 22px; font-size: 13px; }
 .auth-switch a { display: inline-block; padding: 4px 8px; border-radius: 8px; font-weight: 650; color: #793d55; text-decoration: underline; text-underline-offset: 4px; transition: background-color .16s ease, color .16s ease; }
 .auth-switch a:hover { background: #f5ecee; color: #563044; }

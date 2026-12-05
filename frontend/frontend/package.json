@@ -9,6 +9,7 @@
     "lint": "eslint",
     "test:auth": "node --test tests/auth-session.test.mjs",
     "test:ui": "node --experimental-strip-types --test tests/auth-validation.test.mjs",
+    "test:startup": "node --conditions=react-server --import tsx --test tests/backend-readiness.test.mjs tests/backend-status.test.mjs tests/client-startup.test.mjs",
     "test:features": "node --test tests/features-api.test.mjs",
     "preview": "node scripts/preview.mjs",
     "docs:contracts": "node --experimental-strip-types scripts/export-contracts.mjs",

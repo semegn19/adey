@@ -103,6 +103,7 @@ import type {
   SupportStatus,
 } from "../types/api";
 import { env, validateApiBaseUrl, validateApiTimeout } from "./env";
+import { backendReadiness, BackendReadinessError } from "./backend-readiness";
 
 export class ApiError extends Error {
   constructor(
@@ -576,6 +577,18 @@ export function createApiClient(options: ApiClientOptions = {}) {
     options.fetch ??
     ((...args: Parameters<typeof fetch>) => globalThis.fetch(...args));
 
+  async function waitForBackend(path: string, signal?: AbortSignal) {
+    // Logout/quick-lock must not be queued behind server startup. The support
+    // prototype is a separate service and does not depend on the FastAPI backend.
+    if (typeof window === "undefined" || path.startsWith("proxy/") ||
+        path === "auth/logout" || path === "auth/quick-lock") return;
+    try {
+      await backendReadiness.ensure(signal);
+    } catch (error) {
+      throw new ApiError(error instanceof BackendReadinessError ? error.code : "backend_unavailable");
+    }
+  }
+
   async function request<T>(
     path: string,
     decode: Decoder<T>,
@@ -599,6 +612,10 @@ export function createApiClient(options: ApiClientOptions = {}) {
     } else if (baseUrl.startsWith("/")) {
       throw new ApiError("absolute_api_url_required_on_server");
     }
+    if (init.signal?.aborted) throw new ApiError("aborted");
+    // Startup gets its own bounded wait, before the actual request timeout starts.
+    // Only the health probe is retried; application requests are sent once.
+    await waitForBackend(path, init.signal);
     if (init.signal?.aborted) throw new ApiError("aborted");
     const controller = new AbortController();
     const abort = () => controller.abort();
@@ -637,6 +654,7 @@ export function createApiClient(options: ApiClientOptions = {}) {
         }
       }
       if (!response.ok) {
+        if ([502, 503, 504].includes(response.status)) backendReadiness.invalidate();
         const code =
           object(data) &&
           typeof data.error === "string" &&
@@ -771,6 +789,7 @@ export function createApiClient(options: ApiClientOptions = {}) {
       startGuest(preferredLang?: string, options: ApiRequestOptions = {}) {
         return request("auth/guest", session, {
           ...options,
+          timeoutMs: 60_000,
           method: "POST",
           body: preferredLang ? { preferred_lang: preferredLang } : {},
         });
@@ -795,6 +814,7 @@ export function createApiClient(options: ApiClientOptions = {}) {
         } else throw new ApiError("invalid_sign_in_method");
         return request("auth/login", session, {
           ...options,
+          timeoutMs: options.timeoutMs ?? 60_000,
           method: "POST",
           body,
         });
@@ -805,12 +825,13 @@ export function createApiClient(options: ApiClientOptions = {}) {
       ): Promise<AuthSession> {
         return request("auth/register", session, {
           ...options,
+          timeoutMs: options.timeoutMs ?? 60_000,
           method: "POST",
           body: input,
         });
       },
       getSession(options: ApiRequestOptions = {}) {
-        return request("auth/me", nullableSession, options);
+        return request("auth/me", nullableSession, { ...options, timeoutMs: 45_000 });
       },
       signOut(options: ApiRequestOptions = {}) {
         return request("auth/logout", empty, { ...options, method: "POST" });
@@ -1124,6 +1145,8 @@ export function createApiClient(options: ApiClientOptions = {}) {
             throw new ApiError("cross_origin_not_allowed");
           }
         }
+        await waitForBackend("ask/voice", options.signal);
+        if (options.signal?.aborted) throw new ApiError("aborted");
         const formData = new FormData();
         formData.append("audio", input.audio, input.filename || "voice.webm");
         if (input.conversation_id) formData.append("conversation_id", input.conversation_id);

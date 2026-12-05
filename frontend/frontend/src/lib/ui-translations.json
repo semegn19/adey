@@ -1,4 +1,28 @@
 {
+  "Getting Adey ready": [
+    "አደይን በማዘጋጀት ላይ",
+    "Adey qopheessaa jirra",
+    "ንኣደይ ነዳሉ ኣለና",
+    "Adey ayaa la diyaarinayaa"
+  ],
+  "Connection delayed": [
+    "ግንኙነቱ ዘግይቷል",
+    "Walqunnamtiin tureera",
+    "ርክብ ደንጒዩ",
+    "Xiriirku wuu daahay"
+  ],
+  "The server may be waking up. This can take about a minute. Please keep this page open; we’ll continue automatically.": [
+    "አገልጋዩ እየተነሳ ሊሆን ይችላል። ይህ አንድ ደቂቃ ያህል ሊወስድ ይችላል። እባክዎ ይህን ገጽ ክፍት ያድርጉት፤ በራስ-ሰር እንቀጥላለን።",
+    "Sarvariin ka’aa jiraachuu danda’a. Kun gara daqiiqaa tokkoo fudhachuu danda’a. Maaloo fuula kana banaa kaa’i; ofumaan itti fufna.",
+    "እቲ ሰርቨር ይጅምር ይህሉ ይኸውን። እዚ ኣስታት ሓደ ደቒቕ ክወስድ ይኽእል። በጃኹም ነዚ ገጽ ክፉት ግደፍዎ፤ ብኣውቶማቲክ ክንቅጽል ኢና።",
+    "Seerfarku waxaa laga yaabaa inuu soo kacayo. Tani waxay qaadan kartaa qiyaastii hal daqiiqo. Fadlan boggan furnaan ha ahaado; si toos ah ayaan u sii wadaynaa."
+  ],
+  "We couldn’t reach the server yet. Check your connection, then try again.": [
+    "እስካሁን ከአገልጋዩ ጋር መገናኘት አልቻልንም። ግንኙነትዎን ያረጋግጡ፣ ከዚያ እንደገና ይሞክሩ።",
+    "Hanga ammaatti sarvarichaan wal qunnamuu hin dandeenye. Walqunnamtii kee mirkaneessi, achiis irra deebi’ii yaali.",
+    "ገና ምስ ሰርቨር ክንራኸብ ኣይከኣልናን። ርክብኩም ኣረጋግጹ፣ ድሕሪኡ ደጊምኩም ፈትኑ።",
+    "Weli ma aanan gaarin seerfarka. Hubi xiriirkaaga, dabadeed isku day mar kale."
+  ],
   "Continue without signing in": [
     "መለያ ሳይገቡ ይቀጥሉ",
     "Osoo hin seenin itti fufi",

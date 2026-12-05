@@ -61,6 +61,19 @@ Do not use `ADEY_AUTH_DATA_DIR=/tmp` as a session-storage workaround.
 
 ## Verify the deployment
 
+The browser checks `/api/backend-status` before sending backend requests. That
+route probes FastAPI's `/health` without using the frontend database. During a
+cold start, the browser shares one retry loop across pending requests and shows a
+translated connection notice after 1.5 seconds. It waits up to two minutes, then
+offers a connection retry. Each Vercel health probe is limited to eight seconds.
+Ready results are reused for one minute; there is no background keep-alive job.
+
+Application requests are sent once after readiness succeeds. Only health checks
+are retried, so login, registration, and other writes cannot be duplicated by the
+startup logic. Sign-out and quick-lock bypass the wait. A frontend PostgreSQL
+connection error remains a separate configuration issue; backend startup cannot
+repair it. Run `npm run test:startup` to verify this behavior locally.
+
 1. Open `https://adey-qzfz.onrender.com/health` and confirm the database is connected.
 2. Open `https://adey-eta.vercel.app/api/resources` and confirm it returns JSON data.
 3. Register a test account, sign out, sign in, and reload a protected page.
