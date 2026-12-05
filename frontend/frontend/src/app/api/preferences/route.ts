@@ -69,7 +69,7 @@ export async function PATCH(request: NextRequest) {
           },
         },
       );
-      language = (data.preferred_lang as SupportedLanguage) || language;
+      language = parsed.data.language ?? resolveRequestLang(request, data.preferred_lang);
       camouflageEnabled = data.camouflage_enabled;
       (await updateBffSessionMeta(bff.id, {
         preferredLang: language,

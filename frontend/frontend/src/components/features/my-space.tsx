@@ -9,6 +9,7 @@ import {
   DEFAULT_SOS_PHRASE,
 } from "@/lib/voice-guard";
 import { languages } from "@/lib/prototype-content";
+import { saveLanguagePreference } from "@/lib/language-preference";
 import { Card } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Alert } from "@/components/ui/alert";
@@ -193,6 +194,7 @@ function LanguagesSection() {
   const [error, setError] = useState<string | null>(null);
 
   async function chooseLanguage(code: SupportedLanguage) {
+    saveLanguagePreference(code);
     setBusyLang(code);
     setError(null);
     try {
@@ -200,7 +202,7 @@ function LanguagesSection() {
       await act({ type: "language", value: code });
       await refresh();
     } catch {
-      setError("Language preference could not be saved.");
+      setError("Language saved on this device. We couldn’t sync it to your account yet.");
     } finally {
       setBusyLang(null);
     }

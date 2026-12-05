@@ -369,7 +369,7 @@ export async function createUserBffSessionResponse(
     roles_json: JSON.stringify(account.roles),
     is_fayda_verified: account.is_fayda_verified_dummy ? 1 : 0,
     safety_pledge_accepted_at: account.safety_pledge_accepted_at,
-    preferred_lang: account.preferred_lang || "en",
+    preferred_lang: resolveRequestLang(request, account.preferred_lang),
     camouflage_enabled: account.camouflage_enabled ? 1 : 0,
     access_token_enc: encryptSecret(tokens.access_token),
     refresh_token_enc: encryptSecret(tokens.refresh_token),

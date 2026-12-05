@@ -30,6 +30,7 @@ import {
 import { Act, Go, route } from "@/components/features/shared";
 import { languageOf, type Language } from "@/lib/i18n";
 import { languages } from "@/lib/prototype-content";
+import { saveLanguagePreference } from "@/lib/language-preference";
 const nav = [
   ["home", "home", "heart"],
   ["circles", "community", "people"],
@@ -320,6 +321,7 @@ function Shell({ children }: { children: ReactNode }) {
 
   async function handleLanguageSelect(nextCode: string) {
     const code: Language = languageOf(nextCode);
+    saveLanguagePreference(code);
     setLangMenuOpen(false);
     setSavingLang(true);
     try {

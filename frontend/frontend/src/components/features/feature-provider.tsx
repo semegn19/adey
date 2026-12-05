@@ -6,6 +6,7 @@ import {
   useEffect,
   useRef,
   useState,
+  useMemo,
   type ReactNode,
 } from "react";
 import { apiClient, ApiError } from "@/lib/api-client";
@@ -15,7 +16,8 @@ import {
   type FeatureCommand,
 } from "@/types/features";
 import { prototypeText, languageOf } from "@/lib/i18n";
-import { LocaleProvider } from "@/context/LocaleContext";
+import { LocaleProvider, usePreferredLanguage } from "@/context/LocaleContext";
+import { readLanguagePreference, saveLanguagePreference } from "@/lib/language-preference";
 import { useAuth } from "@/context/AuthContext";
 export function featureError(error: unknown): string {
   const code = error instanceof ApiError ? error.code : "unavailable";
@@ -83,11 +85,12 @@ export function FeatureProvider({ children }: { children: ReactNode }) {
     working = useRef(false);
   const assign = useCallback(
     (next: FeatureState) => {
-      current.current = next;
-      setData(next);
+      // Feature responses may contain an older language; only an explicit choice
+      // changes the persistent browser preference.
+      const selected = { ...next, language: readLanguagePreference() ?? next.language };
+      current.current = selected;
+      setData(selected);
       setOwner(userId);
-      document.cookie = `adey_language=${next.language}; Path=/; SameSite=Lax; Max-Age=31536000${location.protocol === "https:" ? "; Secure" : ""}`;
-      window.dispatchEvent(new Event("adey:language"));
     },
     [userId],
   );
@@ -101,24 +104,9 @@ export function FeatureProvider({ children }: { children: ReactNode }) {
     setError(null);
     try {
       const fetched = await apiClient.features.get({ signal: controller.signal });
-      const cookieLang =
-        typeof document !== "undefined"
-          ? document.cookie
-              .split("; ")
-              .find((c) => c.startsWith("adey_language="))
-              ?.split("=")[1]
-          : undefined;
-      const effectivePreferred = preferredLang
-        ? languageOf(preferredLang)
-        : cookieLang
-          ? languageOf(cookieLang)
-          : undefined;
-      const next =
-        effectivePreferred &&
-        (fetched.version === 0 ||
-          (preferredLang && fetched.language !== effectivePreferred))
-          ? { ...fetched, language: effectivePreferred }
-          : fetched;
+      const language = readLanguagePreference() ??
+        (preferredLang ? languageOf(preferredLang) : fetched.language);
+      const next = { ...fetched, language };
       if (generation === epoch.current) assign(next);
     } catch (e) {
       if (generation === epoch.current) {
@@ -141,6 +129,7 @@ export function FeatureProvider({ children }: { children: ReactNode }) {
         setError("Check the form fields and try again.");
         return false;
       }
+      if (validated.data.type === "language") saveLanguagePreference(validated.data.value);
       const snapshot = current.current;
       if (!snapshot) return false;
       const generation = ++epoch.current;
@@ -214,13 +203,14 @@ export function FeatureProvider({ children }: { children: ReactNode }) {
     }, retrySeconds * 1000);
     return () => clearInterval(timer);
   }, [emergencyMode, emergencyStarted, retrySeconds, act]);
-  const language = data?.language || "en";
+  const language = usePreferredLanguage(languageOf(preferredLang ?? data?.language));
+  const localizedData = useMemo(() => data ? { ...data, language } : null, [data, language]);
   const t = (key: string) => prototypeText(key, language);
   return (
     <LocaleProvider language={language}>
       <Context.Provider
         value={{
-          data: owner === userId ? data : null,
+          data: owner === userId ? localizedData : null,
           loading: loading || (!error && owner !== userId),
           busy,
           error,

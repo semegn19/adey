@@ -9,13 +9,13 @@ import {
 } from "react";
 import {
   translate,
-  languageOf,
   uiLabel,
   demoText,
   localeTag,
   hasKnownLabel,
   type Language,
 } from "@/lib/i18n";
+import { readLanguagePreference, subscribeLanguagePreference } from "@/lib/language-preference";
 const LocaleContext = createContext<Language>("en");
 export function LocaleProvider({
   language,
@@ -24,11 +24,12 @@ export function LocaleProvider({
   language: Language;
   children: ReactNode;
 }) {
+  const preferredLanguage = usePreferredLanguage(language);
   useEffect(() => {
-    document.documentElement.lang = language;
-  }, [language]);
+    document.documentElement.lang = preferredLanguage;
+  }, [preferredLanguage]);
   return (
-    <LocaleContext.Provider value={language}>{children}</LocaleContext.Provider>
+    <LocaleContext.Provider value={preferredLanguage}>{children}</LocaleContext.Provider>
   );
 }
 export const useLanguage = () => useContext(LocaleContext);
@@ -59,12 +60,8 @@ export function useUiTranslation() {
   );
 }
 
-function subscribePreference(listener: () => void) {
-  window.addEventListener("adey:language", listener);
-  return () => window.removeEventListener("adey:language", listener);
-}
-export function usePreferredLanguage() {
-  return useSyncExternalStore(subscribePreference,
-    () => languageOf(document.cookie.split("; ").find(c => c.startsWith("adey_language="))?.split("=")[1]),
-    () => "en" as Language);
+export function usePreferredLanguage(fallback: Language = "en") {
+  return useSyncExternalStore(subscribeLanguagePreference,
+    () => readLanguagePreference() ?? fallback,
+    () => fallback);
 }

@@ -8,6 +8,8 @@ import { Card } from "@/components/ui/card";
 import { Icon } from "@/components/ui/icon";
 import { type Language } from "@/lib/i18n";
 import { languages } from "@/lib/prototype-content";
+import { usePreferredLanguage } from "@/context/LocaleContext";
+import { saveLanguagePreference } from "@/lib/language-preference";
 
 interface LandingCopy {
   navFeatures: string;
@@ -256,11 +258,6 @@ const LANDING_COPY: Record<Language, LandingCopy> = {
   },
 };
 
-function persistLanguageCookie(code: Language) {
-  document.cookie = `adey_language=${code}; Path=/; SameSite=Lax; Max-Age=31536000${location.protocol === "https:" ? "; Secure" : ""}`;
-  window.dispatchEvent(new Event("adey:language"));
-}
-
 export function PublicLanding({
   initialLanguage,
   showPreview,
@@ -268,7 +265,7 @@ export function PublicLanding({
   initialLanguage: Language;
   showPreview: boolean;
 }) {
-  const [lang, setLang] = useState<Language>(initialLanguage);
+  const lang = usePreferredLanguage(initialLanguage);
   const [menuOpen, setMenuOpen] = useState(false);
   const menuRef = useRef<HTMLDivElement>(null);
   const t = LANDING_COPY[lang] ?? LANDING_COPY.en;
@@ -296,9 +293,8 @@ export function PublicLanding({
   }, [menuOpen]);
 
   function selectLanguage(code: Language) {
-    setLang(code);
     setMenuOpen(false);
-    persistLanguageCookie(code);
+    saveLanguagePreference(code);
   }
 
   return (

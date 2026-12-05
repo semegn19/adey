@@ -34,6 +34,7 @@ import { POST as login } from "../src/app/api/auth/login/route.ts";
 import { POST as logout } from "../src/app/api/auth/logout/route.ts";
 import { POST as quickLock } from "../src/app/api/auth/quick-lock/route.ts";
 import { POST as guest } from "../src/app/api/auth/guest/route.ts";
+import { PATCH as updatePreferences } from "../src/app/api/preferences/route.ts";
 import { logServerFailure } from "../src/lib/server-diagnostics.ts";
 
 nextEnv.loadEnvConfig(process.cwd());
@@ -135,7 +136,7 @@ const backend = createServer(async (req, res) => {
       guest_token: randomUUID(),
       token_type: "bearer",
       expires_in: 3600,
-      preferred_lang: "en",
+      preferred_lang: body.preferred_lang || "en",
     });
   return send(404, { error: { code: "not_found" } });
 });
@@ -234,6 +235,32 @@ test("PostgreSQL sessions support signup, login, restart persistence, logout and
     await authenticatedSession(request("/api/auth/me", undefined, cookie)),
     null,
   );
+});
+
+test("login, guest access, and unrelated preference updates preserve the chosen language", async () => {
+  const { input } = await newUser();
+  // The mock backend account defaults to English, like older seeded accounts.
+  for (const language of ["en", "am", "om", "ti", "so"]) {
+    const response = await login(request("/api/auth/login", input, `adey_language=${language}`));
+    assert.equal(response.status, 200);
+    assert.equal(response.cookies.get("adey_language").value, language);
+    assert.equal((await response.json()).user.preferredLang, language);
+    const cookie = `${cookieOf(response)}; adey_language=${language}`;
+    await closeDatabase();
+    const current = await authenticatedSession(request("/api/auth/me", undefined, cookie));
+    assert.equal(current.session.user.preferredLang, language);
+    const preferences = await updatePreferences(request("/api/preferences", { camouflageEnabled: false }, cookie));
+    assert.equal(preferences.status, 200);
+    assert.equal((await preferences.json()).language, language);
+    assert.equal(preferences.cookies.get("adey_language").value, language);
+    const signedOut = await logout(request("/api/auth/logout", {}, cookie));
+    assert.equal(signedOut.status, 204);
+    assert.equal(signedOut.cookies.get("adey_language"), undefined, "sign-out leaves the language preference intact");
+    const visitor = await guest(request("/api/auth/guest", {}, `adey_language=${language}`));
+    assert.equal(visitor.status, 201);
+    assert.equal(visitor.cookies.get("adey_language").value, language);
+    assert.equal((await visitor.json()).user.preferredLang, language);
+  }
 });
 
 test("cross-origin requests are rejected before writing storage or calling upstream", async () => {
