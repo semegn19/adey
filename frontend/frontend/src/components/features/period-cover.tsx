@@ -1,5 +1,6 @@
 "use client";
 import { LocaleProvider, useLanguage, useUiTranslation } from "@/context/LocaleContext";
+import { clearCoverCookie, consumeUnlockTarget } from "@/lib/camouflage";
 import { formatFullDate, formatMonthYear, type Language } from "@/lib/i18n";
 import { useEffect, useState, useSyncExternalStore } from "react";
 import { Button } from "@/components/ui/button";
@@ -25,7 +26,8 @@ function CalendarContent() {
     number = month.getMonth(),
     days = new Date(year, number + 1, 0).getDate();
   function choose() {
-    document.cookie = "adey_cover=; Path=/; SameSite=Lax; Max-Age=0";
+    clearCoverCookie();
+    const target = consumeUnlockTarget();
     void fetch("/api/preferences", {
       method: "PATCH",
       headers: { "Content-Type": "application/json" },
@@ -33,7 +35,7 @@ function CalendarContent() {
       credentials: "same-origin",
       keepalive: true,
     }).catch(() => {});
-    location.replace("/dashboard");
+    location.replace(target);
   }
   return (
     <main id="main-content" className="period-cover">

@@ -48,9 +48,16 @@ export async function POST(request: NextRequest) {
       token: tokens.access_token,
       headers: ipHeaders,
     });
-    return await createUserBffSessionResponse(tokens, account, request, {
+    const response = await createUserBffSessionResponse(tokens, account, request, {
       status: 200,
     });
+    response.cookies.set("adey_cover", "1", {
+      path: "/",
+      sameSite: "lax",
+      secure: process.env.NODE_ENV === "production",
+      maxAge: 604_800,
+    });
+    return response;
   } catch (error) {
     return authFailure(error);
   }

@@ -46,7 +46,11 @@ export async function middleware(request: NextRequest) {
     }
 
     if (current && !current.session.user.isGuest && !dashboard) {
-      return noStore(NextResponse.redirect(new URL("/dashboard", request.url)));
+      const dest =
+        request.cookies.get("adey_cover")?.value === "1"
+          ? "/calendar"
+          : "/dashboard";
+      return noStore(NextResponse.redirect(new URL(dest, request.url)));
     }
 
     const requestHeaders = new Headers(request.headers);

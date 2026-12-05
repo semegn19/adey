@@ -12,6 +12,12 @@ import {
 import { useRouter } from "next/navigation";
 import { apiClient, ApiError } from "../lib/api-client";
 import { isGuestAllowedPath } from "../lib/access-policy";
+import {
+  clearCoverCookie,
+  isSafeDashboardPath,
+  saveUnlockTarget,
+  setCoverCookie,
+} from "../lib/camouflage";
 import type {
   AuthSession,
   AuthUser,
@@ -39,15 +45,7 @@ const AuthContext = createContext<AuthContextValue | undefined>(undefined);
 function safeNextDashboardPath(fallback = "/dashboard"): string {
   if (typeof window === "undefined") return fallback;
   const next = new URLSearchParams(window.location.search).get("next");
-  if (
-    next &&
-    next.startsWith("/dashboard") &&
-    !next.startsWith("//") &&
-    !/[\r\n\\]/u.test(next)
-  ) {
-    return next;
-  }
-  return fallback;
+  return isSafeDashboardPath(next) ? next : fallback;
 }
 
 /** React holds only the public user/session expiry; JavaScript never reads JWTs. */
@@ -148,8 +146,12 @@ export function AuthProvider({ children }: { children: ReactNode }) {
         apply(result);
         channel.current?.postMessage("session-changed");
         if (operation === "quickLock") {
+          setCoverCookie();
+          saveUnlockTarget(null);
           router.replace("/calendar");
         } else if (operation === "logout") {
+          clearCoverCookie();
+          saveUnlockTarget(null);
           router.replace("/signin");
         } else if (operation === "login") {
           const userRoles = result?.user.roles ?? [];
@@ -168,7 +170,9 @@ export function AuthProvider({ children }: { children: ReactNode }) {
                 : isPolicyOnly
                   ? "/dashboard/insights"
                   : "/dashboard";
-          router.replace(safeNextDashboardPath(fallback));
+          saveUnlockTarget(safeNextDashboardPath(fallback));
+          setCoverCookie();
+          router.replace("/calendar");
         } else if (operation === "register" && options?.redirectTo !== false) {
           router.replace(
             typeof options?.redirectTo === "string"

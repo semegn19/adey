@@ -31,6 +31,11 @@ import { Act, Go, route } from "@/components/features/shared";
 import { languageOf, type Language } from "@/lib/i18n";
 import { languages } from "@/lib/prototype-content";
 import { saveLanguagePreference } from "@/lib/language-preference";
+import {
+  hasCoverCookie,
+  saveUnlockTarget,
+  setCoverCookie,
+} from "@/lib/camouflage";
 const nav = [
   ["home", "home", "heart"],
   ["circles", "community", "people"],
@@ -54,6 +59,12 @@ function Shell({ children }: { children: ReactNode }) {
   const [voiceRetryKey, setVoiceRetryKey] = useState(0);
   const langMenuRef = useRef<HTMLDivElement>(null);
   const savedTitleRef = useRef<string | null>(null);
+  const concealTitle = tr("My cycle");
+  const concealTitleRef = useRef(concealTitle);
+  const concealedRef = useRef(false);
+  const redirectingCoverRef = useRef(false);
+  const blurTimerRef = useRef<number | null>(null);
+  const filePickerOpenRef = useRef(false);
   const voiceTriggerLockRef = useRef(false);
   const activeLanguage = languageOf(data?.language);
   const sosVoiceEnabled = data?.guards.sos.method === "voice";
@@ -335,42 +346,105 @@ function Shell({ children }: { children: ReactNode }) {
     }
   }
   useEffect(() => {
+    concealTitleRef.current = concealTitle;
+  }, [concealTitle]);
+
+  useEffect(() => {
     const stop = () => window.dispatchEvent(new Event("adey:stop-device"));
-    const hidePreview = () => {
+    const clearBlurTimer = () => {
+      if (blurTimerRef.current !== null) {
+        window.clearTimeout(blurTimerRef.current);
+        blurTimerRef.current = null;
+      }
+    };
+    const engageCamouflage = () => {
+      clearBlurTimer();
+      stop();
       if (savedTitleRef.current === null) {
         savedTitleRef.current = document.title;
       }
-      document.title = tr("My cycle");
+      document.title = concealTitleRef.current;
+      concealedRef.current = true;
       setConcealed(true);
-    };
-    const showWorkspace = () => {
-      if (savedTitleRef.current !== null) {
-        document.title = savedTitleRef.current;
-        savedTitleRef.current = null;
+      setCoverCookie();
+      saveUnlockTarget(null);
+      if (!redirectingCoverRef.current && location.pathname !== "/calendar") {
+        redirectingCoverRef.current = true;
+        location.replace("/calendar");
       }
-      setConcealed(false);
     };
+
+    if (hasCoverCookie()) {
+      engageCamouflage();
+      return;
+    }
+
     const onVisibility = () => {
-      if (document.hidden) {
-        stop();
-        hidePreview();
-      } else {
-        showWorkspace();
+      if (document.hidden || concealedRef.current || hasCoverCookie()) {
+        engageCamouflage();
       }
     };
     const onPageHide = () => {
-      stop();
-      hidePreview();
+      engageCamouflage();
     };
+    const onPageShow = (event: PageTransitionEvent) => {
+      if (event.persisted || concealedRef.current || hasCoverCookie()) {
+        engageCamouflage();
+      }
+    };
+    const onDocumentClick = (event: MouseEvent) => {
+      const target = event.target;
+      const isFileInput =
+        target instanceof HTMLInputElement && target.type === "file";
+      const isFileLabel =
+        target instanceof HTMLLabelElement &&
+        target.control instanceof HTMLInputElement &&
+        target.control.type === "file";
+      if (isFileInput || isFileLabel) {
+        filePickerOpenRef.current = true;
+      }
+    };
+    const onBlur = () => {
+      if (filePickerOpenRef.current) return;
+      if (document.hidden) {
+        engageCamouflage();
+        return;
+      }
+      if (blurTimerRef.current !== null) return;
+      blurTimerRef.current = window.setTimeout(() => {
+        blurTimerRef.current = null;
+        engageCamouflage();
+      }, 150);
+    };
+    const onFocus = () => {
+      filePickerOpenRef.current = false;
+      clearBlurTimer();
+      if (concealedRef.current || hasCoverCookie()) {
+        engageCamouflage();
+      }
+    };
+
     window.addEventListener("pagehide", onPageHide);
+    window.addEventListener("pageshow", onPageShow);
+    window.addEventListener("blur", onBlur);
+    window.addEventListener("focus", onFocus);
     document.addEventListener("visibilitychange", onVisibility);
+    document.addEventListener("click", onDocumentClick, true);
     return () => {
+      clearBlurTimer();
       window.removeEventListener("pagehide", onPageHide);
+      window.removeEventListener("pageshow", onPageShow);
+      window.removeEventListener("blur", onBlur);
+      window.removeEventListener("focus", onFocus);
       document.removeEventListener("visibilitychange", onVisibility);
-      showWorkspace();
+      document.removeEventListener("click", onDocumentClick, true);
+      if (!redirectingCoverRef.current && savedTitleRef.current !== null) {
+        document.title = savedTitleRef.current;
+        savedTitleRef.current = null;
+      }
       stop();
     };
-  }, [tr]);
+  }, []);
   useEffect(() => {
     document.documentElement.lang = data?.language || "en";
     return () => {
@@ -382,9 +456,12 @@ function Shell({ children }: { children: ReactNode }) {
   }, [path]);
   function cover() {
     setCovered(true);
+    concealedRef.current = true;
+    redirectingCoverRef.current = true;
     document.title = tr("My cycle");
     window.dispatchEvent(new Event("adey:stop-device"));
-    document.cookie = `adey_cover=1; Path=/; SameSite=Lax; Max-Age=604800${location.protocol === "https:" ? "; Secure" : ""}`;
+    setCoverCookie();
+    saveUnlockTarget(null);
     void act({ type: "stopSharing" });
     void apiClient.community.mutate({ type: "stopSharing" }).catch(() => {});
     void fetch("/api/auth/quick-lock", {
