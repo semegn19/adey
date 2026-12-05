@@ -1,0 +1,1283 @@
+[
+  {
+    "external_ref": "R01",
+    "category": "social",
+    "status": "published",
+    "source_type": "researched",
+    "source_provenance": "MoWSA / UNFPA / NCA / EngenderHealth (Sept 2025) — Tier A, Suitability (ii)",
+    "tags": [
+      "primary_source",
+      "suitability:(ii)",
+      "C1",
+      "C6",
+      "C10",
+      "C12",
+      "C14",
+      "local",
+      "tier:A"
+    ],
+    "contacts": [
+      {
+        "label": "EWLA National Hotline",
+        "number": "7711"
+      }
+    ],
+    "external_links": [
+      {
+        "label": "Ethiopia GBV Working Group Portal",
+        "url": "https://response.reliefweb.int/ethiopia/gender-based-violence-aor",
+        "lang": "en",
+        "format": "Portal"
+      },
+      {
+        "label": "UNFPA Launch Notice",
+        "url": "https://ethiopia.unfpa.org/en/news/ethiopia-launches-national-gbv-case-management-guideline-strengthen-survivor-centered-care",
+        "lang": "en",
+        "format": "HTML"
+      }
+    ],
+    "translation_review_status": {
+      "en": "human_reviewed",
+      "am": "draft",
+      "om": "draft",
+      "ti": "draft",
+      "so": "draft"
+    },
+    "title_i18n": {
+      "en": "National GBV Case Management Guideline (MoWSA/UNFPA, 2025)",
+      "am": "ብሔራዊ የGBV የጉዳይ አያያዝ መመሪያ (2025)",
+      "om": "Qajeelfama Hojimaata Dhimma GBV Biyyaalessaa (2025)",
+      "ti": "ሃገራዊ መምርሒ ኣተሓሕዛ ጉዳይ GBV (2025)",
+      "so": "Hagaha Qaranka ee Maareynta Kiisaska GBV (2025)"
+    },
+    "summary_i18n": {
+      "en": "Ethiopia's first standardized national GBV case management manual (9 chapters + annexes) enforcing safety, confidentiality, and consent across child, disability, and adult care.",
+      "am": "የኢትዮጵያ የመጀመሪያው ብሔራዊ የGBV ጉዳይ አያያዝ መመሪያ (ደህንነት፣ ምስጢራዊነት እና በፈቃድ ላይ የተመሠረተ እንክብካቤ)።",
+      "om": "Qajeelfama biyyaalessaa jalqabaa hordoffii dhimma GBV nageenya, iccitii fi hayyama irratti hundaa'e.",
+      "ti": "ቀዳማይ ሃገራዊ መምርሒ ኣተሓሕዛ ጉዳይ GBV (ድሕነት፣ ምስጢራዊነትን ፍቓድን)።",
+      "so": "Hagaha qaranka ee ugu horreeya ee maareynta kiisaska GBV oo diiradda saaraya badbaadada iyo qarsoodiga."
+    },
+    "body_i18n": {
+      "en": "Sets Ethiopia's standardized step-by-step case management workflow from intake and needs assessment through multi-sectoral care (medical, MHPSS, legal/justice) to closure.\nIncludes specialized chapters for child survivors, adolescent girls, persons with disabilities, and male survivors, plus ethical information management (GBVIMS+).\nNote: Official MoWSA/UNFPA direct PDF copy queued in Batch 3 to replace third-party Scribd mirror.",
+      "am": "የኢትዮጵያን ደረጃውን የጠበቀ የጉዳይ አያያዝ የሥራ ሂደት ከመጀመሪያ ቅበላ እና የፍላጎት ግምገማ ጀምሮ በዘርፈ-ብዙ እንክብካቤ (ሕክምና፣ MHPSS፣ ሕግ/ፍትሕ) እስከ መዝጊያ ድረስ ደረጃ በደረጃ ያስቀምጣል።\nለሕፃናት ተጎጂዎች፣ ታዳጊ ልጃገረዶች፣ አካል ጉዳተኞች እና ወንድ ተጎጂዎች ልዩ ምዕራፎችን እንዲሁም ሥነ-ምግባራዊ የመረጃ አያያዝን (GBVIMS+) ያካትታል።\nማስታወሻ: የሶስተኛ ወገን Scribd ቅጂን ለመተካት ኦፊሴላዊው የMoWSA/UNFPA ቀጥተኛ PDF ቅጂ በBatch 3 ውስጥ ተካቷል።",
+      "om": "Adeemsa hojii bulchiinsa dhimma GBV Itoophiyaa istaandardii ta'e simannaa fi madaallii fedhii irraa jalqabee hanga kunuunsa damee hedduu (yaalaa, MHPSS, seera/haqaa) fi cufiinsaatti sadarkaa sadarkaan kaa'a.\nBoqonnaawwan addaa miidhamtoota daa'immanii, shamarran dargaggootaa, namoota qaama miidhamoo fi miidhamtoota dhiiraa akkasumas bulchiinsa odeeffannoo naamusa qabu (GBVIMS+) hammata.\nHubachiisa: Koppii Scribd qaama sadaffaa bakka buusuuf koppiin PDF kallattii MoWSA/UNFPA Batch 3 keessatti tarreeffameera.",
+      "ti": "ስሩዕ ደረጃ-ብደረጃ ከይዲ ስራሕ ምሕደራ ጉዳያት ኢትዮጵያ ካብ ምቕባልን ገምጋም ድሌትን ክሳብ ብዙሕ-ዓውዳዊ ክንክን (ሕክምና፣ MHPSS፣ ሕጊ/ፍትሒ)ን ምዕጻውን የቐምጥ።\nንተጎዳእቲ ቆልዑ፣ መንእሰያት ኣዋልድ፣ ስንኩላንን ደቂ ተባዕትዮ ተጎዳእትን ፍሉያት ምዕራፋት ከምኡውን ስነ-ምግባራዊ ምሕደራ ሓበሬታ (GBVIMS+) የጠቓልል።\nመዘኻኸሪ: ነቲ ናይ ሳልሳይ ወገን Scribd ንምትካእ ወግዓዊ ቀጥታዊ PDF MoWSA/UNFPA ኣብ Batch 3 ተመዲቡ ኣሎ።",
+      "so": "Waxay dejisaa hab-socodka maaraynta kiisaska ee heerka Itoobiya tallaab-tallaabo laga bilaabo qaadashada iyo qiimeynta baahiyaha ilaa daryeelka qaybaha badan (caafimaadka, MHPSS, sharciga/cadaaladda) ilaa xidhitaanka.\nWaxay ka kooban tahay cutubyo gaar ah oo loogu talagalay carruurta badbaadayaasha ah, gabdhaha dhallinyarada ah, dadka naafada ah, iyo ragga badbaadayaasha ah, iyo sidoo kale maaraynta macluumaadka anshaxa leh (GBVIMS+).\nFiiro gaar ah: Nuqulka PDF ee rasmiga ah ee tooska ah ee MoWSA/UNFPA ayaa ku jira Batch 3 si uu u beddelo nuqulka Scribd ee dhinaca saddexaad."
+    }
+  },
+  {
+    "external_ref": "R02",
+    "category": "social",
+    "status": "published",
+    "source_type": "researched",
+    "source_provenance": "MoWSA / UNFPA (June 2024) — Tier A, Suitability (ii)",
+    "tags": [
+      "primary_source",
+      "suitability:(ii)",
+      "C1",
+      "C6",
+      "C9",
+      "C10",
+      "C12",
+      "C14",
+      "local",
+      "tier:A"
+    ],
+    "contacts": [
+      {
+        "label": "EWLA National Hotline",
+        "number": "7711"
+      }
+    ],
+    "external_links": [
+      {
+        "label": "Ethiopia GBV Working Group Portal",
+        "url": "https://response.reliefweb.int/ethiopia/gender-based-violence-aor",
+        "lang": "en",
+        "format": "Portal"
+      }
+    ],
+    "translation_review_status": {
+      "en": "human_reviewed",
+      "am": "draft",
+      "om": "draft",
+      "ti": "draft",
+      "so": "draft"
+    },
+    "title_i18n": {
+      "en": "National Standard Operating Procedures (SOPs) for GBV Prevention & Response (2024)",
+      "am": "ብሔራዊ የGBV መከላከያ እና ምላሽ መደበኛ የአሠራር ሥርዓቶች (2024 SOPs)",
+      "om": "Hojimaata Dhaabbataa Biyyaalessaa Ittisaa fi Deebii GBV (2024 SOPs)",
+      "ti": "ሃገራዊ መደበኛ ስርዓት ኣሰራርሓ ምክልኻልን ምላሽን GBV (2024 SOPs)",
+      "so": "Habraacyada Shaqada Qaranka ee Ka-hortagga & Wax-ka-qabashada GBV (2024)"
+    },
+    "summary_i18n": {
+      "en": "Authoritative 105-page 2024 national framework defining health, psychosocial, legal, security roles, survivor safety planning (p. 41), and child/economic GBV forms.",
+      "am": "የጤና፣ የሥነ-ልቦና፣ የሕግ እና የጸጥታ ተቋማትን ሚና እና የደህንነት ዕቅድ (ገጽ 41) የሚወስን የ2024 ብሔራዊ የአሠራር መመሪያ።",
+      "om": "Qajeelfama bara 2024 gahee fayyaa, xiinsammuu, seeraa fi karoora nageenyaa (fuula 41) ibsu.",
+      "ti": "ግደ ሕክምና፣ ስነ-ኣእምሮ፣ ሕጊን ጸጥታን ከምኡ'ውን መደብ ድሕነት (ገጽ 41) ዝውስን መምርሒ 2024።",
+      "so": "Qaab-dhismeedka qaranka ee 2024 oo qeexaya doorarka caafimaadka, sharciga, iyo qorshaha badbaadada (b. 41)."
+    },
+    "body_i18n": {
+      "en": "Supersedes the narrower 2016 FMOH sexual-violence SOP as Ethiopia's overarching multi-sectoral GBV standard across federal, regional, and humanitarian contexts.\nCovers intimate partner violence, denial of economic resources/inheritance, child victims (under 18, including child witnesses), forced marriage, and individualized survivor safety planning (p. 41).\nNote: Official clean PDF queued in Batch 3 to replace login-gated Scribd mirror.",
+      "am": "ቀደም ሲል የነበረውን ጠባብ የ2016 የFMOH የፆታዊ ጥቃት SOP በመተካት በፌዴራል፣ በክልል እና በሰብዓዊ እርዳታ አውዶች የኢትዮጵያ አጠቃላይ ዘርፈ-ብዙ የGBV ደረጃ ሆኖ ያገለግላል።\nየትዳር አጋር ጥቃትን፣ የኢኮኖሚ ሀብት/ውርስ መከልከልን፣ ሕፃናት ተጎጂዎችን (ከ18 ዓመት በታች፣ የጥቃት ምስክር የሆኑ ሕፃናትን ጨምሮ)፣ የግዴታ ጋብቻን እና ግላዊ የተጎጂ ደህንነት ዕቅድን (ገጽ 41) ይሸፍናል።\nማስታወሻ: መግቢያ የሚጠይቀውን የScribd ቅጂ ለመተካት ኦፊሴላዊው ንፁህ PDF በBatch 3 ውስጥ ተካቷል።",
+      "om": "SOP miidhaa saalaa FMOH bara 2016 bakka bu'uun naannoo federaalaa, naannolee fi gargaarsa namoomaa keessatti istaandardii waliigalaa GBV Itoophiyaa ta'ee tajaajila.\nMiidhaa hiriyaa gaa'elaa, dhorkaa qabeenya dinagdee/dhaalaa, miidhamtoota daa'immanii (waggaa 18 gadii, daa'imman ragaa ta'an dabalatee), fuudhaa fi heeruma dirqii fi karoora nageenyaa dhuunfaa miidhamaa (fuula 41) hammata.\nHubachiisa: Koppii Scribd seensa gaafatu bakka buusuuf PDF qulqulluun Batch 3 keessatti tarreeffameera.",
+      "ti": "ነቲ ጸቢብ ናይ 2016 FMOH SOP ጾታዊ ዓመጽ ብምትካእ ኣብ ፌዴራላዊ፣ ክልላውን ሰብኣዊ ረድኤትን ከባቢታት ናይ ኢትዮጵያ ሓፈሻዊ ብዙሕ-ዓውዳዊ መዐቀኒ GBV ኮይኑ የገልግል።\nመጥቃዕቲ መጻምድቲ፣ ምኽልካል ቁጠባዊ ሃብቲ/ውርሲ፣ ተጎዳእቲ ቆልዑ (ትሕቲ 18 ዓመት፣ መሰኻኽር ዝኾኑ ቆልዑ ሓዊሱ)፣ ብግዴታ መርዓን ውልቃዊ ትልሚ ድሕነት ተጎዳኢን (ገጽ 41) ይሽፍን።\nመዘኻኸሪ: መእተዊ ዝሓትት Scribd ንምትካእ ጽሩይ ወግዓዊ PDF ኣብ Batch 3 ተመዲቡ ኣሎ።",
+      "so": "Waxay beddeshaa habraacii koobnaa ee 2016 FMOH ee xadgudubka galmada iyadoo noqotay halbeegga guud ee qaybaha badan ee GBV ee Itoobiya guud ahaan heerarka federaalka, gobolka, iyo gargaarka bani'aadminimo.\nWaxay daboolaysaa rabshadaha lamaanaha, u-diididda khayraadka dhaqaalaha/dhaxalka, carruurta dhibbanayaasha ah (ka yar 18 sano, oo ay ku jiraan carruurta markhaatiyaasha ah), guurka qasabka ah, iyo qorshaynta badbaadada shakhsi ahaaneed ee badbaadaha (bogga 41).\nFiiro gaar ah: PDF rasmi ah oo nadiif ah ayaa ku jira Batch 3 si loo beddelo nuqulka Scribd ee u baahan gelitaanka."
+    }
+  },
+  {
+    "external_ref": "R04",
+    "category": "social",
+    "status": "published",
+    "source_type": "researched",
+    "source_provenance": "Ethiopia GBV WG (MoWSA) / GBV AoR / UNFPA (2024-2026) — Tier A, Suitability (ii)",
+    "tags": [
+      "primary_source",
+      "suitability:(ii)",
+      "C1",
+      "C6",
+      "C9",
+      "C12",
+      "C14",
+      "local",
+      "tier:A"
+    ],
+    "contacts": [],
+    "external_links": [
+      {
+        "label": "National 2026 Hub & Power BI Portal",
+        "url": "https://response.reliefweb.int/ethiopia/gender-based-violence-aor",
+        "lang": "en",
+        "format": "Portal"
+      },
+      {
+        "label": "2024 Referral Pathway Infographic",
+        "url": "https://reliefweb.int/report/ethiopia/gender-based-violence-referral-pathway",
+        "lang": "en",
+        "format": "PDF"
+      },
+      {
+        "label": "Tigray Referral Pathway",
+        "url": "https://reliefweb.int/report/ethiopia/updated-gbv-referral-pathway-tigray",
+        "lang": "en",
+        "format": "PDF"
+      }
+    ],
+    "translation_review_status": {
+      "en": "human_reviewed",
+      "am": "draft",
+      "om": "draft",
+      "ti": "draft",
+      "so": "draft"
+    },
+    "title_i18n": {
+      "en": "Ethiopia GBV Working Group / AoR National & Regional Referral Pathways (2024–2026)",
+      "am": "የኢትዮጵያ የGBV የሥራ ቡድን ብሔራዊና ክልላዊ የሪፈራል መንገዶች (2024–2026)",
+      "om": "Karaa Ergamii Biyyaalessaa fi Naannoo GBV AoR Itoophiyaa (2024–2026)",
+      "ti": "ሃገራዊን ክልላዊን መስመር ሪፈራል GBV ኢትዮጵያ (2024–2026)",
+      "so": "Waddooyinka Gudbinta Qaranka & Gobollada ee GBV Itoobiya (2024–2026)"
+    },
+    "summary_i18n": {
+      "en": "Defines Ethiopia's 10-pillar GBV service taxonomy (72h PEP, 120h EC, OSCs, Safe Spaces, Legal Aid, Livelihoods) and mandatory confidentiality conduct.",
+      "am": "የኢትዮጵያን 10 የGBV አገልግሎት ምሰሶዎች (72 ሰዓት PEP፣ 120 ሰዓት EC፣ OSC፣ የሕግ እርዳታ) እና የምስጢር ሥነ-ምግባርን ያስቀምጣል።",
+      "om": "Tajaajila GBV utubaa 10 (PEP sa'aatii 72, EC sa'aatii 120, OSC, gargaarsa seeraa) fi iccitii ibsa.",
+      "ti": "10 ዓንድታት ኣገልግሎት GBV (72 ሰዓት PEP፣ 120 ሰዓት EC፣ OSC)ን ግዴታ ምስጢራዊነትን የብርህ።",
+      "so": "Waxay qeexaysaa 10-ka tiir ee adeegyada GBV (72 saac PEP, 120 saac EC, OSC, sharci) iyo qarsoodiga."
+    },
+    "body_i18n": {
+      "en": "Establishes Ethiopia's 10-pillar response taxonomy: Clinical Management of Rape (72h PEP, 120h EC), Mental Health, One-Stop Centers, PSS/Case Management, Legal Aid, Women & Girls' Safe Spaces, Safe Houses (confidential addresses never published), Livelihoods, and Dignity Kits.\nT4 Note: Use 2024–2026 data only; treat older May 2020 regional PDFs as historical reference.",
+      "am": "የኢትዮጵያን 10-ምሰሶ የምላሽ ሥርዓት ያስቀምጣል: የአስገድዶ መድፈር ክሊኒካዊ አያያዝ (በ72 ሰዓት PEP፣ በ120 ሰዓት ድንገተኛ የእርግዝና መከላከያ), የአእምሮ ጤና, የአንድ መስኮት ማዕከላት, PSS/የጉዳይ አያያዝ, የሕግ እገዛ, የሴቶችና ልጃገረዶች ደህንነታቸው የተጠበቁ ቦታዎች, መጠለያዎች (ሚስጥራዊ አድራሻቸው በፍፁም አይታተምም), የኑሮ ማሻሻያ እና የክብር ፓኬጆች።\nT4 ማስታወሻ: የ2024–2026 መረጃዎችን ብቻ ይጠቀሙ፤ የግንቦት 2020 የክልል PDFዎችን እንደ ታሪካዊ ማጣቀሻ ብቻ ይያዙ።",
+      "om": "Sirna deebii utubaa 10 Itoophiyaa hundeessa: Kunuunsa Yaalaa Gudeeddii (PEP sa'aatii 72, EC sa'aatii 120), Fayyaa Sammuu, Wiirtuuwwan One-Stop, PSS/Bulchiinsa Dhimmaa, Deeggarsa Seeraa, Iddoo Nageenyaa Dubartootaa fi Shamarranii, Manneen Nageenyaa (teessoon iccitii gonkumaa hin maxxanfamu), Jireenya Fooyyessuu fi Qophiiwwan Kabajaa.\nHubachiisa T4: Odeeffannoo 2024–2026 qofa fayyadami; PDFwwan naannoo Caamsaa 2020 akka wabii seenaatti qofa ilaali.",
+      "ti": "ናይ ኢትዮጵያ 10-ዓንዲ ምላሽ ስርዓት የቐምጥ: ክሊኒካዊ ኣተሓሕዛ ምዕማጽ (72 ሰዓት PEP፣ 120 ሰዓት EC)፣ ጥዕና ኣእምሮ፣ ማእከላት ሓደ-መስኮት፣ PSS/ምሕደራ ጉዳይ፣ ሕጋዊ ሓገዝ፣ ውሑሳት ቦታታት ደቂ ኣንስትዮን ኣዋልድን፣ መጽለሊ ኣባይቲ (ምስጢራዊ ኣድራሻታቶም ፈጺሙ ኣይሕተምን)፣ መነባብሮን ናይ ክብሪ ፓኬጃትን።\nመዘኻኸሪ T4: ዳታ 2024–2026 ጥራይ ተጠቐሙ፤ ናይ ግንቦት 2020 ክልላዊ PDFታት ከም ታሪኻዊ መወከሲ ጥራይ ርኣይዎም።",
+      "so": "Waxay dejisaa qaabka jawaabta 10-ka tiir ee Itoobiya: Maamulka Caafimaadka Kufsiga (72s PEP, 120s EC), Caafimaadka Maskaxda, Xarumaha Hal-Joojinta, PSS/Maaraynta Kiisaska, Gargaarka Sharciga, Goobaha Ammaanka ah ee Haweenka & Gabdhaha, Guryaha Ammaanka ah (cinwaannada qarsoodiga ah weligood lama daabaco), Nolol-maalmeedka, iyo Agabka Sharafta.\nFiiro gaar ah T4: Isticmaal xogta 2024–2026 oo keliya; ula dhaqan PDF-yadii gobolka ee Maajo 2020 sidii tixraac taariikhi ah."
+    }
+  },
+  {
+    "external_ref": "R06",
+    "category": "legal",
+    "status": "published",
+    "source_type": "researched",
+    "source_provenance": "FDRE Constitution Proc. No. 1/1995 — Tier A Primary Legislation, Suitability (ii)",
+    "tags": [
+      "primary_source",
+      "suitability:(ii)",
+      "C2",
+      "C12",
+      "C5",
+      "local",
+      "tier:A"
+    ],
+    "contacts": [
+      {
+        "label": "EWLA National Hotline",
+        "number": "7711"
+      }
+    ],
+    "external_links": [
+      {
+        "label": "MoJ Bilingual Negarit Gazeta PDF",
+        "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1-1987.pdf",
+        "lang": "am",
+        "format": "PDF"
+      },
+      {
+        "label": "Refworld English Full Text",
+        "url": "https://www.refworld.org/legal/legislation/natlegbod/1995/en/18206",
+        "lang": "en",
+        "format": "HTML"
+      }
+    ],
+    "translation_review_status": {
+      "en": "human_reviewed",
+      "am": "draft",
+      "om": "draft",
+      "ti": "draft",
+      "so": "draft"
+    },
+    "title_i18n": {
+      "en": "Constitution of the Federal Democratic Republic of Ethiopia (Proc. No. 1/1995)",
+      "am": "የኢትዮጵያ ፌዴራላዊ ዲሞክራሲያዊ ሪፐብሊክ ሕገ-መንግሥት (አዋጅ ቁጥር 1/1987)",
+      "om": "Heera Mootummaa Rippaablika Dimookiraatawaa Federaalawaa Itoophiyaa (Labsii Lakk. 1/1995)",
+      "ti": "ሕገ-መንግስቲ ፌደራላዊ ዲሞክራሲያዊ ሪፐብሊክ ኢትዮጵያ (ኣዋጅ 1/1987)",
+      "so": "Dastuurka Jamhuuriyadda Dimuqraadiga Federaalka Itoobiya (Bayaanka 1/1995)"
+    },
+    "summary_i18n": {
+      "en": "Supreme law invalidating harmful customs against women (Art. 35(4)), protecting bodily integrity (Arts. 16, 18), access to justice, children's rights (Art. 36), and international treaties (Art. 9).",
+      "am": "ሴቶችን የሚጎዱ ልማዶችን የሚሽር (አንቀጽ 35(4))፣ የአካል ደህንነትን (16፣ 18) እና የሕጻናት መብቶችን (36) የሚያረጋግጥ የበላይ ሕግ።",
+      "om": "Seera olaanaa aadaa dubartoota miidhu haqu (K. 35(4)), kabaja qaamaa (16, 18) fi mirga daa'immanii (36) mirkaneessu.",
+      "ti": "ንደቂ-ኣንስትዮ ዝጎድኡ ልምድታት ዝስዕር (ዓ. 35(4))፣ መሰል ሰብነትን (16፣ 18) መሰል ቆልዑን (36) ዘረጋግጽ ላዕለዋይ ሕጊ።",
+      "so": "Sharciga ugu sarreeya ee mamnuucaya dhaqamada waxyeellada u leh haweenka (Qod. 35(4)) iyo ilaalinta carruurta (Qod. 36)."
+    },
+    "body_i18n": {
+      "en": "Key Constitutional Guarantees:\n- Art. 9: Constitutional supremacy invalidating contravening customs/laws; ratified international treaties (CEDAW, CRC) form part of Ethiopian law.\n- Arts. 10 & 29: Inviolable human rights, dignity, and youth/dignity safeguards.\n- Arts. 16 & 18: Protection against bodily harm and inhuman treatment.\n- Art. 35(4): Prohibits laws, customs, and practices that oppress or cause bodily or mental harm to women.\n- Art. 36: Children's rights to safety and protection from abuse.",
+      "am": "ዋና ዋና ሕገ-መንግሥታዊ ዋስትናዎች:\n- አንቀጽ 9: የሕገ-መንግሥት የበላይነት ሲሆን የሚቃረኑ ልማዶችን/ሕጎችን ውድቅ ያደርጋል፤ የፀደቁ ዓለም አቀፍ ስምምነቶች (CEDAW, CRC) የኢትዮጵያ ሕግ አካል ናቸው።\n- አንቀጽ 10 እና 29: የማይደፈሩ ሰብዓዊ መብቶች፣ ክብር እና የወጣቶች/ክብር ጥበቃዎች።\n- አንቀጽ 16 እና 18: ከአካላዊ ጉዳት እና ከኢ-ሰብዓዊ አያያዝ ጥበቃ።\n- አንቀጽ 35(4): ሴቶችን የሚጨቁኑ ወይም አካላዊ ወይም አእምሮአዊ ጉዳት የሚያደርሱ ሕጎችን፣ ልማዶችን እና ተግባራትን ይከለክላል።\n- አንቀጽ 36: የሕፃናት ደህንነት እና ከጥቃት የመጠበቅ መብቶች።",
+      "om": "Wabiiwwan Heera Mootummaa Ijoo:\n- Kwt. 9: Ol'aantummaa heera mootummaa kan duudhaalee/seeraalee faallaa ta'an kufaa taasisu; waliigalteewwan addunyaa mirkanaa'an (CEDAW, CRC) qaama seera Itoophiyaati.\n- Kwt. 10 fi 29: Mirgoota namoomaa hin sarbamne, kabajaa fi eegumsa dargaggootaa/kabajaa.\n- Kwt. 16 fi 18: Eegumsa miidhaa qaamaa fi gocha namoomaa ala ta'e irraa.\n- Kwt. 35(4): Seeraalee, duudhaalee fi gochoota dubartoota cunqursan ykn miidhaa qaamaa ykn sammuu geessisan ni dhorka.\n- Kwt. 36: Mirga nageenya daa'immanii fi miidhaa irraa eegamuu.",
+      "ti": "ቀንዲ ሕገ-መንግስታዊ ውሕስነትታት:\n- ዓንቀጽ 9: ዝጻረሩ ልምድታት/ሕግታት ውዱቕ ዝገብር ልዕልና ሕገ-መንግስቲ፤ ዝጸደቑ ዓለምለኻዊ ውዕላት (CEDAW, CRC) ኣካል ሕጊ ኢትዮጵያ እዮም።\n- ዓንቀጻት 10ን 29ን: ዘይግሃሱ ሰብኣዊ መሰላት፣ ክብርን ሓለዋ መንእሰያት/ክብርን።\n- ዓንቀጻት 16ን 18ን: ካብ ኣካላዊ ጉድኣትን ዘይሰብኣዊ ኣተሓሕዛን ሓለዋ።\n- ዓንቀጽ 35(4): ንደቂ ኣንስትዮ ዝጭቁኑ ወይ ኣካላዊ ወይ ኣእምሮኣዊ ጉድኣት ዘስዕቡ ሕግታት፣ ልምድታትን ተግባራትን ይኽልክል።\n- ዓንቀጽ 36: መሰላት ቆልዑ ንደሕንነትን ካብ መጥቃዕቲ ምሕላውን።",
+      "so": "Dammaanad-qaadyada Muhiimka ah ee Dastuurka:\n- Qod. 9: Sarreynta dastuurka oo burinaysa dhaqamada/xeerarka ka soo horjeeda; heshiisyada caalamiga ah ee la ansixiyey (CEDAW, CRC) waa qayb ka mid ah sharciga Itoobiya.\n- Qod. 10 & 29: Xuquuqda aadanaha ee aan la xadgudbi karin, sharafta, iyo ilaalinta dhallinyarada/sharafta.\n- Qod. 16 & 18: Ka ilaalinta waxyeellada jireed iyo la-dhaqanka bini'aadanimada ka baxsan.\n- Qod. 35(4): Waxay mamnuucdaa xeerarka, caadooyinka, iyo dhaqamada cadaadiya ama u geysta dhaawac jireed ama maskaxeed haweenka.\n- Qod. 36: Xuquuqda carruurta ee badbaadada iyo ka ilaalinta xadgudubka."
+    }
+  },
+  {
+    "external_ref": "R07",
+    "category": "legal",
+    "status": "published",
+    "source_type": "researched",
+    "source_provenance": "FDRE Criminal Code Proc. No. 414/2004 — Tier A Primary Legislation, Suitability (ii)",
+    "tags": [
+      "primary_source",
+      "suitability:(ii)",
+      "C2",
+      "C9",
+      "C12",
+      "C14",
+      "local",
+      "tier:A"
+    ],
+    "contacts": [
+      {
+        "label": "EWLA Legal Support Hotline",
+        "number": "7711"
+      }
+    ],
+    "external_links": [
+      {
+        "label": "WIPO Lex Full Statutory Text (EN)",
+        "url": "https://www.wipo.int/wipolex/en/legislation/details/11359",
+        "lang": "en",
+        "format": "HTML"
+      },
+      {
+        "label": "Refworld Record",
+        "url": "https://www.refworld.org/legal/legislation/natlegbod/2005/63782",
+        "lang": "en",
+        "format": "HTML"
+      }
+    ],
+    "translation_review_status": {
+      "en": "human_reviewed",
+      "am": "draft",
+      "om": "draft",
+      "ti": "draft",
+      "so": "draft"
+    },
+    "title_i18n": {
+      "en": "Criminal Code of the Federal Democratic Republic of Ethiopia (Proc. No. 414/2004)",
+      "am": "የኢትዮጵያ ፌዴራላዊ ዲሞክራሲያዊ ሪፐብሊክ የወንጀል ሕግ (አዋጅ ቁጥር 414/2004)",
+      "om": "Seera Yakkaa Rippaablika Dimookiraatawaa Federaalawaa Itoophiyaa (Labsii 414/2004)",
+      "ti": "ሕጊ ገበን ኢትዮጵያ (ኣዋጅ 414/2004)",
+      "so": "Sharciga Ciqaabta ee Jamhuuriyadda Dimuqraadiga Federaalka Itoobiya (414/2004)"
+    },
+    "summary_i18n": {
+      "en": "Defines criminal offences including domestic violence injuries (Arts. 555–560), FGM (Art. 565), abduction (Art. 587), rape (Art. 620), and safe abortion grounds (Art. 551).",
+      "am": "የቤት ውስጥ ጥቃት (555–560)፣ የሴት ልጅ ግርዛት (565)፣ ጠለፋ (587)፣ አስገድዶ መድፈር (620) እና የጽንስ ማቋረጥ መብቶችን (551) የሚደነግግ የወንጀል ሕግ።",
+      "om": "Miidhaa mana keessaa (555–560), kittaannaa (565), butii (587), gudeeddii (620) fi sababa ulfa addaan kutuu (551) ibsa.",
+      "ti": "ዘቤታዊ ጥቃት (555–560)፣ ግርዘት (565)፣ ጭውያ (587)፣ ጾታዊ ዓመጽ (620)ን ዓንቀጽ 551ን ዝሕዝ ሕጊ ገበን።",
+      "so": "Wuxuu qeexayaa dembiyada rabshada qoyska (555–560), gudniinka (565), afduubka (587), kufsiga (620), iyo Qodobka 551."
+    },
+    "body_i18n": {
+      "en": "Primary Ethiopian criminal statute (entered into force 9 May 2005):\n- Arts. 555–560: Bodily/mental injury applicable to domestic violence against marriage partners or irregular-union cohabitants.\n- Arts. 561–570 (incl. Art. 565): Criminalizes female genital mutilation (FGM).\n- Art. 587: Abduction of a woman; Art. 620: Rape.\n- Art. 551(1): Decriminalizes safe pregnancy termination in recognized medical facilities when resulting from rape/incest or life/health danger.\n- Note: Trafficking provisions (Art. 597) are updated by Proclamation No. 1178/2020. Art. 629 criminalizes same-sex acts—platform never collects sexual-orientation fields.",
+      "am": "ዋናው የኢትዮጵያ የወንጀል ሕግ (ግንቦት 1 ቀን 1997 ዓ.ም. / 9 May 2005 ሥራ ላይ የዋለ):\n- አንቀጽ 555–560: በትዳር አጋሮች ወይም በጋራ በሚኖሩ ላይ የሚፈጸም የቤት ውስጥ ጥቃትን የሚመለከት አካላዊ/አእምሮአዊ ጉዳት።\n- አንቀጽ 561–570 (አንቀጽ 565ን ጨምሮ): የሴት ልጅ ግርዛትን (FGM) በወንጀል ያስቀጣል።\n- አንቀጽ 587: ሴትን መጥለፍ፤ አንቀጽ 620: አስገድዶ መድፈር።\n- አንቀጽ 551(1): እርግዝና ከአስገድዶ መድፈር/የቅርብ ዘመድ ግንኙነት ወይም ለሕይወት/ጤና አስጊ ከሆነ በተመሰከረላቸው የሕክምና ተቋማት ውስጥ ደህንነቱ የተጠበቀ ፅንስ ማቋረጥን ከወንጀል ነፃ ያደርጋል።\n- ማስታወሻ: የሰዎች ዝውውር ድንጋጌዎች (አንቀጽ 597) በአዋጅ ቁጥር 1178/2020 ተሻሽለዋል። አንቀጽ 629 ተመሳሳይ ፆታ ግንኙነትን በወንጀል ያስቀጣል—ፕላትፎርሙ የፆታ ዝንባሌ መረጃዎችን በፍፁም አይሰበስብም።",
+      "om": "Seera Yakkaa Ijoo Itoophiyaa (Caamsaa 9, 2005 hojiirra oole):\n- Kwt. 555–560: Miidhaa qaamaa/sammuu miidhaa maatii keessaa hiriyaa gaa'elaa ykn waliin jiraataa irratti raawwatamu ilaallatu.\n- Kwt. 561–570 (Kwt. 565 dabalatee): Kittaannaa dubartootaa (FGM) yakka taasisa.\n- Kwt. 587: Dubartii butuu; Kwt. 620: Gudeeddii.\n- Kwt. 551(1): Ulfa gudeeddii/walqunnamtii fira dhiyoo irraa dhufe ykn balaa lubbuu/fayyaa qabu dhaabbilee yaalaa beekamoo keessatti nageenyaan addaan kutuu yakka irraa bilisa taasisa.\n- Hubachiisa: Tumaaleen daldala namootaa (Kwt. 597) Labsii Lak. 1178/2020n haaromfamaniiru. Kwt. 629 gocha saala wal fakkaataa yakka taasisa—waltajjiin kun gonkumaa odeeffannoo fedhii saalaa hin sassaabu.",
+      "ti": "ቀንዲ ሕጊ ገበን ኢትዮጵያ (9 ግንቦት 2005 ኣብ ግብሪ ዝወዓለ):\n- ዓንቀጻት 555–560: ኣብ መጻምድቲ ወይ ብዘይ ወግዓዊ መርዓ ብሓባር ዝነብሩ ዝፍጸም ዘቤታዊ ዓመጽ ዝምልከት ኣካላዊ/ኣእምሮኣዊ ጉድኣት።\n- ዓንቀጻት 561–570 (ዓንቀጽ 565 ሓዊሱ): ምኽንሻብ ደቂ ኣንስትዮ (FGM) ብገበን የቕጽዕ።\n- ዓንቀጽ 587: ምጭዋይ ሰበይቲ፤ ዓንቀጽ 620: ምዕማጽ።\n- ዓንቀጽ 551(1): ጥንሲ ብምዕማጽ/ርክብ ቀረባ ዘመድ ወይ ንህይወት/ጥዕና ኣስጋኢ እንተኾይኑ ኣብ ዝተፈለጡ ሕክምናዊ ትካላት ውሑስ ምንጻል ጥንሲ ካብ ገበን ነጻ ይገብር።\n- መዘኻኸሪ: ድንጋገታት ንግዲ ሰባት (ዓንቀጽ 597) ብኣዋጅ ቁጽሪ 1178/2020 ተመሓይሾም እዮም። ዓንቀጽ 629 ተመሳሳሊ ጾታ ርክብ ብገበን የቕጽዕ—እዚ መድረኽ ጾታዊ ዝንባሌ ዝምልከት ሓበሬታ ፈጺሙ ኣይእክብን።",
+      "so": "Xeerka Ciqaabta Aasaasiga ah ee Itoobiya (dhaqan galay 9 Maajo 2005):\n- Qod. 555–560: Dhaawaca jireed/maskaxeed ee khuseeya rabshadaha qoyska ee ka dhanka ah lamaanaha guurka ama kuwa wada nool.\n- Qod. 561–570 (oo ay ku jirto Qod. 565): Waxay dembi ka dhigtaa gudniinka fircooniga ah (FGM).\n- Qod. 587: Afduubka haweeneyda; Qod. 620: Kufsiga.\n- Qod. 551(1): Waxay dembi-la'aan ka dhigtaa joojinta uurka oo badbaado leh gudaha xarumaha caafimaadka ee la aqoonsan yahay haddii uu ka dhashay kufsi/qaraabo dhow ama khatar nolosha/caafimaadka.\n- Fiiro gaar ah: Qodobada ka ganacsiga dadka (Qod. 597) waxaa lagu cusbooneysiiyay Baaqa Lambar 1178/2020. Qod. 629 wuxuu dembi ka dhigtaa falalka isku jinsiga ah—madashu weligeed ma ururiso xogta nooca galmada."
+    }
+  },
+  {
+    "external_ref": "R08",
+    "category": "legal",
+    "status": "published",
+    "source_type": "researched",
+    "source_provenance": "FDRE Revised Family Code Proc. No. 213/2000 — Tier A Primary Legislation, Suitability (ii)",
+    "tags": [
+      "primary_source",
+      "suitability:(ii)",
+      "C2",
+      "C5",
+      "C12",
+      "local",
+      "tier:A"
+    ],
+    "contacts": [
+      {
+        "label": "EWLA Family Law Advice",
+        "number": "7711"
+      }
+    ],
+    "external_links": [
+      {
+        "label": "FAOLEX PDF (50 pp.)",
+        "url": "https://faolex.fao.org/docs/pdf/eth208224.pdf",
+        "lang": "en",
+        "format": "PDF"
+      },
+      {
+        "label": "Refworld PDF",
+        "url": "https://www.refworld.org/legal/legislation/natlegbod/2000/73176",
+        "lang": "en",
+        "format": "PDF"
+      }
+    ],
+    "translation_review_status": {
+      "en": "human_reviewed",
+      "am": "draft",
+      "om": "draft",
+      "ti": "draft",
+      "so": "draft"
+    },
+    "title_i18n": {
+      "en": "The Revised Family Code (Proc. No. 213/2000 — Addis Ababa & Dire Dawa)",
+      "am": "የተሻሻለው የቤተሰብ ሕግ (አዋጅ ቁጥር 213/2000 — አዲስ አበባና ድሬዳዋ)",
+      "om": "Seera Maatii Fooyya'e (Labsii Lakk. 213/2000 — Finfinnee fi Dirree Dhawaa)",
+      "ti": "ዝተመሓየሸ ሕጊ ስድራ-ቤት (ኣዋጅ 213/2000 — ኣዲስ ኣበባን ድሬዳዋን)",
+      "so": "Xeerka Qoyska ee Dib loo Eegay (213/2000 — Addis Ababa & Dire Dawa)"
+    },
+    "summary_i18n": {
+      "en": "Governs free marriage consent, bans on bigamy, equal property/earnings rights (Arts. 60, 65), voluntary separation (Art. 53), and divorce in Addis Ababa and Dire Dawa only.",
+      "am": "ነጻ የጋብቻ ፈቃድን፣ የንብረት እና የገቢ እኩልነትን (60፣ 65) እና መለያየትን የሚደነግግ—በአዲስ አበባና በድሬዳዋ ብቻ ተፈጻሚ ነው።",
+      "om": "Hayyama gaa'elaa, mirga qabeenyaa (K. 60, 65) fi gargar bahuu bulchiinsa Finfinnee fi Dirree Dhawaa qofatti tuma.",
+      "ti": "ነጻ ፍቓድ መርዓ፣ መሰል ንብረትን (60፣ 65) ምፍልላይን—ኣብ ኣዲስ ኣበባን ድሬዳዋን ጥራይ ይሰርሕ።",
+      "so": "Wuxuu xukumaa oggolaanshaha guurka, hantida (Qod. 60, 65), iyo kala-tagga Addis Ababa & Dire Dawa oo keliya."
+    },
+    "body_i18n": {
+      "en": "JURISDICTION WARNING (T4 #4): Applies ONLY to Addis Ababa and Dire Dawa federal administrations. Regional states enforce parallel Regional Family Codes—ask EWLA 7711 for regional rules.\nKey Rights:\n- Art. 12: Requires free and full personal consent of both spouses.\n- Art. 9: Prohibits bigamy and consanguinity/affinity marriages (including customary).\n- Art. 51: Equal family management; exclusive control over pre-marriage children.\n- Art. 53: Spouses may agree to live separately.\n- Arts. 60 & 65: Protects personal property, individual bank accounts, and personal earnings.",
+      "am": "የሥልጣን ማስጠንቀቂያ (T4 #4): በአዲስ አበባ እና በድሬዳዋ የፌዴራል አስተዳደሮች ላይ ብቻ ተፈጻሚ ይሆናል። ክልሎች የራሳቸውን የክልል የቤተሰብ ሕግጋት ያስፈጽማሉ—የክልል ሕጎችን ለማወቅ EWLA 7711 ይጠይቁ።\nዋና መብቶች:\n- አንቀጽ 12: የሁለቱም ተጋቢዎች ነፃ እና ሙሉ የግል ስምምነት ያስፈልጋል።\n- አንቀጽ 9: ከአንድ በላይ ጋብቻን እና የቅርብ ዝምድና ጋብቻን (ባህላዊን ጨምሮ) ይከለክላል።\n- አንቀጽ 51: እኩል የቤተሰብ አመራር፤ ከጋብቻ በፊት የነበሩ ልጆች ላይ ብቸኛ መብት።\n- አንቀጽ 53: ባልና ሚስት ተለያይተው ለመኖር ሊስማሙ ይችላሉ።\n- አንቀጽ 60 እና 65: የግል ንብረትን፣ የግል የባንክ ሂሳቦችን እና የግል ገቢን ይጠብቃል።",
+      "om": "AKEEKACHIISA AANGOO SEERAA (T4 #4): Bulchiinsawwan federaalaa Finfinnee fi Dirree Dhawaa QOFARRATTI hojiirra oola. Naannoleen Seera Maatii Naannoo mataa isaanii ni raawwachiisu—seera naannootiif EWLA 7711 gaafadhu.\nMirgoota Ijoo:\n- Kwt. 12: Hayyama dhuunfaa bilisaa fi guutuu hiriyaa lamaanii barbaada.\n- Kwt. 9: Fuudha tokkoo ol fi fuudhaa fi heeruma fira dhiyoo (kan aadaa dabalatee) ni dhorka.\n- Kwt. 51: Bulchiinsa maatii walqixaa; too'annoo kophaa ijoollee gaa'ela duraa irratti.\n- Kwt. 53: Abbaan manaa fi haati manaa addaan ba'anii jiraachuuf waliigaluu danda'u.\n- Kwt. 60 fi 65: Qabeenya dhuunfaa, herrega baankii dhuunfaa fi galii dhuunfaa ni eega.",
+      "ti": "መጠንቀቕታ ስልጣን ሕጊ (T4 #4): ኣብ ፌዴራላዊ ምምሕዳራት ኣዲስ ኣበባን ድሬዳዋን ጥራይ ይትግበር። ክልላት ተመዓራራዪ ክልላዊ ሕግታት ስድራቤት የፈጽማ—ንክልላዊ ሕግታት EWLA 7711 ሕተቱ።\nቀንዲ መሰላት:\n- ዓንቀጽ 12: ናጻን ምሉእን ውልቃዊ ፍቓድ ክልቲኦም ተመርዓውቲ የድሊ።\n- ዓንቀጽ 9: ድርብ መርዓን መርዓ ቀረባ ዘመድን (ባህላዊ ሓዊሱ) ይኽልክል።\n- ዓንቀጽ 51: ማዕረ ምምሕዳር ስድራቤት፤ ኣብ ቅድሚ መርዓ ዝነበሩ ቆልዑ ፍሉይ ቁጽጽር።\n- ዓንቀጽ 53: ሰብኣይን ሰበይትን ተፈላልዮም ክነብሩ ክሰማምዑ ይኽእሉ።\n- ዓንቀጻት 60ን 65ን: ውልቃዊ ንብረት፣ ውልቃዊ ሕሳባት ባንክን ውልቃዊ እቶትን ይሕሉ።",
+      "so": "DIGNIINTA AWOODDA SHARCIGA (T4 #4): Waxay khuseysaa KALIYA maamullada federaalka ee Addis Ababa iyo Dire Dawa. Gobolladu waxay dhaqan-geliyaan Xeerarka Qoyska ee Gobolka—weydii EWLA 7711 xeerarka gobolka.\nXuquuqda Muhiimka ah:\n- Qod. 12: Waxay u baahan tahay oggolaansho shakhsi ah oo xor ah oo buuxda oo labada is-guursanaysa ah.\n- Qod. 9: Waxay mamnuucdaa guurka badan iyo guurka qaraabada dhow (oo ay ku jiraan kuwa dhaqanka).\n- Qod. 51: Maamulka qoyska oo siman; xakamayn gaar ah oo ku saabsan carruurta guurka ka hor.\n- Qod. 53: Lamaanuhu waxay ku heshiin karaan inay kala maqnaadaan.\n- Qod. 60 & 65: Waxay ilaalisaa hantida gaarka ah, koontooyinka bangiga gaarka ah, iyo dakhliga gaarka ah."
+    }
+  },
+  {
+    "external_ref": "R09",
+    "category": "legal",
+    "status": "published",
+    "source_type": "researched",
+    "source_provenance": "FDRE Labour Proclamation No. 1156/2019 — Tier A Primary Legislation, Suitability (ii)",
+    "tags": [
+      "primary_source",
+      "suitability:(ii)",
+      "C2",
+      "C15",
+      "C5",
+      "C12",
+      "local",
+      "tier:A"
+    ],
+    "contacts": [
+      {
+        "label": "EWLA Labour & Legal Advice",
+        "number": "7711"
+      }
+    ],
+    "external_links": [
+      {
+        "label": "FAOLEX Official Bilingual AM/EN PDF",
+        "url": "https://faolex.fao.org/docs/pdf/eth204430.pdf",
+        "lang": "multi",
+        "format": "PDF"
+      },
+      {
+        "label": "ILO NATLEX Record",
+        "url": "https://natlex.ilo.org/dyn/natlex2/r/natlex/fe/details?p3_isn=109825",
+        "lang": "en",
+        "format": "HTML"
+      }
+    ],
+    "translation_review_status": {
+      "en": "human_reviewed",
+      "am": "draft",
+      "om": "draft",
+      "ti": "draft",
+      "so": "draft"
+    },
+    "title_i18n": {
+      "en": "Ethiopia Labour Proclamation (Proc. No. 1156/2019 — Private Workplace Protections)",
+      "am": "የአሠሪና ሠራተኛ ጉዳይ አዋጅ (አዋጅ ቁጥር 1156/2011)",
+      "om": "Labsii Dhimma Hojjetaa fi Hojjechiisaa (Labsii 1156/2019)",
+      "ti": "ኣዋጅ ጉዳይ ኣስራሕን ሰራሕተኛን (ኣዋጅ 1156/2011)",
+      "so": "Bayaanka Shaqada ee Itoobiya (Bayaanka 1156/2019)"
+    },
+    "summary_i18n": {
+      "en": "Defines workplace sexual harassment (Art. 2(11)) and sexual violence (Art. 2(12)), grants harassment resignation/severance rights (Art. 32), but excludes domestic workers & civil servants (Sec. 3(2)).",
+      "am": "የሥራ ቦታ ጾታዊ ትንኮሳንና ጥቃትን ይተረጉማል (አንቀጽ 2)፤ ነገር ግን የቤት ሠራተኞችንና የመንግሥት ሠራተኞችን አይሸፍንም (ክፍል 3(2))።",
+      "om": "Qorannoo saalaa hojii irratti (K. 2(11)) ni dhorka; garuu hojjattoota manaa fi mootummaa hin hammatu (Sec. 3(2)).",
+      "ti": "ጾታዊ ትንኮሳ ኣብ ስራሕ ይኽልክል (ዓ. 2)፤ ግና ሰራሕተኛታት ገዛን መንግስትን ኣይሽፍንን (Sec. 3(2))።",
+      "so": "Wuxuu mamnuucayaa dhibaataynta galmada ee goobta shaqada, laakiin ma daboolayo shaqaalaha guryaha (Qod. 3(2))."
+    },
+    "body_i18n": {
+      "en": "Verified Provisions from Bilingual Federal Negarit Gazeta Text:\n- Art. 2(11) & 2(12): Defines 'sexual harassment' and 'sexual violence' in private employment.\n- Art. 27(1)(h): Perpetrator may be summarily dismissed without notice.\n- Art. 32(1)(b) & Art. 39(1)(d): Survivor harassed by an employer/manager (or reported co-worker without action) may terminate employment without prior notice and retain severance rights.\n- SCOPE EXCLUSION (Sec. 3(2)): Explicitly excludes domestic workers ('contracts of personal service'), civil servants, police/military, and judiciary—use Criminal Code, Civil Service mechanisms, or EWLA 7711 instead.",
+      "am": "ከባለሁለት ቋንቋ የፌዴራል ነጋሪት ጋዜጣ ጽሑፍ የተረጋገጡ ድንጋጌዎች:\n- አንቀጽ 2(11) እና 2(12): በግል ሥራ ላይ 'የፆታዊ ትንኮሳ' እና 'የፆታዊ ጥቃት' ትርጉም ይሰጣል።\n- አንቀጽ 27(1)(h): ጥቃት ፈጻሚው ያለ ማስጠንቀቂያ ከሥራ ሊሰናበት ይችላል።\n- አንቀጽ 32(1)(b) እና አንቀጽ 39(1)(d): በአሠሪ/ሥራ አስኪያጅ (ወይም ሪፖርት ተደርጎ እርምጃ ባልተወሰደበት የሥራ ባልደረባ) ትንኮሳ የደረሰበት ተጎጂ ያለ ቅድመ ማስጠንቀቂያ ሥራውን በመልቀቅ የሥራ መልቀቂያ ክፍያ መብቱን መጠበቅ ይችላል።\n- የወሰን ማግለል (ክፍል 3(2)): የቤት ሠራተኞችን ('የግል አገልግሎት ውሎችን')፣ የመንግሥት ሠራተኞችን፣ ፖሊስ/ወታደር እና ዳኞችን በግልጽ ያገላል—በምትኩ የወንጀል ሕግን፣ የሲቪል ሰርቪስ ሥርዓቶችን ወይም EWLA 7711ን ይጠቀሙ።",
+      "om": "Tumaalee Mirkanaa'an Barruu Federal Negarit Gazeta Afaan Lamaaniirraa:\n- Kwt. 2(11) fi 2(12): Hojii dhuunfaa keessatti 'doorsisa saalaa' fi 'miidhaa saalaa' hiika.\n- Kwt. 27(1)(h): Namni miidhaa geessise beeksisa duraa malee hojii irraa ari'amuu danda'a.\n- Kwt. 32(1)(b) fi Kwt. 39(1)(d): Miidhamaan qacaroo/hogganaa (ykn hojjetaa gabaafamee tarkaanfiin irratti hin fudhatamne) irraa doorsisni irra gahe beeksisa duraa malee hojii dhaabee mirga kaffaltii tajaajilaa eeggachuu danda'a.\n- DAA'ANGAA HAMMATAA (Kwt. 3(2)): Hojjettoota manaa ('waliigaltee tajaajila dhuunfaa'), hojjettoota mootummaa, poolisii/raayyaa ittisa fi abbootii seeraa ifatti ala taasisa—bakka kanaatti Seera Yakkaa, sirna Siivil Sarviisii ykn EWLA 7711 fayyadami.",
+      "ti": "ካብ ክልተ-ቋንቋ ጽሑፍ ፌዴራል ነጋሪት ጋዜጣ ዝተረጋገጹ ድንጋገታት:\n- ዓንቀጽ 2(11)ን 2(12)ን: ኣብ ውልቃዊ ቁጻር 'ጾታዊ ምሽጋር'ን 'ጾታዊ ዓመጽ'ን ይትርጉም።\n- ዓንቀጽ 27(1)(h): በዳሊ ብዘይ መጠንቀቕታ ካብ ስራሕ ክሰጎግ ይኽእል።\n- ዓንቀጽ 32(1)(b)ን ዓንቀጽ 39(1)(d)ን: ብኣስራሒ/ኣካያዲ ስራሕ (ወይ ተሓቢሩ ስጉምቲ ዘይተወስደሉ መሳርሕቲ) ዝተሸገረ ተጎዳኢ ብዘይ ቅድመ መጠንቀቕታ ስራሕ ብምቁራጽ መሰል ካሕሳ ስራሕ ክሕሉ ይኽእል።\n- ገደብ ተፈጻምነት (ክፍሊ 3(2)): ሰራሕተኛታት ገዛ ('ውዕላት ውልቃዊ ኣገልግሎት')፣ ሰራሕተኛታት መንግስቲ፣ ፖሊስ/ሰራዊትን ዳያኑን ብግልጺ የግልል—ኣብ ክንድኡ ሕጊ ገበን፣ ኣገባባት ሲቪል ሰርቪስ ወይ EWLA 7711 ተጠቐሙ።",
+      "so": "Qodobada La Xaqiijiyey ee Qoraalka Laba-Luqadlaha ah ee Federal Negarit Gazeta:\n- Qod. 2(11) & 2(12): Waxay qeexaysaa 'dhibaataynta galmada' iyo 'rabshadaha galmada' ee shaqada gaarka ah.\n- Qod. 27(1)(h): Dambiilaha waxaa shaqada looga eryi karaa ogeysiis la'aan.\n- Qod. 32(1)(b) & Qod. 39(1)(d): Badbaadaha uu dhibaatayey loo-shaqeeyuhu/maamuluhu (ama shaqaale la soo sheegay oo aan tallaabo laga qaadin) wuxuu joojin karaa shaqada ogeysiis hore la'aan isagoo ilaashanaya xuquuqda gunnada kala-tagga.\n- KA REEBISTA XADKA (Qaybta 3(2)): Waxay si cad uga reebtaa shaqaalaha guryaha ('qandaraasyada adeegga gaarka ah'), shaqaalaha rayidka, booliiska/ciidamada, iyo garsoorka—beddelkeeda isticmaal Xeerka Ciqaabta, hababka Adeegga Rayidka, ama EWLA 7711."
+    }
+  },
+  {
+    "external_ref": "R10",
+    "category": "legal",
+    "status": "published",
+    "source_type": "researched",
+    "source_provenance": "FDRE Computer Crime Proclamation No. 958/2016 — Tier A Primary Legislation, Suitability (ii)",
+    "tags": [
+      "primary_source",
+      "suitability:(ii)",
+      "C2",
+      "C11",
+      "cybercrime",
+      "local",
+      "tier:A"
+    ],
+    "contacts": [],
+    "external_links": [
+      {
+        "label": "MoJ Portal (In Force)",
+        "url": "https://justice.gov.et/en/law/a-proclamation-to-provide-for-computer-crime/",
+        "lang": "en",
+        "format": "HTML"
+      },
+      {
+        "label": "EthioData Bilingual AM/EN PDF",
+        "url": "https://ethiodata.et/wp-content/uploads/2026/06/Ethiopia-Computer-Crime-Proclamation-No.-958_2016.pdf",
+        "lang": "multi",
+        "format": "PDF"
+      },
+      {
+        "label": "ARTICLE 19 Legal Analysis",
+        "url": "https://www.article19.org/data/files/medialibrary/38450/Ethiopia-Computer-Crime-Proclamation-Legal-Analysis-July-(1).pdf",
+        "lang": "en",
+        "format": "PDF"
+      }
+    ],
+    "translation_review_status": {
+      "en": "human_reviewed",
+      "am": "draft",
+      "om": "draft",
+      "ti": "draft",
+      "so": "draft"
+    },
+    "title_i18n": {
+      "en": "Computer Crime Proclamation (Proc. No. 958/2016 — Cyber Offences & Harassment)",
+      "am": "የኮምፒዩተር ወንጀል አዋጅ (አዋጅ ቁጥር 958/2008)",
+      "om": "Labsii Yakka Kompiitaraa (Labsii Lakk. 958/2016)",
+      "ti": "ኣዋጅ ገበን ኮምፒተር (ኣዋጅ 958/2008)",
+      "so": "Bayaanka Dembiyada Kombiyuutarka (Bayaanka 958/2016)"
+    },
+    "summary_i18n": {
+      "en": "Primary Ethiopian cybercrime law covering illegal device/account access (Art. 3), minor protection (Art. 12), and cyber-intimidation/threats (Art. 13).",
+      "am": "ያለ ፈቃድ የመሣሪያ/አካውንት መግባት (አንቀጽ 3)፣ የሕጻናት ጥበቃ (12) እና የዲጂታል ማስፈራራትን (13) የሚቀጣ ሕግ።",
+      "om": "Seera yakka kompiitaraa: seeraan ala seenuu (K. 3), eegumsa daa'immanii (12) fi doorsisa interneetii (13).",
+      "ti": "ዘይሕጋዊ ምእታው መሳርሒ (ዓ. 3)፣ ሓለዋ ቆልዑ (12)ን ዲጂታላዊ ምፍርራሕን (13) ዝቕጽዕ ሕጊ።",
+      "so": "Sharciga daboolaya gelitaanka sharci-darrada ah (Qod. 3), ilaalinta carruurta (12), iyo handadaada online-ka (13)."
+    },
+    "body_i18n": {
+      "en": "In-Force Statutory Framework (28 pp. bilingual):\n- Art. 3 (Illegal Access): Criminalizes unauthorized access to computer systems/data/accounts.\n- Art. 12: Obscene or indecent crimes committed against minors online.\n- Art. 13 (Crimes against Liberty and Reputation of Persons): Criminalizes intentional cyber-intimidation, threats, and serious reputational harm via computer systems.\n- Arts. 21–24: Investigation procedures and electronic evidence handling.",
+      "am": "በሥራ ላይ ያለ የሕግ ማዕቀፍ (ባለ 28 ገጽ በሁለት ቋንቋ):\n- አንቀጽ 3 (ሕገ-ወጥ መዳረሻ): የኮምፒውተር ሥርዓቶችን/መረጃዎችን/መለያዎችን ያለፈቃድ መግባትን በወንጀል ያስቀጣል።\n- አንቀጽ 12: በኢንተርኔት አማካኝነት ሕፃናት ላይ የሚፈጸሙ ጸያፍ ወይም ብልግና ወንጀሎች።\n- አንቀጽ 13 (በሰዎች ነፃነት እና ስም ላይ የሚፈጸሙ ወንጀሎች): በኮምፒውተር ሥርዓቶች አማካኝነት ሆን ተብሎ የሚፈጸም የሳይበር ማስፈራራት፣ ዛቻ እና ከባድ የስም ማጥፋት ጉዳትን በወንጀል ያስቀጣል።\n- አንቀጽ 21–24: የምርመራ ሥነ-ሥርዓቶች እና የኤሌክትሮኒክስ ማስረጃ አያያዝ።",
+      "om": "Chaartii Seeraa Hojiirra Jiru (fuula 28 afaan lamaaniin):\n- Kwt. 3 (Seensa Seeraan Alaa): Hayyama malee sirna kompiitaraa/odeeffannoo/herrega seenuu yakka taasisa.\n- Kwt. 12: Yakkoota safuu ala ta'an daa'imman irratti toora intarneetiin raawwataman.\n- Kwt. 13 (Yakkoota Bilisummaa fi Maqaa Namootaa Irratti Raawwataman): Doorsisa saayibarii, sodaachisuu fi miidhaa maqaa cimaa sirna kompiitaraatiin ta'e jedhamee raawwatamu yakka taasisa.\n- Kwt. 21–24: Adeemsa qorannoo fi qabiinsa ragaa elektirooniksii.",
+      "ti": "ኣብ ስራሕ ዘሎ ሕጋዊ መቓን (28 ገጽ ክልተ-ቋንቋ):\n- ዓንቀጽ 3 (ዘይሕጋዊ ምእታው): ብዘይ ፍቓድ ናብ ስርዓታት ኮምፒተር/ዳታ/ሕሳባት ምእታው ብገበን የቕጽዕ።\n- ዓንቀጽ 12: ብኦንላይን ኣብ ትሕቲ ዕድመ ዝፍጸሙ ጽዩፋት ወይ ስነ-ምግባራዊ ገበናት።\n- ዓንቀጽ 13 (ኣብ ናጽነትን ክብርን ሰባት ዝፍጸሙ ገበናት): ብስርዓታት ኮምፒተር ደይመደይ ኢልካ ዝግበር ምፍርራሕ ሳይበር፣ ፈኸራን ከቢድ ምጽላም ስምን ብገበን የቕጽዕ።\n- ዓንቀጻት 21–24: ኣገባባት ምርመራን ኣተሓሕዛ ኤሌክትሮኒካዊ መርትዖን።",
+      "so": "Qaab-dhismeedka Sharciga ee Shaqaynaya (28 bog oo laba-luqadle ah):\n- Qod. 3 (Gelitaan Sharci-darro ah): Waxay dembi ka dhigtaa gelitaanka aan la oggolaan ee nidaamyada kumbiyuutarka/xogta/koontooyinka.\n- Qod. 12: Dambiyada anshax-xumada ah ee laga galo carruurta internetka.\n- Qod. 13 (Dambiyada ka dhanka ah Xorriyadda iyo Sumcadda Dadka): Waxay dembi ka dhigtaa cabsi-gelinta internetka ee ula-kaca ah, hanjabaadda, iyo waxyeellada daran ee sumcadda iyadoo loo marayo nidaamyada kumbiyuutarka.\n- Qod. 21–24: Hababka baaritaanka iyo maaraynta caddaynta elektarooniga ah."
+    }
+  },
+  {
+    "external_ref": "R11",
+    "category": "legal",
+    "status": "published",
+    "source_type": "researched",
+    "source_provenance": "FDRE Hate Speech & Disinformation Prevention Proc. No. 1185/2020 — Tier A, Suitability (ii)",
+    "tags": [
+      "primary_source",
+      "suitability:(ii)",
+      "C2",
+      "C11",
+      "local",
+      "tier:A"
+    ],
+    "contacts": [],
+    "external_links": [
+      {
+        "label": "MoJ Portal (In Force)",
+        "url": "https://justice.gov.et/en/law/hate-speech-and-disinformation-prevention-and-suppression-proclamation/",
+        "lang": "en",
+        "format": "HTML"
+      },
+      {
+        "label": "MoJ Bilingual PDF",
+        "url": "https://justice.gov.et/wp-content/uploads/2025/02/አዋጅ-ቁጥር-1185-2012.pdf",
+        "lang": "multi",
+        "format": "PDF"
+      }
+    ],
+    "translation_review_status": {
+      "en": "human_reviewed",
+      "am": "draft",
+      "om": "draft",
+      "ti": "draft",
+      "so": "draft"
+    },
+    "title_i18n": {
+      "en": "Hate Speech and Disinformation Prevention & Suppression Proclamation (No. 1185/2020)",
+      "am": "የጥላቻ ንግግር እና የሐሰተኛ መረጃ ስርጭት መከላከያ አዋጅ (1185/2012)",
+      "om": "Labsii Ittisaa fi To'annoo Dubbii Jibbinsaa fi Odeeffannoo Sobaa (1185/2020)",
+      "ti": "ኣዋጅ ምክልኻል ጽልኢ ዘረባን ሓሶት ሓበሬታን (1185/2012)",
+      "so": "Bayaanka Ka-hortagga Hadalka Nacaybka iyo Wararka Beenta ah (1185/2020)"
+    },
+    "summary_i18n": {
+      "en": "Prohibits deliberate hate speech and disinformation online/offline inciting violence, hatred, or discrimination (companion plain-language guide: PPE R39).",
+      "am": "ዓመፅን፣ ጥላቻን ወይም መድልዎን የሚያነሳሳ የጥላቻ ንግግር እና የሐሰተኛ መረጃ ስርጭትን ይከለክላል።",
+      "om": "Dubbii jibbinsaa fi odeeffannoo sobaa jeequmsa ykn loogii kakaasu ni dhorka.",
+      "ti": "ዓመጽ ወይ ኣድልዎ ዘለዓዕል ዘረባ ጽልእን ናይ ሓሶት ሓበሬታን ይኽልክል።",
+      "so": "Wuxuu mamnuucayaa hadalka nacaybka ah iyo wararka beenta ah ee kicinaya rabshad ama takoor."
+    },
+    "body_i18n": {
+      "en": "Defines and prohibits deliberate dissemination of hate speech and disinformation across broadcast, print, and social media platforms when promoting hatred, discrimination, or attack against protected groups.\nSee R39 (PPE Ethiopia Social Media Field Guide) for plain-language social media reporting steps.",
+      "am": "በተጠበቁ ቡድኖች ላይ ጥላቻን፣ መድልዎን ወይም ጥቃትን በሚያበረታታ መልኩ የጥላቻ ንግግርን እና ሐሰተኛ መረጃን በብሮድካስት፣ በሕትመት እና በማኅበራዊ ሚዲያ መድረኮች ሆን ብሎ ማሰራጨትን ይገልጻል እንዲሁም ይከለክላል።\nቀላል የማኅበራዊ ሚዲያ ሪፖርት አደራረግ ደረጃዎችን ለማግኘት R39 (PPE Ethiopia Social Media Field Guide) ይመልከቱ።",
+      "om": "Yeroo jibbansa, loogii ykn haleellaa gareewwan eegamoo irratti kakaasu tamsaasa haasaa jibbaa fi odeeffannoo sobaa miidiyaa bifa hundaa (broadcast, maxxansaa fi miidiyaa hawaasaa) irratti ta'e jedhamee raawwatamu hiikaa fi ni dhorka.\nTarkaanfiiwwan gabaasa miidiyaa hawaasaa salphaaf R39 (PPE Ethiopia Social Media Field Guide) ilaali.",
+      "ti": "ኣብ ልዕሊ ዝተሓለዉ ጉጅለታት ጽልኢ፣ ኣድልዎ ወይ መጥቃዕቲ ዝድርኽ ዘረባ ጽልእን ናይ ሓሶት ሓበሬታን ብብሮድካስት፣ ሕትመትን ማሕበራዊ ሚድያን ደይመደይ ኢልካ ምዝርጋሕ ይትርጉምን ይኽልክልን።\nንቀሊል ደረጃታት ጸብጻብ ማሕበራዊ ሚድያ R39 (PPE Ethiopia Social Media Field Guide) ተመልከቱ።",
+      "so": "Waxay qeexdaa oo mamnuucdaa faafinta ula-kaca ah ee hadalka nacaybka iyo wararka been abuurka ah ee baraha warbaahinta, daabacaadda, iyo baraha bulshada marka ay dhiirigelinayaan nacayb, takoorid, ama weerar ka dhan ah kooxaha la ilaaliyo.\nEeg R39 (PPE Ethiopia Social Media Field Guide) tallaabooyinka warbixinta baraha bulshada oo luqad fudud ah."
+    }
+  },
+  {
+    "external_ref": "R12",
+    "category": "legal",
+    "status": "published",
+    "source_type": "researched",
+    "source_provenance": "FDRE Prevention & Suppression of Trafficking Proc. No. 1178/2020 — Tier A, Suitability (ii)",
+    "tags": [
+      "primary_source",
+      "suitability:(ii)",
+      "C2",
+      "C14",
+      "C1",
+      "trafficking",
+      "local",
+      "tier:A"
+    ],
+    "contacts": [
+      {
+        "label": "EWLA National Hotline",
+        "number": "7711"
+      }
+    ],
+    "external_links": [
+      {
+        "label": "MoJ Official Bilingual PDF",
+        "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1178-2012.pdf",
+        "lang": "multi",
+        "format": "PDF"
+      },
+      {
+        "label": "MoJ Law Page",
+        "url": "https://justice.gov.et/en/law/prevention-and-suppression-of-trafficking-in-persons-and-smuggling-of-persons-proclamation/",
+        "lang": "en",
+        "format": "HTML"
+      }
+    ],
+    "translation_review_status": {
+      "en": "human_reviewed",
+      "am": "draft",
+      "om": "draft",
+      "ti": "draft",
+      "so": "draft"
+    },
+    "title_i18n": {
+      "en": "Prevention & Suppression of Trafficking in Persons & Smuggling (Proc. No. 1178/2020)",
+      "am": "በሰዎች የመነገድ እና ሰዎችን በሕገ-ወጥ መንገድ የማሻገር ወንጀል መከላከያ አዋጅ (1178/2012)",
+      "om": "Labsii Ittisaa fi To'annoo Daddabarsa Namootaa (Labsii 1178/2020)",
+      "ti": "ኣዋጅ ምክልኻል ዘይሕጋዊ ንግድን ምስግጋርን ሰባት (1178/2012)",
+      "so": "Bayaanka Ka-hortagga Tahriibinta iyo Ka-ganacsiga Dadka (1178/2020)"
+    },
+    "summary_i18n": {
+      "en": "Active primary statute replacing Proc. 909/2015: mandates victim rehabilitation (Art. 24), witness protection (Art. 25), and court-ordered victim compensation (Art. 26).",
+      "am": "የሰዎች ዝውውር ሰለባዎች የመልሶ ማቋቋም (አንቀጽ 24)፣ የምስክር ጥበቃ (25) እና የፍርድ ቤት ካሣ (26) መብትን የሚደነግግ አዋጅ።",
+      "om": "Mirga dandamannaa miidhamtootaa (K. 24), eegumsa ragaa (25) fi beenyaa manni murtii murteessu (26) ni mirkaneessa.",
+      "ti": "ንግዳያት ዳግመ-ምጥያሽ (ዓ. 24)፣ ሓለዋ ምስክር (25)ን ካሕሳ ቤት-ፍርድን (26) ዝውስን ኣዋጅ።",
+      "so": "Wuxuu dammaanad qaadayaa baxnaaninta dhibbanayaasha (Qod. 24), ilaalinta markhaatiyaasha (25), iyo magdhowga (26)."
+    },
+    "body_i18n": {
+      "en": "Supersedes Criminal Code Art. 597 / Proc. 909/2015 as Ethiopia's current anti-trafficking law:\n- Art. 24(1): Victim protection, shelter/medical care, and rehabilitation.\n- Art. 25: Witness and whistleblower protection linking to Proclamation No. 699/2010.\n- Art. 26(1): Court-ordered financial compensation for trafficking survivors.",
+      "am": "የወንጀል ሕግ አንቀጽ 597ን / አዋጅ 909/2015ን በመተካት የኢትዮጵያ ወቅታዊ ፀረ-ሕገወጥ የሰዎች ዝውውር ሕግ ሆኖ ያገለግላል:\n- አንቀጽ 24(1): የተጎጂዎች ጥበቃ፣ መጠለያ/የሕክምና እንክብካቤ እና መልሶ ማቋቋም።\n- አንቀጽ 25: ከአዋጅ ቁጥር 699/2010 ጋር የተያያዘ የምስክሮች እና የጠቋሚዎች ጥበቃ።\n- አንቀጽ 26(1): ለሰዎች ዝውውር ተጎጂዎች በፍርድ ቤት የሚታዘዝ የገንዘብ ካሣ።",
+      "om": "Seera Yakkaa Kwt. 597 / Labsii 909/2015 bakka bu'uun seera farra daldala namootaa Itoophiyaa yeroo ammaa ta'eera:\n- Kwt. 24(1): Eegumsa miidhamtootaa, mana nageenyaa/kunuunsa yaalaa fi deebisanii dhaabuu.\n- Kwt. 25: Eegumsa ragootaa fi eertootaa Labsii Lak. 699/2010 waliin walqabate.\n- Kwt. 26(1): Beenyaa maallaqaa mana murtiitiin miidhamtoota daldala namootaatiif ajajamu.",
+      "ti": "ንሕጊ ገበን ዓንቀጽ 597 / ኣዋጅ 909/2015 ብምትካእ ናይዚ እዋን ጸረ-ንግዲ ሰባት ሕጊ ኢትዮጵያ እዩ:\n- ዓንቀጽ 24(1): ሓለዋ ተጎዳእቲ፣ መጽለሊ/ሕክምናዊ ክንክንን ምሕዋይን።\n- ዓንቀጽ 25: ምስ ኣዋጅ ቁጽሪ 699/2010 ዝተኣሳሰር ሓለዋ መሰኻኽርን ሓበርትን።\n- ዓንቀጽ 26(1): ንተጎዳእቲ ንግዲ ሰባት ብቤት ፍርዲ ዝእዘዝ ገንዘባዊ ካሕሳ።",
+      "so": "Waxay beddeshaa Xeerka Ciqaabta Qod. 597 / Baaqa 909/2015 iyadoo noqotay sharciga hadda ee ka hortagga ka-ganacsiga dadka ee Itoobiya:\n- Qod. 24(1): Ilaalinta dhibbanayaasha, hoyga/daryeelka caafimaadka, iyo dhaqan-celinta.\n- Qod. 25: Ilaalinta markhaatiyaasha iyo xog-bixiyayaasha oo ku xiran Baaqa Lambar 699/2010.\n- Qod. 26(1): Magdhow lacageed oo maxkamaddu u xukunto badbaadayaasha ka-ganacsiga dadka."
+    }
+  },
+  {
+    "external_ref": "R13",
+    "category": "legal",
+    "status": "pending_review",
+    "source_type": "researched",
+    "source_provenance": "FDRE Proc. No. 699/2010 & Reg. No. 371/2008 E.C. — Tier A (Proc. text pending)",
+    "tags": [
+      "primary_source",
+      "suitability:(iii)",
+      "C2",
+      "C1",
+      "C10",
+      "local",
+      "tier:A"
+    ],
+    "contacts": [],
+    "external_links": [
+      {
+        "label": "Regulation No. 371/2008 E.C. (MoJ PDF)",
+        "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-371-2008.pdf",
+        "lang": "multi",
+        "format": "PDF"
+      }
+    ],
+    "translation_review_status": {
+      "en": "human_reviewed",
+      "am": "draft",
+      "om": "draft",
+      "ti": "draft",
+      "so": "draft"
+    },
+    "title_i18n": {
+      "en": "Protection of Witnesses & Whistleblowers (Proc. No. 699/2010 & Reg. 371/2008 E.C.)",
+      "am": "የምስክሮች እና የጠቋሚዎች ጥበቃ (አዋጅ ቁጥር 699/2010 እና ደንብ ቁጥር 371/2008 ዓ.ም.)",
+      "om": "Eegumsa Ragootaa fi Eertootaa (Labsii Lak. 699/2010 fi Dambii Lak. 371/2008 A.L.I)",
+      "ti": "ሓለዋ መሰኻኽርን ሓበርትን (ኣዋጅ ቁጽሪ 699/2010ን ደንቢ ቁጽሪ 371/2008 ዓ.ም.ን)",
+      "so": "Ilaalinta Markhaatiyaasha & Xog-bixiyayaasha (Baaqa Lam. 699/2010 & Xeerka 371/2008 E.C.)"
+    },
+    "summary_i18n": {
+      "en": "Establishes criminal witness and whistleblower protection measures (pending full Proc. 699/2010 primary PDF retrieval in Batch 3).",
+      "am": "የወንጀል ምስክሮች እና ጠቋሚዎች ጥበቃ እርምጃዎችን ያስቀምጣል (ዋናው የአዋጅ 699/2010 PDF በBatch 3 እስኪገኝ ድረስ)።",
+      "om": "Tarkaanfiiwwan eegumsa ragootaa fi eertootaa yakkaa tuma (hanga PDF jalqabaa Labsii 699/2010 Batch 3 keessatti argamutti).",
+      "ti": "ስጉምትታት ሓለዋ መሰኻኽርን ሓበርትን ገበን የቐምጥ (ቀዳማይ PDF ኣዋጅ 699/2010 ኣብ Batch 3 ክሳብ ዝርከብ)።",
+      "so": "Waxay dejisaa tallaabooyinka ilaalinta markhaatiyaasha dembiyada iyo xog-bixiyayaasha (iyadoo la sugayo helitaanka PDF-ka koowaad ee Baaqa 699/2010 ee Batch 3)."
+    },
+    "body_i18n": {
+      "en": "Regulation No. 371/2008 E.C. operationalizes witness and whistleblower protection during criminal investigations and trials (invoked by Anti-Trafficking Proc. 1178/2020 Art. 25). Held in pending_review until the primary Proclamation No. 699/2010 text is verified.",
+      "am": "ደንብ ቁጥር 371/2008 ዓ.ም. በወንጀል ምርመራ እና ክስ ሂደት ወቅት የምስክሮችን እና የጠቋሚዎችን ጥበቃ ተግባራዊ ያደርጋል (በፀረ-ሕገወጥ ሰዎች ዝውውር አዋጅ 1178/2020 አንቀጽ 25 ተጠቅሷል)። ዋናው የአዋጅ ቁጥር 699/2010 ጽሑፍ እስኪረጋገጥ ድረስ በpending_review ተይዟል።",
+      "om": "Dambiin Lak. 371/2008 A.L.I yeroo qorannoo yakkaa fi adeemsa himannaa eegumsa ragootaa fi eertootaa hojiirra oolcha (Labsii Farra Daldala Namootaa 1178/2020 Kwt. 25tiin eerame). Hanga barruun Labsii Lak. 699/2010 mirkanaa'utti pending_review keessatti eegama.",
+      "ti": "ደንቢ ቁጽሪ 371/2008 ዓ.ም. ኣብ እዋን ምርመራ ገበንን ከይዲ ቤት ፍርድን ሓለዋ መሰኻኽርን ሓበርትን ኣብ ግብሪ የውዕል (ብኣዋጅ ጸረ-ንግዲ ሰባት 1178/2020 ዓንቀጽ 25 ተጠቒሱ)። ቀዳማይ ጽሑፍ ኣዋጅ ቁጽሪ 699/2010 ክሳብ ዝረጋገጽ ኣብ pending_review ተታሒዙ ኣሎ።",
+      "so": "Xeerka Lambar 371/2008 E.C. wuxuu dhaqan-geliyaa ilaalinta markhaatiyaasha iyo xog-bixiyayaasha inta lagu jiro baaritaannada dembiyada iyo maxkamadeynta (waxaa soo xigtay Baaqa Ka-hortagga Ka-ganacsiga Dadka 1178/2020 Qod. 25). Waxaa lagu hayaa pending_review ilaa la xaqiijiyo qoraalka koowaad ee Baaqa Lambar 699/2010."
+    }
+  },
+  {
+    "external_ref": "R15",
+    "category": "legal",
+    "status": "published",
+    "source_type": "researched",
+    "source_provenance": "IOM Ethiopia (July 2024) — Tier A, Suitability (ii)",
+    "tags": [
+      "primary_source",
+      "suitability:(ii)",
+      "C2",
+      "C14",
+      "C1",
+      "C15",
+      "local",
+      "tier:A"
+    ],
+    "contacts": [],
+    "external_links": [
+      {
+        "label": "IOM Ethiopia Migrant Access to Justice Guide (PDF)",
+        "url": "https://ethiopia.iom.int/sites/g/files/tmzbdl996/files/documents/2024-07/formatted-practical-guide-on-access-to-justice-and-reporting-mechanism-14032488.pdf",
+        "lang": "en",
+        "format": "PDF"
+      }
+    ],
+    "translation_review_status": {
+      "en": "human_reviewed",
+      "am": "draft",
+      "om": "draft",
+      "ti": "draft",
+      "so": "draft"
+    },
+    "title_i18n": {
+      "en": "IOM Ethiopia: Practical Guide on Access to Justice & Reporting for Migrant Workers (2024)",
+      "am": "የአይኦኤም ኢትዮጵያ፦ ለስደተኛ ሠራተኞች የፍትሕ ተደራሽነት እና ሪፖርት አቀራረብ መመሪያ (2024)",
+      "om": "IOM Itoophiyaa: Qajeelfama Haqaa fi Beeksisa Hojjattoota Godaantotaa (2024)",
+      "ti": "IOM ኢትዮጵያ፦ መምርሒ ተበጻሕነት ፍትሕን ጸብጻብን ንስደተኛታት ሰራሕተኛታት (2024)",
+      "so": "IOM Itoobiya: Hagaha Helitaanka Caddaaladda ee Shaqaalaha Muhaajiriinta (2024)"
+    },
+    "summary_i18n": {
+      "en": "Explains reporting mechanisms, legal remedies, and referral channels in Ethiopia specifically for migrant workers and returnees.",
+      "am": "ለስደተኛ ሠራተኞች እና ተመላሾች በኢትዮጵያ የሪፖርት ማድረጊያ መንገዶችንና የሕግ መፍትሔዎችን የሚያብራራ መመሪያ።",
+      "om": "Hojjattoota godaantotaa fi deebi'aniif karaa beeksisaa fi furmaata seeraa Itoophiyaa keessaa ibsa.",
+      "ti": "ንስደተኛታት ሰራሕተኛታትን ተመለስትን ኣብ ኢትዮጵያ መገድታት ጸብጻብን ሕጋዊ ፍታሕን የብርህ።",
+      "so": "Waxay sharraxaysaa hababka warbixinta iyo daawooyinka sharciga ee shaqaalaha muhaajiriinta iyo soo noqdayasha."
+    },
+    "body_i18n": {
+      "en": "2024 operational guide developed for migrant workers, returnees, and frontline case workers in Ethiopia detailing how to report abuse, exploitation, or trafficking and access remedies under Ethiopian law.",
+      "am": "በኢትዮጵያ ለስደተኛ ሠራተኞች፣ ተመላሾች እና የፊት መስመር የጉዳይ ሠራተኞች በ2024 የተዘጋጀ የአሠራር መመሪያ ሲሆን ጥቃትን፣ ብዝበዛን ወይም ሕገ-ወጥ ዝውውርን እንዴት ሪፖርት ማድረግ እና በኢትዮጵያ ሕግ መሠረት መፍትሔ ማግኘት እንደሚቻል ያብራራል።",
+      "om": "Qajeelfama hojii bara 2024 hojjettoota godaantotaa, deebi'tootaa fi hojjettoota dhimmaa Itoophiyaatiif qophaa'e kan miidhaa, saamicha ykn daldala namootaa akkamitti akka gabaasanii fi seera Itoophiyaa jalatti furmaata argatan ibsu.",
+      "ti": "ንስደተኛታት ሰራሕተኛታት፣ ተመለስትን ናይ ቅድሚት ሰራሕተኛታት ጉዳይን ኣብ ኢትዮጵያ ዝተዳለወ ናይ 2024 መምርሒ ስራሕ ኮይኑ መጥቃዕቲ፣ ምዝመዛ ወይ ንግዲ ሰባት ከመይ ከም ዝሕበርን ብሕጊ ኢትዮጵያ መፍትሒ ከም ዝርከብን የብርህ።",
+      "so": "Buug-gacmeedka hawlgalka ee 2024 oo loo diyaariyey shaqaalaha muhaajiriinta ah, kuwa soo laabtay, iyo shaqaalaha kiisaska safka hore ee Itoobiya kaasoo faahfaahinaya sida loo soo sheego xadgudubka, ka-faa'iidaysiga, ama ka-ganacsiga loona helo xalalka sharciga Itoobiya."
+    }
+  },
+  {
+    "external_ref": "R16",
+    "category": "legal",
+    "status": "published",
+    "source_type": "researched",
+    "source_provenance": "Ethiopian Human Rights Commission (EHRC) & AAU School of Law (2020–2026) — Tier A",
+    "tags": [
+      "primary_source",
+      "suitability:(iii)",
+      "C2",
+      "C6",
+      "C1",
+      "local",
+      "tier:A"
+    ],
+    "contacts": [
+      {
+        "label": "EHRC Human Rights Line (verify hours)",
+        "number": "7307"
+      }
+    ],
+    "external_links": [
+      {
+        "label": "EHRC GBV Complaint Reception (Amharic)",
+        "url": "https://ehrc.org/%E1%8C%BE%E1%89%B3%E1%8A%95-%E1%88%98%E1%88%A0%E1%88%A8%E1%89%B5-%E1%8B%AB%E1%8B%B0%E1%88%A8%E1%8C%89-%E1%8C%A5%E1%89%83%E1%89%B6%E1%89%BD-%E1%8A%A0%E1%89%A4%E1%89%B1%E1%89%B3-%E1%89%85%E1%89%A0/",
+        "lang": "am",
+        "format": "HTML"
+      },
+      {
+        "label": "AAU Legal Aid Overview (FES PDF)",
+        "url": "https://ethiopia.fes.de/fileadmin/user_upload/pdf-publications/Ethiopian_Human_Rights_Law_Series_Vol._XII_2020.pdf",
+        "lang": "en",
+        "format": "PDF"
+      }
+    ],
+    "translation_review_status": {
+      "en": "human_reviewed",
+      "am": "draft",
+      "om": "draft",
+      "ti": "draft",
+      "so": "draft"
+    },
+    "title_i18n": {
+      "en": "EHRC GBV Complaint Principles & University Free Legal Aid Clinics",
+      "am": "የኢሰመኮ (EHRC) የGBV አቤቱታ መርሆዎች እና የአዲስ አበባ ዩኒቨርሲቲ ነጻ የሕግ እርዳታ ክሊኒኮች",
+      "om": "Qajeelfama Iyyannoo GBV EHRC fi Kilinikoota Seeraa Bilisaa Yuunivarsiitii",
+      "ti": "መርሆታት ጥርዓን GBV ኮሚሽን ሰብኣዊ መሰላት (EHRC)ን ነጻ ክሊኒክ ሕጊ ዩኒቨርሲቲን",
+      "so": "Mabaadi'da Cabashooyinka GBV ee EHRC & Rugaha Caawinta Sharciga ee Jaamacadaha"
+    },
+    "summary_i18n": {
+      "en": "Outlines EHRC human rights complaint investigation (for women/children outside active court proceedings) and Addis Ababa University free legal aid clinics.",
+      "am": "የኢሰመኮን የሰብዓዊ መብት አቤቱታ አቀባበል እና የአዲስ አበባ ዩኒቨርሲቲ ነጻ የሕግ ድጋፍ ክሊኒኮችን ይገልጻል።",
+      "om": "Qorannoo iyyannoo mirga namoomaa EHRC fi kilinika seeraa bilisaa AAU (6 Kiiloo) ibsa.",
+      "ti": "ኣቀባብላ ጥርዓን ሰብኣዊ መሰላት EHRCን ነጻ ሕጋዊ ሓገዝ ዩኒቨርሲቲ ኣዲስ ኣበባን የብርህ።",
+      "so": "Waxay sharraxaysaa baaritaanka cabashooyinka EHRC iyo rugaha gargaarka sharciga ee AAU (6 Kilo)."
+    },
+    "body_i18n": {
+      "en": "- Ethiopian Human Rights Commission (EHRC): Investigates human rights and women/children abuse complaints where cases are not already pending in court (Proc. No. 210/2000 as amended).\n- AAU School of Law Legal Aid Clinic: Main Campus (6 Kilo), King George VI St., Addis Ababa (confirm walk-in hours before attending).",
+      "am": "- የኢትዮጵያ ሰብዓዊ መብቶች ኮሚሽን (EHRC): በፍርድ ቤት በሂደት ላይ ያልሆኑ የሰብዓዊ መብቶች እና የሴቶች/ሕፃናት ጥቃት ቅሬታዎችን ይመረምራል (በተሻሻለው አዋጅ ቁጥር 210/2000 መሠረት)።\n- የአዲስ አበባ ዩኒቨርሲቲ የሕግ ትምህርት ቤት የሕግ እገዛ ክሊኒክ: ዋናው ካምፓስ (6 ኪሎ), ኪንግ ጆርጅ 6ኛ ጎዳና, አዲስ አበባ (ከመሄድዎ በፊት የሥራ ሰዓቱን ያረጋግጡ)።",
+      "om": "- Komishinii Mirga Namoomaa Itoophiyaa (EHRC): Dhimma mana murtiitti hin ilaalamaa jirre irratti komii mirga namoomaa fi miidhaa dubartootaa/daa'immanii qorata (Labsii Lak. 210/2000 akka haaromfametti).\n- Kilinika Deeggarsa Seeraa Mana Barumsaa Seeraa Yuunivarsiitii Finfinnee: Kaampaasii Ijoo (6 Kiiloo), Daandii King George VI, Finfinnee (osoo hin deemin sa'aatii hojii mirkaneeffadhu).",
+      "ti": "- ኮሚሽን ሰብኣዊ መሰላት ኢትዮጵያ (EHRC): ኣብ ቤት ፍርዲ ኣብ ከይዲ ዘይብሎም ጉዳያት ጥርዓን ሰብኣዊ መሰላትን መጥቃዕቲ ደቂ ኣንስትዮ/ቆልዑን ይምርምር (ብዝተመሓየሸ ኣዋጅ ቁጽሪ 210/2000)።\n- ክሊኒክ ሕጋዊ ሓገዝ ቤት ትምህርቲ ሕጊ ዩኒቨርሲቲ ኣዲስ ኣበባ: ቀንዲ ካምፓስ (6 ኪሎ)፣ ጎደና ኪንግ ጆርጅ 6ይ፣ ኣዲስ ኣበባ (ቅድሚ ምኻድኩም ሰዓታት ስራሕ ኣረጋግጹ)።",
+      "so": "- Guddiga Xuquuqul Insaanka Itoobiya (EHRC): Wuxuu baaraa cabashooyinka xuquuqda aadanaha iyo xadgudubka haweenka/carruurta haddii aysan kiisasku horay maxkamadda uga furnayn (Baaqa Lam. 210/2000 sidii wax looga beddelay).\n- Rugta Gargaarka Sharciga ee Dugsiga Sharciga Jaamacadda Addis Ababa: Xarunta Dhexe (6 Kilo), Waddada King George VI, Addis Ababa (xaqiiji saacadaha booqashada ka hor intaadan tegin)."
+    }
+  },
+  {
+    "external_ref": "R17",
+    "category": "social",
+    "status": "published",
+    "source_type": "researched",
+    "source_provenance": "MoWSA / ENWS / UNFPA / UN Women (2025 Final) — Tier A, Suitability (ii)",
+    "tags": [
+      "primary_source",
+      "suitability:(ii)",
+      "C6",
+      "C4",
+      "C5",
+      "C10",
+      "C14",
+      "shelters",
+      "local",
+      "tier:A"
+    ],
+    "contacts": [
+      {
+        "label": "EWLA Referral Hotline",
+        "number": "7711"
+      }
+    ],
+    "external_links": [
+      {
+        "label": "UN Women ENWS Shelter SOPs (2025 Final PDF)",
+        "url": "https://africa.unwomen.org/sites/default/files/2026-09/sop_short_version_english_enws_2025_final.pdf",
+        "lang": "en",
+        "format": "PDF"
+      }
+    ],
+    "translation_review_status": {
+      "en": "human_reviewed",
+      "am": "draft",
+      "om": "draft",
+      "ti": "draft",
+      "so": "draft"
+    },
+    "title_i18n": {
+      "en": "National SOPs for Shelter Services to Women & Girls Survivors in Ethiopia (ENWS 2025)",
+      "am": "በኢትዮጵያ ለጥቃት ተጎጂ ሴቶችና ልጃገረዶች የሚሰጥ የመጠለያ አገልግሎት ብሔራዊ SOP (2025)",
+      "om": "SOP Biyyaalessaa Tajaajila Dawoo Dubartootaa fi Shamarranii Itoophiyaa (ENWS 2025)",
+      "ti": "ሃገራዊ SOP ኣገልግሎት መዕቆቢ ንደቂ-ኣንስትዮን ኣዋልድን ኣብ ኢትዮጵያ (2025)",
+      "so": "Habraacyada Qaranka ee Adeegyada Hoyga Haweenka & Gabdhaha ee Itoobiya (2025)"
+    },
+    "summary_i18n": {
+      "en": "2025 national standards governing confidential safe houses in Ethiopia—intake, security/safety plans, psychosocial care, skills training, and CRSV/returnee care.",
+      "am": "በኢትዮጵያ ምስጢራዊ መጠለያዎችን፣ የመግቢያ ሂደቶችን፣ የደህንነት ዕቅዶችን እና የክህሎት ሥልጠናን የሚገዛ የ2025 ብሔራዊ መመሪያ።",
+      "om": "Ulaagaalee dawoo iccitii bara 2025—simannaa, karoora nageenyaa, gorsa fi leenjii ogummaa ibsa.",
+      "ti": "መዐቀኒታት ምስጢራዊ መዕቆቢታት 2025—ኣተሓሕዛ፣ መደብ ድሕነትን ስልጠና ሞያን የብርህ።",
+      "so": "Heerarka qaranka ee 2025 ee hoyga qarsoodiga ah—soo-gelidda, qorshooyinka amniga, iyo tababarrada."
+    },
+    "body_i18n": {
+      "en": "66+ page official shelter standard developed by MoWSA, Ethiopian Network of Women's Shelters (ENWS), UNFPA, and UN Women.\nDefines survivor risk assessments, security protocols (confidential addresses), health/psychosocial linkages, economic empowerment, and care for CRSV and returnee survivors.\nT4 #12 Note: While SOP Standard 11 references risk-assessed reconciliation, survivor autonomy and personal safety always take strict priority.",
+      "am": "በMoWSA፣ በኢትዮጵያ የሴቶች መጠለያዎች መረብ (ENWS)፣ በUNFPA እና በUN Women የተዘጋጀ ከ66 ገጽ በላይ ኦፊሴላዊ የመጠለያ ደረጃ።\nየተጎጂዎችን የአደጋ ግምገማ፣ የደህንነት ፕሮቶኮሎችን (ሚስጥራዊ አድራሻዎችን)፣ የጤና/ሥነ-ልቦና ትስስሮችን፣ የኢኮኖሚ ማብቃትን እና ከግጭት ጋር ለተያያዘ ፆታዊ ጥቃት (CRSV) እና ተመላሽ ተጎጂዎች የሚደረግ እንክብካቤን ይገልጻል።\nT4 #12 ማስታወሻ: የSOP መስፈርት 11 ስጋትን የገመገመ እርቅን ቢጠቅስም፣ የተጎጂዋ ራስን የመወሰን ነፃነት እና የግል ደህንነት ሁልጊዜ ጥብቅ ቅድሚያ ይሰጣቸዋል።",
+      "om": "Istaandardii mana nageenyaa (shelter) ofiisaa fuula 66+ kan MoWSA, Waldaa Manneen Nageenyaa Dubartootaa Itoophiyaa (ENWS), UNFPA fi UN Womeniin qophaa'e.\nMadaallii balaa miidhamtootaa, pirootokoolii nageenyaa (teessoo iccitii), walitti hidhamiinsa fayyaa/xiin-sammuu, humneessuu dinagdee fi kunuunsa miidhamtoota CRSV fi deebi'tootaa ibsa.\nHubachiisa T4 #12: Istaandardiin SOP 11 araara balaa madaalame eerus, murtoon bilisaa fi nageenyi dhuunfaa miidhamaa yeroo hunda dursa cimaa qaba.",
+      "ti": "ብMoWSA፣ መርበብ መጽለሊ ደቂ ኣንስትዮ ኢትዮጵያ (ENWS)፣ UNFPAን UN Womenን ዝተዳለወ ልዕሊ 66 ገጽ ወግዓዊ መዐቀኒ መጽለሊ።\nገምጋም ሓደጋ ተጎዳእቲ፣ ፕሮቶኮላት ድሕነት (ምስጢራዊ ኣድራሻታት)፣ ምትእስሳር ጥዕና/ስነ-ኣእምሮ፣ ቁጠባዊ ምሕያልን ክንክን ንCRSVን ተመለስቲ ተጎዳእትን የነጽር።\nመዘኻኸሪ T4 #12: መዐቀኒ SOP 11 ብሓደጋ ዝተገምገመ ዕርቂ እኳ እንተጠቐሰ፣ ርእሰ-ውሳኔን ውልቃዊ ድሕነትን ተጎዳኢ ኩሉ ግዜ ጽኑዕ ቀዳምነት ይወሃቦም።",
+      "so": "Halbeegga rasmiga ah ee hoyga ee ka badan 66 bog oo ay diyaariyeen MoWSA, Shabakadda Hoyga Haweenka Itoobiya (ENWS), UNFPA, iyo UN Women.\nWaxay qeexdaa qiimeynta khatarta badbaadayaasha, hab-maamuuska amniga (cinwaannada qarsoodiga ah), isku-xirka caafimaadka/nafsiga, awood-siinta dhaqaalaha, iyo daryeelka CRSV iyo badbaadayaasha soo laabtay.\nFiiro gaar ah T4 #12: In kasta oo Halbeegga SOP 11 uu tixraaco dib-u-heshiisiin khatarta la qiimeeyey, madax-bannaanida badbaadaha iyo badbaadada shakhsi ahaaneed ayaa had iyo jeer leh mudnaanta koowaad ee adag."
+    }
+  },
+  {
+    "external_ref": "R18",
+    "category": "social",
+    "status": "published",
+    "source_type": "researched",
+    "source_provenance": "Ethiopia Protection Cluster / UNHCR (2021) — Tier A, Suitability (ii)",
+    "tags": [
+      "primary_source",
+      "suitability:(ii)",
+      "C6",
+      "C4",
+      "C14",
+      "wgss",
+      "local",
+      "tier:A"
+    ],
+    "contacts": [
+      {
+        "label": "UNHCR Addis GBV (Refugees)",
+        "number": "0905012823"
+      }
+    ],
+    "external_links": [
+      {
+        "label": "WGSS Minimum Standards Ethiopia (ReliefWeb PDF)",
+        "url": "https://reliefweb.int/report/ethiopia/women-and-girls-friendly-spaces-minimum-standards",
+        "lang": "en",
+        "format": "PDF"
+      }
+    ],
+    "translation_review_status": {
+      "en": "human_reviewed",
+      "am": "draft",
+      "om": "draft",
+      "ti": "draft",
+      "so": "draft"
+    },
+    "title_i18n": {
+      "en": "Women and Girls Friendly Spaces (WGSS) — Minimum Standards in Ethiopia",
+      "am": "የሴቶችና ልጃገረዶች ደህንነታቸው የተጠበቀ ቦታዎች (WGSS) — በኢትዮጵያ ዝቅተኛ መስፈርቶች",
+      "om": "Iddoo Nageenya Dubartootaa fi Shamarranii (WGSS) — Ulaagaa Xiqqaa Itoophiyaa",
+      "ti": "ውሑስ ቦታታት ደቂ-ኣንስትዮን ኣዋልድን (WGSS) — ዝተሓተ መዐቀኒ ኢትዮጵያ",
+      "so": "Goobaha Badbaadada Haweenka iyo Gabdhaha (WGSS) — Heerarka Ugu Yar ee Itoobiya"
+    },
+    "summary_i18n": {
+      "en": "Sets safety, privacy, female-staffed facilitation, peer support, and consent-based referral standards for daytime Women & Girls' Safe Spaces across Ethiopia.",
+      "am": "በኢትዮጵያ ውስጥ ላሉ የቀን የሴቶች ደህንነታቸው የተጠበቀ ቦታዎች (WGSS) የግላዊነት፣ የሴት አመቻቾች እና የሪፈራል መስፈርቶችን ያስቀምጣል።",
+      "om": "Ulaagaalee iccitii, tajaajila dubartootaan kennamu fi ergama fedhii irratti hundaa'e WGSS ibsa.",
+      "ti": "ንናይ መዓልቲ WGSS መዐቀኒታት ግላውነት፣ ደቂ-ኣንስትዮ ኣወሃሃድትን ብፍቓድ ዝግበር ሪፈራልን የብርህ።",
+      "so": "Waxay dejisaa heerarka qarsoodiga iyo taageerada asaagga ee goobaha WGSS."
+    },
+    "body_i18n": {
+      "en": "Explains what women and girls can expect inside a humanitarian or community WGSS: confidential private corners for disclosure, daytime peer support and skills sessions, zero-cost participation, and non-coercive referrals to medical and legal care.",
+      "am": "ሴቶች እና ልጃገረዶች በሰብዓዊ እርዳታ ወይም በማኅበረሰብ WGSS ውስጥ ምን መጠበቅ እንደሚችሉ ያብራራል: ጉዳይን ለማጋራት ሚስጥራዊ የግል ማዕዘኖች፣ የቀን የእኩዮች ድጋፍ እና የክህሎት ክፍለ-ጊዜዎች፣ ያለምንም ክፍያ ተሳትፎ እና ወደ ሕክምናና የሕግ እንክብካቤ ያለማስገደድ የሚደረጉ ቅብብሎሾች።",
+      "om": "Waan dubartoonnii fi shamarran WGSS gargaarsa namoomaa ykn hawaasaa keessatti eeggatan ibsa: golee dhuunfaa iccitii keessatti himachuuf, deeggarsa hiriyaa fi leenjii ogummaa guyyaa, hirmaannaa bilisaa fi ergguu dirqama hin qabne gara yaalaa fi deeggarsa seeraa.",
+      "ti": "ደቂ ኣንስትዮን ኣዋልድን ኣብ ሰብኣዊ ረድኤት ወይ ማሕበረሰባዊ WGSS እንታይ ክጽበያ ከም ዝኽእላ የብርህ: ንምግላጽ ዝውዕሉ ምስጢራዊ ውልቃዊ ኩርናዓት፣ ናይ መዓልቲ ደገፍ መዛንን ክፍለ-ግዜ ክእለትን፣ ብነጻ ተሳትፎ፣ ከምኡውን ብዘይ ጸቕጢ ናብ ሕክምናውን ሕጋውን ክንክን ምልኣኽ።",
+      "so": "Waxay sharaxdaa waxa haweenka iyo gabdhuhu ka filan karaan gudaha WGSS-ga bani'aadminimo ama bulshada: geeso gaar ah oo qarsoodi ah oo wax lagu sheego, taageerada asaagga iyo fadhiyada xirfadaha maalinlaha ah, ka-qaybgal lacag la'aan ah, iyo gudbinta aan qasabka ahayn ee daryeelka caafimaadka iyo sharciga."
+    }
+  },
+  {
+    "external_ref": "R19",
+    "category": "legal",
+    "status": "published",
+    "source_type": "researched",
+    "source_provenance": "Ethiopian Women Lawyers Association (EWLA, 2023–2024) — Tier B",
+    "tags": [
+      "primary_source",
+      "suitability:(iii)",
+      "C6",
+      "C7",
+      "C2",
+      "C15",
+      "ewla",
+      "local",
+      "tier:B"
+    ],
+    "contacts": [
+      {
+        "label": "EWLA National Toll-Free SGBV Hotline",
+        "number": "7711"
+      }
+    ],
+    "external_links": [
+      {
+        "label": "EWLA 2023 Annual Report (PDF)",
+        "url": "https://ewla-et.org/wp-content/uploads/2024/06/EWLA-2023-Annual-Report%E1%8D%9F_-.pdf",
+        "lang": "en",
+        "format": "PDF"
+      },
+      {
+        "label": "EWLA-ILO Bilingual Policy Brief (AM/EN)",
+        "url": "https://ewla-et.org/wp-content/uploads/2024/09/ILO-POLICY-BRIEF-in-Both-Language-.pdf",
+        "lang": "multi",
+        "format": "PDF"
+      }
+    ],
+    "translation_review_status": {
+      "en": "human_reviewed",
+      "am": "draft",
+      "om": "draft",
+      "ti": "draft",
+      "so": "draft"
+    },
+    "title_i18n": {
+      "en": "EWLA Free Legal Aid Network (8 Regional Offices, 56 Volunteer Committees & 7711)",
+      "am": "የኢትዮጵያ የሕግ ባለሙያ ሴቶች ማኅበር (EWLA) ነጻ የሕግ ድጋፍ እና 7711",
+      "om": "Tajaajila Seeraa Bilisaa EWLA (Waajjiraalee Naannoo 8, Koree 56 fi 7711)",
+      "ti": "ማሕበር ሰብ ሞያ ሕጊ ደቂ-ኣንስትዮ ኢትዮጵያ (EWLA) ነጻ ሓገዝ ሕግን 7711ን",
+      "so": "Shabakadda Gargaarka Sharciga ee EWLA (8 Xafiis Goboleed, 56 Guddi & 7711)"
+    },
+    "summary_i18n": {
+      "en": "Documents EWLA's nationwide free legal advice, court representation, and toll-free 7711 hotline (Amharic, Afaan Oromoo, Tigrinya).",
+      "am": "በመላው ኢትዮጵያ በ8 ቅርንጫፎች እና በ7711 ነጻ ስልክ የሚሰጠውን የEWLA የሕግ ምክር እና ውክልና ይገልጻል።",
+      "om": "Deeggarsa seeraa bilisaa EWLA fi sarara bilisaa 7711 (Afaan Amaaraa, Oromoo, Tigriffaa) ibsa.",
+      "ti": "ነጻ ሕጋዊ ምኽሪ፣ ውክልና ቤት-ፍርድን መስመር 7711ን (ኣምሓርኛ፣ ኦሮምኛ፣ ትግርኛ) ይገልጽ።",
+      "so": "Waxay sharraxaysaa talo-bixinta sharciga ee bilaashka ah ee EWLA iyo khadka 7711."
+    },
+    "body_i18n": {
+      "en": "Ethiopian Women Lawyers Association (EWLA) operates HQ in Addis Ababa, 8 regional branch offices, 56 volunteer committees, and toll-free hotline 7711 (Ethio Telecom).\nT4 #10 Note: Always use verified 7711 rather than the misprinted 6-digit Addis landline in older briefs.",
+      "am": "የኢትዮጵያ የሴቶች የሕግ ባለሙያዎች ማኅበር (EWLA) ዋና መሥሪያ ቤት በአዲስ አበባ፣ 8 የክልል ቅርንጫፍ ጽ/ቤቶች፣ 56 የበጎ ፈቃድ ኮሚቴዎች እና ነፃ የስልክ መስመር 7711 (ኢትዮ ቴሌኮም) አሉት።\nT4 #10 ማስታወሻ: በአሮጌ ጽሑፎች ውስጥ ከሚገኘው የተሳሳተ ባለ 6-አሃዝ የአዲስ አበባ መደበኛ ስልክ ይልቅ ሁልጊዜ የተረጋገጠውን 7711 ይጠቀሙ።",
+      "om": "Waldaan Ogeeyyii Seeraa Dubartootaa Itoophiyaa (EWLA) waajjira muummee Finfinnee keessatti, waajjiraalee damee naannoo 8, koreewwan tola oolmaa 56 fi sarara bilisaa 7711 (Ethio Telecom) gaggeessa.\nHubachiisa T4 #10: Lakkoofsa bilbilaa Finfinnee dijiitii 6 dogoggoraan barruulee durii keessatti maxxanfame dhiisuun yeroo hunda 7711 mirkanaa'e fayyadami.",
+      "ti": "ማሕበር ሕጋዊያን ደቂ ኣንስትዮ ኢትዮጵያ (EWLA) ዋና ቤት ጽሕፈት ኣብ ኣዲስ ኣበባ፣ 8 ክልላዊ ጨንፈራት፣ 56 ኮሚቴታት ወለንታን ነጻ መስመር ስልኪ 7711 (ኢትዮ ቴሌኮም)ን የካይድ።\nመዘኻኸሪ T4 #10: ኣብ ዝነበሩ ጽሑፋት ካብ ዝተሓትመ ግጉይ ባለ-6 ኣሃዝ ቀዋሚ ስልኪ ኣዲስ ኣበባ ይልዓል ኩሉ ግዜ ዝተረጋገጸ 7711 ተጠቐሙ።",
+      "so": "Ururka Qareennada Haweenka Itoobiya (EWLA) wuxuu xarunta dhexe ku leeyahay Addis Ababa, wuxuuna leeyahay 8 xafiis laameed oo gobol, 56 guddi oo mutadawiciin ah, iyo khadka lacag la'aanta ah ee 7711 (Ethio Telecom).\nFiiro gaar ah T4 #10: Had iyo jeer isticmaal 7711 oo la xaqiijiyey halkii aad ka isticmaali lahayd lambarka khaldan ee 6-da lambar ah ee Addis Ababa ee ku jira qoraallada hore."
+    }
+  },
+  {
+    "external_ref": "R20",
+    "category": "health",
+    "status": "published",
+    "source_type": "researched",
+    "source_provenance": "MoJ Ethiopia / BMJ Open / Univ. of Melbourne (2025–2026) — Tier A",
+    "tags": [
+      "primary_source",
+      "suitability:(iii)",
+      "C6",
+      "C9",
+      "C1",
+      "one_stop_centres",
+      "local",
+      "tier:A"
+    ],
+    "contacts": [],
+    "external_links": [
+      {
+        "label": "MoJ OSC Manual Signing Notice (Amharic)",
+        "url": "https://justice.gov.et/am/news/one-stop-service-center-manual-for-victims-of-gender-based-violence-signed-by-relevant-institutions/",
+        "lang": "am",
+        "format": "HTML"
+      },
+      {
+        "label": "BMJ Open Hospital OSC Study (2026)",
+        "url": "https://bmjopen.bmj.com/content/16/6/e118604",
+        "lang": "en",
+        "format": "HTML"
+      }
+    ],
+    "translation_review_status": {
+      "en": "human_reviewed",
+      "am": "draft",
+      "om": "draft",
+      "ti": "draft",
+      "so": "draft"
+    },
+    "title_i18n": {
+      "en": "Ethiopia Inter-Institutional One-Stop Center (OSC) Manual Notice & Clinical Studies",
+      "am": "የኢትዮጵያ አንድ-መስኮት ማዕከላት (OSC) መመሪያ እና የሆስፒታል ጥናቶች (2025–2026)",
+      "om": "Beeksisa Qajeelfama Wiirtuu OSC Itoophiyaa fi Qorannoo Hospitaalaa (2025–2026)",
+      "ti": "መምርሒ ማእከላት ሓደ-መስኮት (OSC) ኢትዮጵያን መጽናዕቲ ሆስፒታላትን (2025–2026)",
+      "so": "Ogeysiiska Buug-gacmeedka OSC ee Itoobiya & Daraasadaha Isbitaallada (2025–2026)"
+    },
+    "summary_i18n": {
+      "en": "Confirms inter-institutional One-Stop Center coordination (MoJ/MoWSA/MoH/Police) and documents empirical OSC service workflows and post-rape care gaps.",
+      "am": "በፍትሕ፣ በሴቶችና ማኅበራዊ ጉዳይ፣ በጤና እና በፖሊስ መካከል ያለውን የአንድ-መስኮት ማዕከል ቅንጅት ያሳያል።",
+      "om": "Qindoomina wiirtuuwwan OSC (Haqa, MoWSA, Fayyaa, Poolisii) fi adeemsa tajaajilaa mirkaneessa.",
+      "ti": "ውህደት ማእከላት OSC (ፍትሒ፣ ጉዳይ ደቂ-ኣንስትዮ፣ ጥዕናን ፖሊስን) የረጋግጽ።",
+      "so": "Waxay xaqiijinaysaa iskaashiga Xarumaha OSC ee hay'adaha iyo hababka daryeelka."
+    },
+    "body_i18n": {
+      "en": "Documents Ethiopia's hospital-based One-Stop Center model bringing medical, psychosocial, and justice intake under one roof (see the Support Map directory for verified regional One-Stop Centers nationwide).",
+      "am": "የሕክምና፣ የሥነ-ልቦና እና የፍትሕ ቅበላን በአንድ ጣሪያ ሥር የሚያገናኘውን የኢትዮጵያ የሆስፒታል አንድ መስኮት ማዕከል (One-Stop Center) ሞዴል ያብራራል (በመላ አገሪቱ የተረጋገጡ የክልል አንድ መስኮት ማዕከላትን ለማግኘት የድጋፍ ካርታ ማውጫውን ይመልከቱ)።",
+      "om": "Moodeela Wiirtuu One-Stop hospitaalaa Itoophiyaa kan yaala fayyaa, xiin-sammuu fi haqaa baaxoo tokko jalatti fidu galmeessa (wiirtuuwwan One-Stop naannoo mirkanaa'an biyya guutuutti argachuuf tarreeffama Support Map ilaali).",
+      "ti": "ሕክምናዊ፣ ስነ-ኣእምሮኣውን ፍትሓውን ኣገልግሎት ኣብ ትሕቲ ሓደ ናሕሲ ዝህብ ሞዴል ማእከል ሓደ-መስኮት (One-Stop Center) ኢትዮጵያ ይገልጽ (ኣብ መላእ ሃገር ዝተረጋገጹ ክልላዊ ማእከላት ንምርካብ መወከሲ ካርታ ደገፍ ርአ)።",
+      "so": "Waxay diiwaangelisaa qaabka Xarunta Hal-Joojinta (One-Stop Center) ee ku salaysan isbitaalka Itoobiya kaasoo isku keena daryeelka caafimaadka, nafsiga, iyo cadaaladda hal saqaf hoostiis (eeg hagaha Khariidadda Taageerada ee xarumaha Hal-Joojinta ee gobolka la xaqiijiyey)."
+    }
+  },
+  {
+    "external_ref": "R23",
+    "category": "health",
+    "status": "published",
+    "source_type": "researched",
+    "source_provenance": "Federal Ministry of Health (MoH) Ethiopia (2026) — Tier A",
+    "tags": [
+      "primary_source",
+      "suitability:(iii)",
+      "C7",
+      "C1",
+      "C9",
+      "local",
+      "tier:A"
+    ],
+    "contacts": [],
+    "external_links": [
+      {
+        "label": "MoH Grievance Redress Portal (Afaan Oromoo)",
+        "url": "https://ict.moh.gov.et/or/grs/guests",
+        "lang": "om",
+        "format": "Portal"
+      }
+    ],
+    "translation_review_status": {
+      "en": "human_reviewed",
+      "am": "draft",
+      "om": "draft",
+      "ti": "draft",
+      "so": "draft"
+    },
+    "title_i18n": {
+      "en": "Federal Ministry of Health Grievance Redress Service (GRS) Online Portal",
+      "am": "የጤና ሚኒስቴር የቅሬታ ማቅረቢያ ፖርታል (GRS — የአስተዳደር ቅሬታዎች)",
+      "om": "Waltajjii Iyyannoo Ministeera Fayyaa Federaalaa (GRS)",
+      "ti": "ፖርታል መቕረቢ ጥርዓን ሚኒስትሪ ጥዕና (GRS)",
+      "so": "Barta Cabashooyinka Wasaaradda Caafimaadka Federaalka (GRS)"
+    },
+    "summary_i18n": {
+      "en": "Official .gov.et portal for administrative complaints about health-facility misconduct or denied care. NOT an emergency crisis hotline.",
+      "am": "በጤና ተቋማት ስለሚፈጸም የአገልግሎት ጉድለት ወይም ጥቃት ቅሬታ ለማቅረብ የሚያገለግል ፖርታል። የአደጋ ጊዜ ስልክ አይደለም።",
+      "om": "Waltajjii iyyannoo tajaajila dhaabbata fayyaa (tajaajila balaa hatattamaa miti).",
+      "ti": "ኣብ ትካላት ጥዕና ንዝፍጸም ጉድለት ኣገልግሎት መቕረቢ ጥርዓን እዩ (ህጹጽ መስመር ኣይኮነን)።",
+      "so": "Barta rasmiga ah ee cabashooyinka xarumaha caafimaadka (MA AHA khad degdeg ah)."
+    },
+    "body_i18n": {
+      "en": "Use this official Federal Ministry of Health portal only for reporting misconduct, refusal of care (such as Art. 551/PEP refusal), or SEA inside health facilities. For urgent emergency help, call 907 (ambulance) or 7711 (EWLA).",
+      "am": "ይህን ኦፊሴላዊ የፌዴራል ጤና ሚኒስቴር መድረክ በጤና ተቋማት ውስጥ የሚፈጸም የሥነ-ምግባር ጉድለትን፣ የሕክምና መከልከልን (ለምሳሌ አንቀጽ 551/PEP መከልከል) ወይም ፆታዊ ብዝበዛና ጥቃትን (SEA) ሪፖርት ለማድረግ ብቻ ይጠቀሙ። ለአስቸኳይ ድንገተኛ እርዳታ 907 (አምቡላንስ) ወይም 7711 (EWLA) ይደውሉ።",
+      "om": "Poortaala ofiisaa Ministeera Fayyaa Federaalaa kana dhaabbilee fayyaa keessatti badii naamusaa, dhorkaa tajaajilaa (kan akka Kwt. 551/PEP) ykn SEA gabaasuuf qofa fayyadami. Gargaarsa balaa tasaa ariifachiisaaf 907 (ambulaansii) ykn 7711 (EWLA) bilbili.",
+      "ti": "ነዚ ወግዓዊ መድረኽ ፌዴራል ሚኒስቴር ጥዕና ኣብ ትካላት ጥዕና ዝፍጸም ብልሽውና ስነ-ምግባር፣ ምኽልካል ክንክን (ከም ዓንቀጽ 551/PEP ምኽልካል) ወይ SEA ንምሕባር ጥራይ ተጠቐሙሉ። ንህጹጽ ረድኤት ናብ 907 (ኣምቡላንስ) ወይ 7711 (EWLA) ደውሉ።",
+      "so": "Isticmaal boggan rasmiga ah ee Wasaaradda Caafimaadka Federaalka kaliya si aad uga warbixiso anshax-xumada, u-diididda daryeelka (sida diidmada Qod. 551/PEP), ama SEA gudaha xarumaha caafimaadka. Wixii caawimo degdeg ah, wac 907 (ambalaas) ama 7711 (EWLA)."
+    }
+  },
+  {
+    "external_ref": "R24",
+    "category": "health",
+    "status": "published",
+    "source_type": "researched",
+    "source_provenance": "FMOH Ethiopia & WHO-Ethiopia (2016) — Tier A, Suitability (ii) (T4 clinical caution)",
+    "tags": [
+      "primary_source",
+      "suitability:(ii)",
+      "C9",
+      "C1",
+      "C4",
+      "C10",
+      "local",
+      "tier:A"
+    ],
+    "contacts": [
+      {
+        "label": "Emergency Ambulance",
+        "number": "907"
+      }
+    ],
+    "external_links": [
+      {
+        "label": "FMOH/WHO Practical Handbook (WHO Platform PDF, 52 pp.)",
+        "url": "https://platform.who.int/docs/default-source/mca-documents/policy-documents/operational-guidance/ETH-GBV-19-01-OPERATIONALGUIDANCE-2016-eng-Practical-Handbook-CEDAW-PH-Approach-HCWs.pdf",
+        "lang": "en",
+        "format": "PDF"
+      }
+    ],
+    "translation_review_status": {
+      "en": "human_reviewed",
+      "am": "draft",
+      "om": "draft",
+      "ti": "draft",
+      "so": "draft"
+    },
+    "title_i18n": {
+      "en": "Practical Handbook for Health Workers: Health Response to GBV/SV (FMOH & WHO)",
+      "am": "ለጤና ባለሙያዎች የተዘጋጀ የGBV ምላሽ ተግባራዊ መመሪያ (FMOH & WHO)",
+      "om": "Kitaaba Hojii Ogeeyyii Fayyaa: Deebii Fayyaa GBV/SV (FMOH & WHO)",
+      "ti": "ተግባራዊ መምርሒ ሰብ ሞያ ጥዕና ንምላሽ GBV (FMOH & WHO)",
+      "so": "Buug-gacmeedka Shaqaalaha Caafimaadka: Wax-ka-qabashada GBV (FMOH & WHO)"
+    },
+    "summary_i18n": {
+      "en": "51-page clinical intake and respectful care handbook for Ethiopian health workers. T4 Caution: Consult current 2022–2026 FMOH clinicians for updated ARV/PEP drugs.",
+      "am": "ለጤና ባለሙያዎች የተዘጋጀ 51 ገጽ መመሪያ። ማሳሰቢያ፦ ለወቅታዊ የPEP መድኃኒቶች የአሁኑን የFMOH ክሊኒካዊ መመሪያ ይከተሉ።",
+      "om": "Kitaaba ogeeyyii fayyaa fuula 51. Hubachiisa: Qoricha PEP haaraaf ogeessa fayyaa FMOH ammaa gaafadhaa.",
+      "ti": "ንሰብ ሞያ ጥዕና ዝተዳለወ 51 ገጽ መምርሒ። መተሓሳሰቢ፦ ንእዋናዊ መድሓኒት PEP ሓድሽ መምርሒ FMOH ተኸተሉ።",
+      "so": "Buug 51-bog ah oo loogu talagalay shaqaalaha caafimaadka. Fiiro gaar ah: daawooyinka PEP waxaa laga helaa hagaha cusub ee FMOH."
+    },
+    "body_i18n": {
+      "en": "Covers respectful survivor-centered clinical reception, private history-taking, injury/medico-legal documentation, and psychological first-line support at Ethiopian health centers.\nT4 #2 CLINICAL UPDATE NOTICE: This 2016 handbook uses older 2016 ARV drug examples—all drug prescriptions must follow current FMOH HIV/PEP guidelines (within 72h for PEP and 120h for Emergency Contraception).",
+      "am": "በኢትዮጵያ ጤና ጣቢያዎች ውስጥ አክብሮት የተሞላበት ተጎጂ-ተኮር ክሊኒካዊ አቀባበል፣ ሚስጥራዊ ታሪክ አወሳሰድ፣ የጉዳት/የሕክምና-ሕግ ማስረጃ አመዘጋገብ እና የመጀመሪያ ደረጃ የሥነ-ልቦና ድጋፍን ይሸፍናል።\nT4 #2 የክሊኒካዊ ማሻሻያ ማስታወሻ: ይህ የ2016 መመሪያ አሮጌ የ2016 የARV መድኃኒት ምሳሌዎችን ይጠቀማል—ሁሉም የመድኃኒት ትዕዛዞች ወቅታዊ የFMOH HIV/PEP መመሪያዎችን (ለPEP በ72 ሰዓት ውስጥ እና ለድንገተኛ የእርግዝና መከላከያ በ120 ሰዓት ውስጥ) መከተል አለባቸው።",
+      "om": "Buufataalee fayyaa Itoophiyaa keessatti simannaa yaalaa kabaja qabuu fi miidhamaa giddugaleessa godhate, seenaa dhukkubaa iccitiin qabuu, galmeessa ragaa madaa/yaalaa-seeraa fi deeggarsa xiin-sammuu sadarkaa jalqabaa hammata.\nHubachiisa Haaromsa Yaalaa T4 #2: Kitaabni bara 2016 kun fakkeenyota qorichaa ARV bara 2016 dullooman waan fayyadamuuf—ajajni qorichaa hundi qajeelfama FMOH HIV/PEP ammaa (PEP sa'aatii 72 keessatti fi EC sa'aatii 120 keessatti) hordofuu qaba.",
+      "ti": "ኣብ ማእከላት ጥዕና ኢትዮጵያ ኣኽብሮታውን ተጎዳኢ-ማእከልን ክሊኒካዊ ኣቀባብላ፣ ምስጢራዊ ኣተሓሕዛ ታሪኽ፣ ምስናድ መርትዖ መጉዳእቲ/ሕክምና-ሕግን ቀዳማይ ደገፍ ስነ-ኣእምሮን ይሽፍን።\nመዘኻኸሪ ክሊኒካዊ ምምሕያሽ T4 #2: እዚ ናይ 2016 መምርሒ ዝሓለፎም ናይ 2016 ኣብነታት መድሓኒት ARV ይጥቀም—ኩሎም ትእዛዛት መድሓኒት እዋናዊ መምርሒታት FMOH HIV/PEP (ንPEP ኣብ ውሽጢ 72 ሰዓትን ንEC ኣብ ውሽጢ 120 ሰዓትን) ክኽተሉ ኣለዎም።",
+      "so": "Waxay daboolaysaa soo dhawaynta caafimaadka ee ixtiraamka leh oo ku salaysan badbaadaha, qaadashada taariikhda qarsoodiga ah, diiwaangelinta dhaawaca/caafimaadka-sharciga, iyo taageerada koowaad ee nafsiga ah ee xarumaha caafimaadka Itoobiya.\nOGEYSIIS CUSBOONEYSIIN CAAFIMAAD T4 #2: Buug-gacmeedkan 2016 wuxuu isticmaalaa tusaalooyinkii duugoobay ee daawada ARV ee 2016—dhammaan daawooyinka la qoro waa inay raacaan tilmaamaha hadda ee FMOH HIV/PEP (72s gudahood PEP iyo 120s gudahood ka-hortagga degdegga ah)."
+    }
+  },
+  {
+    "external_ref": "R26",
+    "category": "health",
+    "status": "published",
+    "source_type": "researched",
+    "source_provenance": "Federal Ministry of Health (FMOH) Ethiopia (2024) — Tier A, Suitability (ii)",
+    "tags": [
+      "primary_source",
+      "suitability:(ii)",
+      "C9",
+      "C14",
+      "C1",
+      "local",
+      "tier:A"
+    ],
+    "contacts": [
+      {
+        "label": "Emergency Ambulance",
+        "number": "907"
+      }
+    ],
+    "external_links": [
+      {
+        "label": "FMOH Emergency SRH Guide (2024 PDF)",
+        "url": "https://www.moh.gov.et/sites/default/files/2024-07/Emergency%20preparedness%20and%20response%20guide%20for%20SRH%20in%20Emergency%20Situation_2024.pdf",
+        "lang": "en",
+        "format": "PDF"
+      }
+    ],
+    "translation_review_status": {
+      "en": "human_reviewed",
+      "am": "draft",
+      "om": "draft",
+      "ti": "draft",
+      "so": "draft"
+    },
+    "title_i18n": {
+      "en": "Emergency Preparedness & Response Guide for SRH in Emergency Situations (FMOH, 2024)",
+      "am": "በአደጋ ጊዜ የሥነ-ተዋልዶ ጤና (SRH) ዝግጁነትና ምላሽ መመሪያ (FMOH, 2024)",
+      "om": "Qajeelfama Qophii fi Deebii SRH Yeroo Balaa (FMOH, 2024)",
+      "ti": "መምርሒ ቅድመ-ምድላውን ምላሽን ጥዕና ፍርያት ኣብ ህጹጽ ኩነታት (FMOH, 2024)",
+      "so": "Hagaha U-diyaargarowga iyo Wax-ka-qabashada Caafimaadka Taranka (FMOH, 2024)"
+    },
+    "summary_i18n": {
+      "en": "2024 FMOH standard for maintaining life-saving clinical care for sexual violence, MISP, and maternal health during humanitarian crises in Ethiopia.",
+      "am": "በሰብዓዊ አደጋ ጊዜ ለጾታዊ ጥቃት ተጎጂዎች አስቸኳይ ሕክምና (MISP) እንዴት እንደሚቀጥል የሚወስን የ2024 የFMOH መመሪያ።",
+      "om": "Qajeelfama FMOH 2024 yeroo balaa namoomaa tajaajila yaalaa gudeeddii (MISP) mirkaneessu.",
+      "ti": "ኣብ ግዜ ሰብኣዊ ቅልውላው ህጹጽ ሕክምና ጾታዊ ጥቃት (MISP) ዘረጋግጽ መምርሒ 2024።",
+      "so": "Heerka FMOH 2024 ee ilaalinta daryeelka naf-badbaadinta ee rabshadaha galmada xilliyada xasaradaha."
+    },
+    "body_i18n": {
+      "en": "Current 2024 FMOH protocol ensuring humanitarian clinics and displacement sites maintain minimum initial sexual & reproductive health services, including clinical management of sexual violence.",
+      "am": "የሰብዓዊ እርዳታ ክሊኒኮች እና የተፈናቃዮች መጠለያ ጣቢያዎች የፆታዊ ጥቃት ክሊኒካዊ አያያዝን ጨምሮ አነስተኛ መነሻ የፆታዊ እና የሥነ-ተዋልዶ ጤና አገልግሎቶችን እንዲጠብቁ የሚያረጋግጥ የ2024 ወቅታዊ የFMOH ፕሮቶኮል።",
+      "om": "Pirootokoolii FMOH bara 2024 yeroo ammaa kan kilinikoonni gargaarsa namoomaa fi iddoowwan buqqaatotaa kunuunsa yaalaa miidhaa saalaa dabalatee tajaajila bu'uuraa fayyaa walhormaataa fi saalaa akka eegan mirkaneessu.",
+      "ti": "ሰብኣዊ ረድኤት ክሊኒካትን መዕቆቢ ተመዛበልትን ክሊኒካዊ ኣተሓሕዛ ጾታዊ ዓመጽ ሓዊሱ መሰረታዊ ኣገልግሎታት ጾታውን ስነ-ተዋልዶኣውን ጥዕና ምሕላዎም ዘረጋግጽ እዋናዊ ፕሮቶኮል FMOH 2024።",
+      "so": "Hab-maamuuska hadda ee FMOH 2024 oo hubinaya in rugaha caafimaadka bani'aadminimo iyo goobaha barakacayaasha ay ilaaliyaan adeegyada ugu yar ee bilowga ah ee caafimaadka galmada iyo taranka, oo ay ku jiraan maaraynta caafimaadka ee xadgudubka galmada."
+    }
+  },
+  {
+    "external_ref": "R27",
+    "category": "health",
+    "status": "published",
+    "source_type": "researched",
+    "source_provenance": "World Health Organization (WHO/RHR/14.26) — Tier A, Suitability (ii)",
+    "tags": [
+      "primary_source",
+      "suitability:(ii)",
+      "C9",
+      "C3",
+      "C4",
+      "C10",
+      "imported",
+      "tier:A"
+    ],
+    "contacts": [],
+    "external_links": [
+      {
+        "label": "WHO Clinical Handbook (WHO/RHR/14.26)",
+        "url": "https://www.who.int/publications/i/item/WHO-RHR-14.26",
+        "lang": "en",
+        "format": "PDF"
+      }
+    ],
+    "translation_review_status": {
+      "en": "human_reviewed",
+      "am": "draft",
+      "om": "draft",
+      "ti": "draft",
+      "so": "draft"
+    },
+    "title_i18n": {
+      "en": "WHO Clinical Handbook: Health Care for Women Subjected to IPV or Sexual Violence",
+      "am": "የዓለም ጤና ድርጅት የክሊኒካል መመሪያ፦ ለቤት ውስጥ እና ለጾታዊ ጥቃት ተጎጂ ሴቶች የሚሰጥ ሕክምና",
+      "om": "Kitaaba Yaalaa WHO: Kunuunsa Dubartoota Miidhaa Hiriyaa ykn Saalaa Irra Ga'eef",
+      "ti": "ክሊኒካዊ መምርሒ WHO፡ ሕክምና ንግዳያት ዘቤታዊን ጾታዊን ጥቃት",
+      "so": "Buug-gacmeedka Caafimaadka WHO: Daryeelka Haweenka La Kulmay Rabshada Qoyska ama Galmada"
+    },
+    "summary_i18n": {
+      "en": "WHO clinical reference covering first-line LIVES support (Listen, Inquire, Validate, Enhance safety, Support) and IPV/sexual assault care.",
+      "am": "በLIVES መርህ (ማዳመጥ፣ መጠየቅ፣ ማረጋገጥ፣ ደህንነትን ማሳደግ፣ መደገፍ) ላይ የተመሠረተ የዓለም ጤና ድርጅት የክሊኒካል መመሪያ።",
+      "om": "Qajeelfama yaalaa WHO hordoffii LIVES (Dhaggeeffachuu, Gaafachuu, Mirkaneessuu, Nageenya, Deeggarsa) barsiisu.",
+      "ti": "ኣብ መርሆ LIVES ዝተመስረተ ክሊኒካዊ መምርሒ ውድብ ጥዕና ዓለም።",
+      "so": "Tixraaca caafimaad ee WHO ee ku salaysan habka LIVES."
+    },
+    "body_i18n": {
+      "en": "International WHO reference teaching first-line LIVES support, clear definitions of intimate partner violence and sexual violence, and basic safety planning alongside local referral paths.",
+      "am": "የመጀመሪያ መስመር LIVES ድጋፍን፣ የቅርብ አጋር ጥቃት እና የፆታዊ ጥቃት ግልጽ ትርጉሞችን፣ እንዲሁም ከአካባቢያዊ የቅብብሎሽ መንገዶች ጋር መሠረታዊ የደህንነት ዕቅድን የሚያስተምር ዓለም አቀፍ የWHO ማጣቀሻ።",
+      "om": "Wabii addunyaa WHO kan deeggarsa sadarkaa jalqabaa LIVES, hiikaa ifaa miidhaa hiriyaa dhiyoo fi miidhaa saalaa, akkasumas karoora nageenyaa bu'uuraa daandii ergguu naannoo waliin barsiisu.",
+      "ti": "ቀዳማይ-መስመር ደገፍ LIVES፣ ንጹር ትርጉማት መጥቃዕቲ መጻምድትን ጾታዊ ዓመጽን፣ ከምኡውን ምስ ከባቢያዊ መንገድታት መላኣኽቲ መሰረታዊ ትልሚ ድሕነት ዝምህር ዓለምለኻዊ መወከሲ WHO።",
+      "so": "Tixraaca caalamiga ah ee WHO ee baraaya taageerada safka hore ee LIVES, qeexitaanno cad oo ku saabsan rabshadaha lamaanaha iyo xadgudubka galmada, iyo qorshaynta badbaadada aasaasiga ah oo lala kaashanayo waddooyinka gudbinta deegaanka."
+    }
+  }
+]

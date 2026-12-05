@@ -1,0 +1,909 @@
+[
+  {
+    "external_ref": "R28",
+    "category": "emotional",
+    "status": "pending_review",
+    "source_type": "researched",
+    "source_provenance": "South Ethiopia Women & Children Bureau / GOAL Ethiopia (2025) — Tier B (terminology review)",
+    "tags": [
+      "primary_source",
+      "suitability:(iii)",
+      "C3",
+      "C12",
+      "C13",
+      "local",
+      "tier:B"
+    ],
+    "contacts": [],
+    "external_links": [
+      {
+        "label": "South Ethiopia Bureau / GOAL Amharic Deck",
+        "url": "https://www.scribd.com/presentation/843340330/%E1%8C%BE%E1%89%B3%E1%8B%8A-%E1%8C%A5%E1%89%83%E1%89%B5123",
+        "lang": "am",
+        "format": "Slides"
+      }
+    ],
+    "translation_review_status": {
+      "en": "human_reviewed",
+      "am": "draft",
+      "om": "draft",
+      "ti": "draft",
+      "so": "draft"
+    },
+    "title_i18n": {
+      "en": "South Ethiopia Bureau / GOAL Ethiopia Amharic GBV Awareness Terminology Deck",
+      "am": "የደቡብ ኢትዮጵያ ሴቶችና ሕጻናት ቢሮ / GOAL ኢትዮጵያ የGBV ግንዛቤ ሰነድ (2025)",
+      "om": "Biiroo Dhimma Dubartootaa Kibba Itoophiyaa / GOAL Ethiopia — Kitaabicha Jechoota Hubannoo GBV Afaan Amaaraa",
+      "ti": "ቢሮ ደቡብ ኢትዮጵያ / GOAL Ethiopia ናይ ኣምሓርኛ መዝገበ-ቃላት ንቕሓት ጾታዊ ዓመጽ (GBV)",
+      "so": "Xafiiska Koonfurta Itoobiya / GOAL Ethiopia — Eraybixinta Wacyigelinta GBV ee Af-Axmaariga"
+    },
+    "summary_i18n": {
+      "en": "Local Amharic GBV awareness terminology covering economic and psychological abuse; held in pending_review pending clean text and Art. 629 legal screening.",
+      "am": "አካላዊ፣ ሥነ-ልቦናዊ እና ኢኮኖሚያዊ ጥቃትን በአማርኛ የሚገልጽ ሰነድ (በግምገማ ላይ ያለ)።",
+      "om": "Jechoota hubannoo GBV Afaan Amaaraa naannoo kan miidhaa dinagdee fi xiin-sammuu hammatan; qulqullina barreeffamaa fi sakatta'iinsa seeraa Kwt. 629 eeggachaa pending_review keessa jira.",
+      "ti": "ቁጠባውን ስነ-ኣእምሮኣውን መጥቃዕቲ ዝሽፍን ከባቢያዊ ናይ ኣምሓርኛ ቃላት ንቕሓት GBV፤ ጽሩይ ጽሑፍን ሕጋዊ ምርመራ ዓንቀጽ 629ን ክሳብ ዝወዳእ ኣብ pending_review ተታሒዙ።",
+      "so": "Eraybixinta wacyigelinta GBV ee Af-Axmaariga ee deegaanka oo daboolaysa xadgudubka dhaqaalaha iyo nafsiga; waxay ku jirtaa pending_review iyadoo la sugayo qoraal nadiif ah iyo baaritaanka sharciga Qod. 629."
+    },
+    "body_i18n": {
+      "en": "Supplies grounded Ethiopian Amharic terms for physical, economic, and psychological abuse. Held in pending_review until adapted without non-inclusive legal conflations.",
+      "am": "ለአካላዊ፣ ኢኮኖሚያዊ እና ሥነ-ልቦናዊ ጥቃቶች ተጨባጭ የኢትዮጵያ የአማርኛ ቃላትን ያቀርባል። ሁሉን አቀፍ ያልሆኑ የሕግ ማጣቀሻዎች ሳይኖሩ እስኪስተካከል ድረስ በpending_review ውስጥ ተይዟል።",
+      "om": "Jechoota Afaan Amaaraa Itoophiyaa qabatamaa ta'an miidhaa qaamaa, dinagdee fi xiin-sammuutiif dhiyeessa. Walitti makuu seeraa hunda hin hammanne malee hanga sirreeffamutti pending_review keessatti eegama.",
+      "ti": "ንኣካላዊ፣ ቁጠባውን ስነ-ኣእምሮኣውን መጥቃዕቲ ጭቡጥ ናይ ኢትዮጵያ ኣምሓርኛ ቃላት የቕርብ። ዘይሓቁፍ ሕጋዊ ምድብላቕ ብዘይብሉ ክሳብ ዝመሓየሽ ኣብ pending_review ተታሒዙ ኣሎ።",
+      "so": "Waxay bixisaa ereyo Af-Axmaari oo dhab ah oo Itoobiyaan ah kuwaas oo loogu talagalay xadgudubka jireed, dhaqaalaha, iyo nafsiga. Waxaa lagu hayaa pending_review ilaa laga waafajiyo iyada oo aan lahayn isku-dar sharci oo aan loo dhammayn."
+    }
+  },
+  {
+    "external_ref": "R31",
+    "category": "emotional",
+    "status": "published",
+    "source_type": "researched",
+    "source_provenance": "UN Women Africa / Ethiopia (2025) — Tier A, Suitability (ii)",
+    "tags": [
+      "primary_source",
+      "suitability:(ii)",
+      "C4",
+      "C6",
+      "C1",
+      "local",
+      "tier:A"
+    ],
+    "contacts": [],
+    "external_links": [
+      {
+        "label": "UN Women SVAWG Counselors Manual (2025 PDF)",
+        "url": "https://africa.unwomen.org/sites/default/files/2026-09/working_manual_for_svawg_counselors_final_2025.pdf",
+        "lang": "en",
+        "format": "PDF"
+      }
+    ],
+    "translation_review_status": {
+      "en": "human_reviewed",
+      "am": "draft",
+      "om": "draft",
+      "ti": "draft",
+      "so": "draft"
+    },
+    "title_i18n": {
+      "en": "Working Manual for SVAWG Counselors in Ethiopia (UN Women, 2025)",
+      "am": "በኢትዮጵያ ለጥቃት ተጎጂዎች አማካሪዎች የሥራ መመሪያ (UN Women, 2025)",
+      "om": "Qajeelfama Hojii Gorsitoota Miidhaa Saalaa Itoophiyaa (UN Women, 2025)",
+      "ti": "መምርሒ ስራሕ ኣማኸርቲ ግዳያት ጾታዊ ጥቃት ኣብ ኢትዮጵያ (UN Women, 2025)",
+      "so": "Buug-gacmeedka La-taliyayaasha Dhibbanayaasha Rabshadaha ee Itoobiya (UN Women, 2025)"
+    },
+    "summary_i18n": {
+      "en": "2025 Ethiopian GBV counseling manual guiding trauma-informed emotional support and survivor-led care pathways.",
+      "am": "ለኢትዮጵያ አማካሪዎች የተዘጋጀ የ2025 ሥነ-ልቦናዊ ድጋፍ መመሪያ።",
+      "om": "Qajeelfama gorsa xiinsammuu Itoophiyaa bara 2025.",
+      "ti": "መምርሒ ስነ-ኣእምሮኣዊ ደገፍ ኢትዮጵያ 2025።",
+      "so": "Hagaha la-talinta nafsiyeed ee Itoobiya 2025."
+    },
+    "body_i18n": {
+      "en": "Current 2025 UN Women Ethiopia manual outlining counselor ethics, confidentiality, and survivor-centered trauma support within Ethiopia's referral system.",
+      "am": "በኢትዮጵያ የቅብብሎሽ ሥርዓት ውስጥ የአማካሪዎችን ሥነ-ምግባር፣ ሚስጥራዊነት እና ተጎጂ-ተኮር የስሜት ድጋፍን የሚዘረዝር የ2025 የUN Women ኢትዮጵያ ወቅታዊ መመሪያ።",
+      "om": "Qajeelfama yeroo ammaa UN Women Itoophiyaa bara 2025 kan naamusa gorsitootaa, iccitii fi deeggarsa miidhaa sammuu miidhamaa giddugaleessa godhate sirna ergguu Itoophiyaa keessatti ibsu.",
+      "ti": "ኣብ ስርዓት መላኣኽቲ ኢትዮጵያ ስነ-ምግባር ኣማኸርቲ፣ ምስጢራውነትን ተጎዳኢ-ማእከል ደገፍ ስምብራትን ዘብርህ እዋናዊ መምርሒ UN Women ኢትዮጵያ 2025።",
+      "so": "Buug-gacmeedka hadda ee UN Women Itoobiya 2025 oo qeexaya anshaxa la-taliyeyaasha, sir-xajinta, iyo taageerada dhaawaca nafsiga ah ee ku salaysan badbaadaha gudaha nidaamka gudbinta Itoobiya."
+    }
+  },
+  {
+    "external_ref": "R32",
+    "category": "financial",
+    "status": "published",
+    "source_type": "researched",
+    "source_provenance": "International Rescue Committee (IRC, 2014) — Tier B, Suitability (ii)",
+    "tags": [
+      "primary_source",
+      "suitability:(ii)",
+      "C5",
+      "C10",
+      "C3",
+      "imported",
+      "tier:B"
+    ],
+    "contacts": [],
+    "external_links": [
+      {
+        "label": "IRC EA$E Implementation Guide (PDF)",
+        "url": "https://www.gbvresponders.org/wp-content/uploads/2014/07/001_EAE_Implementation-Guide_English.pdf",
+        "lang": "en",
+        "format": "PDF"
+      }
+    ],
+    "translation_review_status": {
+      "en": "human_reviewed",
+      "am": "draft",
+      "om": "draft",
+      "ti": "draft",
+      "so": "draft"
+    },
+    "title_i18n": {
+      "en": "Economic & Social Empowerment (EA$E) Implementation Guide (IRC)",
+      "am": "የኢኮኖሚ እና ማኅበራዊ ማብቃት (EA$E) አተገባበር መመሪያ (IRC)",
+      "om": "Qajeelfama Hojimaata Humneessuu Dinagdee fi Hawaasummaa (EA$E — IRC)",
+      "ti": "መምርሒ ቁጠባውን ማሕበራውን ምብቃዕ (EA$E — IRC)",
+      "so": "Hagaha Xoojinta Dhaqaalaha iyo Bulshada (EA$E — IRC)"
+    },
+    "summary_i18n": {
+      "en": "VSLA-based economic empowerment curriculum combining women's savings groups with household safety planning and GBV referrals.",
+      "am": "የሴቶች የቁጠባ ቡድኖችን ከቤተሰብ ደህንነት ዕቅድ እና ከGBV ድጋፍ ጋር የሚያጣምር መመሪያ።",
+      "om": "Qajeelfama garee qusannoo dubartootaa karoora nageenyaa wajjin walqabsiisu.",
+      "ti": "ጉጅለታት ዕቁብ ደቂ-ኣንስትዮ ምስ መደብ ድሕነት ዘራኽብ መምርሒ።",
+      "so": "Manhajka kooxaha kaydka haweenka oo lagu daray qorshaha badbaadada."
+    },
+    "body_i18n": {
+      "en": "Low-resource African framework pairing Village Savings and Loan Associations (VSLAs) with gender equity dialogue and strict referral safety safeguards.",
+      "am": "የመንደር ቁጠባ እና ብድር ማኅበራትን (VSLAs) ከሥርዓተ-ፆታ እኩልነት ውይይት እና ከጥብቅ የቅብብሎሽ ደህንነት መከላከያዎች ጋር የሚያጣምር ዝቅተኛ ሀብት ላላቸው የአፍሪካ አካባቢዎች የተዘጋጀ ማዕቀፍ።",
+      "om": "Maqaa/chaartii Afriikaa qabeenya xiqqaa qabu kan Waldaalee Qusannoo fi Liqii Gandaa (VSLAs) marii walqixxummaa saalaa fi eegumsa nageenya ergguu cimaa waliin walitti qindeessu.",
+      "ti": "ንውሑድ ሃብቲ ዘለዎም ከባቢታት ኣፍሪቃ ማሕበራት ዕቋርን ልቓሕን ቁሸት (VSLAs) ምስ ዘተ ማዕርነት ጾታን ጽኑዕ ድሕነት መላኣኽትን ዘጣምር መቓን።",
+      "so": "Qaab-dhismeed Afrikaan ah oo khayraadku yar yahay kaasoo isku dara Ururada Kaydka iyo Deynta Tuulada (VSLAs), wadahadalka sinnaanta jinsiga, iyo ilaalin adag oo badbaadada gudbinta ah."
+    }
+  },
+  {
+    "external_ref": "R33",
+    "category": "financial",
+    "status": "published",
+    "source_type": "researched",
+    "source_provenance": "Spotlight Initiative (UN/EU, 2024) — Tier A, Suitability (ii)",
+    "tags": [
+      "primary_source",
+      "suitability:(ii)",
+      "C5",
+      "C1",
+      "C6",
+      "imported",
+      "tier:A"
+    ],
+    "contacts": [],
+    "external_links": [
+      {
+        "label": "Spotlight Initiative WEE & EVAWG Guidance Note (PDF)",
+        "url": "https://www.spotlightinitiative.org/sites/default/files/2024-05/Technical_Guidance_Note_Women_economic_empowerment.pdf",
+        "lang": "en",
+        "format": "PDF"
+      }
+    ],
+    "translation_review_status": {
+      "en": "human_reviewed",
+      "am": "draft",
+      "om": "draft",
+      "ti": "draft",
+      "so": "draft"
+    },
+    "title_i18n": {
+      "en": "Technical Guidance Note on Women's Economic Empowerment & Ending VAWG (2024)",
+      "am": "የሴቶች ኢኮኖሚያዊ ማብቃት እና በሴቶች ላይ የሚፈጸም ጥቃትን ስለማስቆም የቴክኒክ መመሪያ (2024)",
+      "om": "Qajeelfama Teeknikaa Humneessuu Dinagdee Dubartootaa fi Ittisa VAWG (2024)",
+      "ti": "ቴክኒካዊ መምርሒ ቁጠባዊ ምብቃዕ ደቂ-ኣንስትዮን ምውጋድ ጥቃትን (2024)",
+      "so": "Tilmaamaha Farsamo ee Xoojinta Dhaqaalaha Haweenka & Joojinta Rabshadaha (2024)"
+    },
+    "summary_i18n": {
+      "en": "2024 UN/EU guidance on designing survivor economic empowerment safely without triggering backlash or economic coercion.",
+      "am": "የሴቶችን የኢኮኖሚ ተጠቃሚነት ተጨማሪ አደጋ ሳያመጣ በደህንነት ለመተግበር የሚያግዝ የ2024 መመሪያ።",
+      "om": "Qajeelfama 2024 kan humneessuun dinagdee miidhaa dabalataa malee akkamiin akka raawwatamu ibsu.",
+      "ti": "ቁጠባዊ ምብቃዕ ብዘይ ተወሳኺ ሓደጋ ብኸመይ ከም ዝትግበር ዝገልጽ መምርሒ 2024።",
+      "so": "Hagaha 2024 ee xaqiijinaya in xoojinta dhaqaaluhu aysan keenin khatar kale."
+    },
+    "body_i18n": {
+      "en": "Sets safety principles for livelihood programs serving survivors, emphasizing financial autonomy, risk mitigation against household backlash, and confidential linkage to support services.",
+      "am": "ለተጎጂዎች ለሚያገለግሉ የኑሮ ማሻሻያ ፕሮግራሞች የደህንነት መርሆዎችን ያስቀምጣል፤ በፋይናንስ ራስን መቻል፣ በቤተሰብ ውስጥ ሊመጣ የሚችል አሉታዊ ምላሽን በመቀነስ እና ከድጋፍ አገልግሎቶች ጋር በሚስጥር በማገናኘት ላይ ያተኩራል።",
+      "om": "Qajeelfamoota nageenyaa sagantaalee jireenya fooyyessuu miidhamtoota tajaajilaniif tuma; of danda'uu maallaqaa, balaa deebii hamaa maatii keessaa hir'isuu fi tajaajila deeggarsaa waliin iccitiin walqabsiisuu irratti xiyyeeffata.",
+      "ti": "ንተጎዳእቲ ዘገልግሉ መደባት መነባብሮ ዝምልከቱ መትከላት ድሕነት የቐምጥ፤ ኣብ ቁጠባዊ ርእሰ-ምርኮሳ፣ ኣንጻር ኣብ ውሽጢ ስድራቤት ክመጽእ ዝኽእል ግብረ-መልሲ ምክልኻልን ምስ ኣገልግሎታት ደገፍ ብምስጢር ምትእስሳርን የድህብ።",
+      "so": "Wuxuu dejiyaa mabaadi'da badbaadada barnaamijyada nolol-maalmeedka ee u adeega badbaadayaasha, isagoo xoogga saaraya madax-bannaanida dhaqaale, yaraynta khatarta falcelinta qoyska, iyo xiriirinta qarsoodiga ah ee adeegyada taageerada."
+    }
+  },
+  {
+    "external_ref": "R34",
+    "category": "financial",
+    "status": "published",
+    "source_type": "researched",
+    "source_provenance": "IASC (2015) — Tier A",
+    "tags": [
+      "primary_source",
+      "suitability:(iii)",
+      "C5",
+      "C14",
+      "C10",
+      "imported",
+      "tier:A"
+    ],
+    "contacts": [],
+    "external_links": [
+      {
+        "label": "IASC Livelihoods & GBV Risk Mitigation Guide (PDF)",
+        "url": "https://gbvguidelines.org/wp/wp-content/uploads/2015/09/TAG-livelihood-08_26_2015.pdf",
+        "lang": "en",
+        "format": "PDF"
+      }
+    ],
+    "translation_review_status": {
+      "en": "human_reviewed",
+      "am": "draft",
+      "om": "draft",
+      "ti": "draft",
+      "so": "draft"
+    },
+    "title_i18n": {
+      "en": "IASC Thematic Area Guide: Livelihoods & GBV Risk Mitigation",
+      "am": "የIASC መተዳደሪያ ሥራዎች እና የGBV አደጋ ቅነሳ መመሪያ",
+      "om": "Qajeelfama IASC: Jireenyaa fi Hir'isuu Balaa GBV",
+      "ti": "መምርሒ IASC፡ መነባብሮን ምንካይ ሓደጋ GBVን",
+      "so": "Hagaha IASC: Hab-nololeedka & Yaraynta Khatarta GBV"
+    },
+    "summary_i18n": {
+      "en": "Humanitarian guidance on reducing harassment, transit risk, and exploitation in cash, food-for-work, and vocational programs.",
+      "am": "በመተዳደሪያ እና በሥራ ሥልጠና ፕሮግራሞች ውስጥ የሚከሰቱ የጥቃት ስጋቶችን እንዴት መቀነስ እንደሚቻል የሚያሳይ መመሪያ።",
+      "om": "Sagantaalee hojii fi leenjii keessatti balaa saamichaa fi miidhaa akkamitti akka hir'isan ibsa.",
+      "ti": "ኣብ መደባት ስራሕን ስልጠናን ሓደጋታት ምዝመዛ ከመይ ከም ዝንከ የርኢ።",
+      "so": "Hagaha yaraynta khatarta dhibaataynta ee barnaamijyada shaqo-abuurka."
+    },
+    "body_i18n": {
+      "en": "Details practical safeguards for safe transit to markets/training sites, equal wage controls, and PSEA reporting in livelihood programs.",
+      "am": "በኑሮ ማሻሻያ ፕሮግራሞች ውስጥ ወደ ገበያ/ሥልጠና ቦታዎች ደህንነቱ የተጠበቀ ጉዞ፣ እኩል የደመወዝ ቁጥጥር እና የPSEA ሪፖርት አደረግ ተግባራዊ መከላከያዎችን በዝርዝር ያቀርባል።",
+      "om": "Sagantaalee jireenya fooyyessuu keessatti eegumsa imala nageenya qabuu gara gabaa/bakka leenjii, too'annoo mindaa walqixaa fi gabaasa PSEA bal'inaan ibsa.",
+      "ti": "ኣብ መደባት መነባብሮ ናብ ዕዳጋ/ቦታ ስልጠና ውሑስ ጉዕዞ፣ ማዕረ ቁጽጽር ደሞዝን ጸብጻብ PSEAን ዝምልከቱ ግብራዊ መከላከሊታት ብዝርዝር የቕርብ።",
+      "so": "Wuxuu faahfaahinayaa ilaalinta wax ku oolka ah ee socdaalka ammaanka ah ee loo aado suuqyada/goobaha tababarka, xakamaynta mushaharka siman, iyo warbixinta PSEA ee barnaamijyada nolol-maalmeedka."
+    }
+  },
+  {
+    "external_ref": "R36",
+    "category": "social",
+    "status": "published",
+    "source_type": "researched",
+    "source_provenance": "Harborview Abuse & Trauma Center, UW (2023) — Tier B, Suitability (ii) (Afaan Oromoo)",
+    "tags": [
+      "primary_source",
+      "suitability:(ii)",
+      "C10",
+      "C12",
+      "C13",
+      "om",
+      "imported",
+      "tier:B"
+    ],
+    "contacts": [],
+    "external_links": [
+      {
+        "label": "A Safer Family, A Safer World (Afaan Oromoo PDF)",
+        "url": "https://uwhatc.uw.edu/wp-content/uploads/2023/04/Oromo-A-Safer-Family.-A-Safer-World.pdf",
+        "lang": "om",
+        "format": "PDF"
+      }
+    ],
+    "translation_review_status": {
+      "en": "human_reviewed",
+      "am": "draft",
+      "om": "draft",
+      "ti": "draft",
+      "so": "draft"
+    },
+    "title_i18n": {
+      "en": "A Safer Family, A Safer World (Afaan Oromoo Family Safety Guide)",
+      "am": "ደህንነቱ የተጠበቀ ቤተሰብ፣ ደህንነቱ የተጠበቀ ዓለም (በአፋን ኦሮሞ የተተረጎመ የቤተሰብ ደህንነት መመሪያ)",
+      "om": "Maatii Nagaa, Addunyaa Nagaa (Qajeelfama Nageenya Maatii Afaan Oromoo)",
+      "ti": "ውሑስ ስድራ፣ ውሑስ ዓለም (ብኦሮምኛ ዝተዳለወ መምርሒ)",
+      "so": "Qoys Badbaado leh, Adduun Badbaado leh (Hagaha Af-Oromo)"
+    },
+    "summary_i18n": {
+      "en": "2023 Afaan Oromoo family safety and healthy-relationships guide. Note: Developed for US diaspora—adapt US phone numbers to Ethiopian 7711/OSCs.",
+      "am": "የ2023 የአፋን ኦሮሞ የቤተሰብ ደህንነት መመሪያ (የአሜሪካ ስልኮችን ወደ ኢትዮጵያ 7711 መቀየር ያስፈልጋል)።",
+      "om": "Qajeelfama nageenya maatii Afaan Oromoo bara 2023 (lakkoofsa gargaarsaa gara 7711 Itoophiyaatti fooyyeffamee fayyadamaa).",
+      "ti": "መምርሒ ድሕነት ስድራ ብኣፋን ኦሮሞ (ናይ ኣመሪካ ቁጽርታት ናብ 7711 ኢትዮጵያ ክቕየሩ ኣለዎም)።",
+      "so": "Hagaha badbaadada qoyska ee Af-Oromo 2023 (lambarada US waa in loo beddelaa 7711)."
+    },
+    "body_i18n": {
+      "en": "Written in natural Afaan Oromoo explaining safe family conflict resolution, recognizing domestic abuse, and safety planning.\nAdaptation Note: Originally authored for diaspora communities; ignore non-Ethiopian hotline references and use Ethiopian services (7711 / regional OSCs).",
+      "am": "ሰላማዊ የቤተሰብ ግጭት አፈታትን፣ የቤት ውስጥ ጥቃትን መለየትን እና የደህንነት ዕቅድ ማውጣትን የሚያብራራ በተፈጥሯዊ ኦሮምኛ የተጻፈ መመሪያ።\nየማስማማት ማስታወሻ: በመጀመሪያ ለዳያስፖራ ማኅበረሰቦች የተዘጋጀ ስለሆነ፣ የውጭ አገር የስልክ መስመሮችን ችላ በማለት የኢትዮጵያ አገልግሎቶችን (7711 / የክልል አንድ መስኮት ማዕከላት) ይጠቀሙ።",
+      "om": "Afaan Oromoo uumamaa ta'een kan barreeffame; furmaata waldhabdee maatii nageenya qabu, miidhaa maatii keessaa adda baasuu fi karoora nageenyaa baafachuu ibsa.\nHubachiisa Madaqsuu: Jalqaba hawaasa diyaaspooraatiif waan barreeffameef, sarara bilbilaa biyya alaa dhiisuun tajaajiloota Itoophiyaa (7711 / Wiirtuuwwan OSC naannoo) fayyadamaa.",
+      "ti": "ሰላማዊ ኣፈታትሓ ግጭት ስድራቤት፣ ዘቤታዊ ዓመጽ ምልላይን ትልሚ ድሕነት ምውጻእን ዝገልጽ ብተፈጥሮኣዊ ኦሮምኛ ዝተጻሕፈ መምርሒ።\nመዘኻኸሪ ምምዕርራይ: መጀመርታ ንማሕበረሰብ ዲያስፖራ ዝተዳለወ ስለዝኾነ፣ ናይ ወጻኢ ዓዲ መስመራት ስልኪ ዕሽሽ ኢልኩም ናይ ኢትዮጵያ ኣገልግሎታት (7711 / ክልላዊ ማእከላት OSC) ተጠቐሙ።",
+      "so": "Waxaa lagu qoray Af-Oromo dabiici ah oo sharaxaya xallinta khilaafaadka qoyska oo badbaado leh, aqoonsiga xadgudubka qoyska, iyo qorshaynta badbaadada.\nFiiro gaar ah oo la-qabsi: Asal ahaan waxaa loo qoray bulshooyinka qurba-joogta; iska indho-tir lambarrada taleefanka ee aan Itoobiya ahayn oo isticmaal adeegyada Itoobiya (7711 / Xarumaha OSC ee gobolka)."
+    }
+  },
+  {
+    "external_ref": "R38",
+    "category": "legal",
+    "status": "published",
+    "source_type": "researched",
+    "source_provenance": "Access Now (2026) — Tier B, Suitability (ii) (HRD/CSO scope note)",
+    "tags": [
+      "primary_source",
+      "suitability:(ii)",
+      "C11",
+      "C7",
+      "C14",
+      "digital_safety",
+      "imported",
+      "tier:B"
+    ],
+    "contacts": [],
+    "external_links": [
+      {
+        "label": "Access Now Digital Security Guides",
+        "url": "https://www.accessnow.org/digital-security/",
+        "lang": "en",
+        "format": "Portal"
+      },
+      {
+        "label": "Access Now Helpline (CSOs/Activists ONLY)",
+        "url": "https://www.accessnow.org/help/",
+        "lang": "en",
+        "format": "Portal"
+      }
+    ],
+    "translation_review_status": {
+      "en": "human_reviewed",
+      "am": "draft",
+      "om": "draft",
+      "ti": "draft",
+      "so": "draft"
+    },
+    "title_i18n": {
+      "en": "Access Now Digital Security Guides & Civil-Society Helpline",
+      "am": "የAccess Now የዲጂታል ደህንነት መመሪያዎች",
+      "om": "Qajeelfamoota Nageenya Dijitaalaa Access Now",
+      "ti": "መምርሒታት ዲጂታላዊ ድሕነት Access Now",
+      "so": "Tilmaamaha Amniga Dijitaalka ee Access Now"
+    },
+    "summary_i18n": {
+      "en": "Practical digital-hygiene and internet-disruption security guides. Note: Access Now's live helpline serves vetted journalists/HRDs/CSOs only, not general IPV.",
+      "am": "የዲጂታል ደህንነት መመሪያዎች። ማሳሰቢያ፦ ቀጥታ የስልክ/ኢሜይል እርዳታው ለጋዜጠኞች እና ለመብት ተሟጋቾች ብቻ የተወሰነ ነው።",
+      "om": "Qajeelfamoota nageenya dijitaalaa. Hubachiisa: Tajaajilli kallattii isaanii gaazexeessitootaa fi qabsaa'ota mirgaa qofaaf.",
+      "ti": "መምርሒታት ዲጂታላዊ ድሕነት (ቀጥታዊ ሓገዞም ንጋዜጠኛታትን ተጣበቕቲ ሰብኣዊ መሰላትን ጥራይ እዩ)።",
+      "so": "Tilmaamaha amniga dijitaalka (khadkoodu wuxuu u adeegaa saxafiyiinta iyo ururada bulshada rayidka oo keliya)."
+    },
+    "body_i18n": {
+      "en": "Covers device locking, encrypted messaging, account recovery, and staying safe during connectivity disruptions.\nEligibility Caution (T2): General GBV/IPV survivors should use BRUH-Enat digital safety playbooks and EWLA 7711; Access Now direct tickets require CSO/activist/journalist vetting.",
+      "am": "የመሣሪያ መቆለፍን፣ የተመሰጠረ መልዕክት መለዋወጥን፣ መለያ መልሶ ማግኘትን እና የኢንተርኔት ግንኙነት በሚቋረጥበት ጊዜ ደህንነትን መጠበቅን ይሸፍናል።\nየብቁነት ጥንቃቄ (T2): አጠቃላይ የGBV/IPV ተጎጂዎች የBRUH-Enat ዲጂታል ደህንነት መመሪያዎችን እና EWLA 7711 መጠቀም አለባቸው፤ የAccess Now ቀጥተኛ ቲኬቶች የCSO/አክቲቪስት/ጋዜጠኛ ማጣሪያ ያስፈልጋቸዋል።",
+      "om": "Cufuu meeshaa, ergaa iccitii (encrypted messaging), deebisuu herregaa fi yeroo intarneetiin addaan citu nageenya eeggachuu hammata.\nOf Eeggannoo Gahumsaa (T2): Miidhamtoonni GBV/IPV waliigalaa qajeelfama nageenya dijitaalaa BRUH-Enat fi EWLA 7711 fayyadamuu qabu; tikkeettiin kallattii Access Now qulqulleessuu CSO/qabsaa'aa/gaazexeessaa barbaada.",
+      "ti": "ምዕጻው መሳርሒ፣ ዝተመስጠረ መልእኽቲ፣ ምምላስ ሕሳብን ኣብ እዋን ምቁራጽ መርበብ ሓበሬታ ድሕነት ምሕላውን ይሽፍን።\nመጠንቀቕታ ብቕዓት (T2): ሓፈሻውያን ተጎዳእቲ GBV/IPV መምርሒታት ዲጂታላዊ ድሕነት BRUH-Enatን EWLA 7711ን ክጥቀሙ ኣለዎም፤ ቀጥታዊ ቲኬታት Access Now ምጽራይ CSO/ተጣባቒ/ጋዜጠኛ የድልዮም።",
+      "so": "Wuxuu daboolaa qufulka qalabka, farriimaha sirta ah, soo celinta xisaabta, iyo ilaalinta badbaadada xilliga internet-ku go'an yahay.\nTaxaddarka U-qalmitaanka (T2): Badbaadayaasha guud ee GBV/IPV waa inay isticmaalaan buugaagta badbaadada dhijitaalka ah ee BRUH-Enat iyo EWLA 7711; tigidhada tooska ah ee Access Now waxay u baahan yihiin hubinta CSO/dhaqdhaqaaqe/weriye."
+    }
+  },
+  {
+    "external_ref": "R39",
+    "category": "legal",
+    "status": "published",
+    "source_type": "researched",
+    "source_provenance": "Peaceful Pathways Ethiopia & #defyhatenow (2025–2026) — Tier B, Suitability (ii)",
+    "tags": [
+      "primary_source",
+      "suitability:(ii)",
+      "C11",
+      "C2",
+      "C6",
+      "local",
+      "am",
+      "tier:B"
+    ],
+    "contacts": [],
+    "external_links": [
+      {
+        "label": "PPE Ethiopia Field Guide (2026 PDF, 69 pp.)",
+        "url": "https://ppeth.org/wp-content/uploads/2026/11/PPE-Social-Media-Hate-Speech-Mitigation-Field-Guide-Ethiopia-EN.pdf",
+        "lang": "en",
+        "format": "PDF"
+      },
+      {
+        "label": "#defyhatenow Amharic Field Card 6 (PDF)",
+        "url": "https://defyhatenow.org/wp-content/uploads/2025/12/Amharic-feild-guide-card-6.pdf",
+        "lang": "am",
+        "format": "PDF"
+      }
+    ],
+    "translation_review_status": {
+      "en": "human_reviewed",
+      "am": "draft",
+      "om": "draft",
+      "ti": "draft",
+      "so": "draft"
+    },
+    "title_i18n": {
+      "en": "Social Media Hate Speech Mitigation Field Guide Ethiopia (2026) & Amharic Card",
+      "am": "በኢትዮጵያ የማኅበራዊ ሚዲያ የጥላቻ ንግግር መከላከያ መመሪያ እና የአማርኛ ካርድ (2025–2026)",
+      "om": "Qajeelfama Ittisa Dubbii Jibbinsaa Miidiyaa Hawaasaa Itoophiyaa (2026)",
+      "ti": "መምርሒ ምክልኻል ዘረባ ጽልኢ ኣብ ማሕበራዊ ሚድያ ኢትዮጵያ (2026)",
+      "so": "Hagaha Yaraynta Hadalka Nacaybka ee Baraha Bulshada Itoobiya (2026)"
+    },
+    "summary_i18n": {
+      "en": "Ethiopia-specific 69-page field guide and Amharic quick card for identifying, documenting, and reporting online hate speech and targeted abuse.",
+      "am": "በኢትዮጵያ በማኅበራዊ ሚዲያ የሚደርሱ የጥላቻ ንግግሮችን እና የመስመር ላይ ጥቃቶችን ለመለየትና ሪፖርት ለማድረግ የሚያግዝ የአማርኛ እና እንግሊዝኛ መመሪያ።",
+      "om": "Qajeelfama fuula 69 fi kaardii Amaariffaa dubbii jibbinsaa miidiyaa hawaasaa Itoophiyaa ittisuuf.",
+      "ti": "ኣብ ኢትዮጵያ ናይ ማሕበራዊ ሚድያ ጽልኢ ዘረባን መጥቃዕትን መለለይን መሕበርን መምርሒ።",
+      "so": "Hage 69-bog ah iyo kaar Af-Amxaari ah oo lagu aqoonsado laguna wargeliyo hadalka nacaybka online-ka."
+    },
+    "body_i18n": {
+      "en": "Contextualizes Ethiopia's Hate Speech Proclamation No. 1185/2020 for everyday social-media users, including evidence documentation and platform-reporting tactics in English and Amharic.",
+      "am": "የኢትዮጵያን የጥላቻ ንግግር አዋጅ ቁጥር 1185/2020 ለዕለት ተዕለት የማኅበራዊ ሚዲያ ተጠቃሚዎች ያስተዋውቃል፤ የማስረጃ አሰባሰብ እና በእንግሊዝኛ እና በአማርኛ በፕላትፎርሞች ላይ ሪፖርት የማድረግ ዘዴዎችን ያካትታል።",
+      "om": "Labsii Haasaa Jibbaa Itoophiyaa Lak. 1185/2020 fayyadamtoota miidiyaa hawaasaa guyyaa guyyaatiif haala mijataa taasisa; galmeessa ragaa fi tooftaa gabaasa waltajjii Ingiliffaa fi Afaan Amaaraatiin hammata.",
+      "ti": "ኣዋጅ ዘረባ ጽልኢ ኢትዮጵያ ቁጽሪ 1185/2020 ንመዓልታውያን ተጠቀምቲ ማሕበራዊ ሚድያ የላምድ፤ ብእንግሊዝኛን ኣምሓርኛን ምስናድ መርትዖን ሜላታት ጸብጻብ መድረኽን የጠቓልል።",
+      "so": "Wuxuu la qabsiiyaa Xeerka Hadalka Nacaybka Itoobiya Lambar 1185/2020 isticmaalayaasha baraha bulshada ee maalinlaha ah, oo ay ku jiraan diiwaangelinta caddaynta iyo xeeladaha warbixinta baraha oo ku baxa Ingiriisi iyo Af-Axmaari."
+    }
+  },
+  {
+    "external_ref": "R41",
+    "category": "social",
+    "status": "published",
+    "source_type": "researched",
+    "source_provenance": "World Health Organization (2nd ed., Nov 2025, CC BY-NC-SA 3.0 IGO) — Tier A, Suitability (ii)",
+    "tags": [
+      "primary_source",
+      "suitability:(ii)",
+      "C13",
+      "C3",
+      "C5",
+      "C12",
+      "C15",
+      "open_license",
+      "tier:A"
+    ],
+    "contacts": [],
+    "external_links": [
+      {
+        "label": "WHO RESPECT Women (2nd ed., Nov 2025 PDF)",
+        "url": "https://iris.who.int/server/api/core/bitstreams/90fcb5c1-3b08-4ce6-99d5-bf6a7c243229/content",
+        "lang": "en",
+        "format": "PDF"
+      },
+      {
+        "label": "WHO Publication Page",
+        "url": "https://www.who.int/publications/i/item/9789240117020",
+        "lang": "en",
+        "format": "HTML"
+      }
+    ],
+    "translation_review_status": {
+      "en": "human_reviewed",
+      "am": "draft",
+      "om": "draft",
+      "ti": "draft",
+      "so": "draft"
+    },
+    "title_i18n": {
+      "en": "WHO RESPECT Women: Preventing Violence Against Women (2nd ed., Nov 2025)",
+      "am": "የዓለም ጤና ድርጅት RESPECT Women፦ በሴቶች ላይ የሚፈጸም ጥቃትን መከላከል (2ኛ እትም፣ 2025)",
+      "om": "WHO RESPECT Women: Ittisa Miidhaa Dubartootaa (Maxxansa 2ffaa, 2025)",
+      "ti": "WHO RESPECT Women፡ ምክልኻል ጥቃት ኣብ ልዕሊ ደቂ-ኣንስትዮ (2ይ ሕታም 2025)",
+      "so": "WHO RESPECT Women: Ka-hortagga Rabshadaha Ka Dhanka ah Haweenka (2025)"
+    },
+    "summary_i18n": {
+      "en": "Current 2025 WHO prevention framework (CC BY-NC-SA 3.0 IGO) covering relationship skills, empowerment, safe environments, and services.",
+      "am": "በግልጽ ፈቃድ (CC BY-NC-SA) የቀረበ የ2025 የዓለም ጤና ድርጅት የጥቃት መከላከያ መመሪያ።",
+      "om": "Qajeelfama ittisa miidhaa dubartootaa bara 2025 kan WHO (CC BY-NC-SA 3.0 IGO).",
+      "ti": "እዋናዊ መምርሒ ምክልኻል ጥቃት 2025 (WHO, CC BY-NC-SA)።",
+      "so": "Qaab-dhismeedka ka-hortagga WHO 2025 (CC BY-NC-SA 3.0 IGO)."
+    },
+    "body_i18n": {
+      "en": "34-page November 2025 update (openly licensed CC BY-NC-SA 3.0 IGO) summarizing 7 evidence-based prevention pillars: Relationship skills, Empowerment of women, Services ensured, Poverty reduced, Environments made safe, Child/adolescent abuse prevented, and Transformed attitudes.",
+      "am": "7 በማስረጃ ላይ የተመሠረቱ የመከላከያ ምሰሶዎችን የሚያጠቃልል የ34 ገጽ የኅዳር 2025 ማሻሻያ (CC BY-NC-SA 3.0 IGO): የግንኙነት ክህሎት፣ የሴቶች ማብቃት፣ አገልግሎቶችን ማረጋገጥ፣ ድህነትን መቀነስ፣ አካባቢዎችን ደህንነቱ የተጠበቀ ማድረግ፣ የሕፃናት/ታዳጊዎች ጥቃትን መከላከል እና አመለካከቶችን መለወጥ።",
+      "om": "Haaromsa fuula 34 Sadaasa 2025 (hayyama banaa CC BY-NC-SA 3.0 IGO) kan utubaawwan ittisa ragaa irratti hundaa'an 7 cuunfu: Dandeettii walitti dhufeenyaa, Humneessuu dubartootaa, Tajaajila mirkaneessuu, Hiyyummaa hir'isuu, Naannoo nageenya qabu uumuu, Miidhaa daa'immanii/dargaggootaa ittisuu fi Ilaalcha jijjiiruu.",
+      "ti": "7 ኣብ መርትዖ ዝተመስረቱ ዓንድታት ምክልኻል ዘጠቓልል ናይ 34 ገጽ ሕዳር 2025 ምምሕያሽ (CC BY-NC-SA 3.0 IGO): ክእለት ርክብ፣ ምሕያል ደቂ ኣንስትዮ፣ ምርግጋጽ ኣገልግሎታት፣ ምንካይ ድኽነት፣ ውሑስ ከባቢ ምፍጣር፣ ምክልኻል መጥቃዕቲ ቆልዑ/መንእሰያትን ምቅያር ኣመለኻኽታን።",
+      "so": "Cusbooneysiinta 34 bog ee Nofeembar 2025 (shatiga furan CC BY-NC-SA 3.0 IGO) oo soo koobaysa 7 tiir oo ka hortag ku salaysan caddayn: Xirfadaha xiriirka, Awood-siinta haweenka, Xaqiijinta adeegyada, Yaraynta faqriga, Ka dhigista deegaanka mid ammaan ah, Ka hortagga xadgudubka carruurta/dhallinyarada, iyo Beddelidda dabeecadaha."
+    }
+  },
+  {
+    "external_ref": "R42",
+    "category": "social",
+    "status": "published",
+    "source_type": "researched",
+    "source_provenance": "Safeguarding Resource & Support Hub (RSH Ethiopia, 2026) — Tier B, Suitability (ii) (om)",
+    "tags": [
+      "primary_source",
+      "suitability:(ii)",
+      "C13",
+      "C14",
+      "C15",
+      "om",
+      "local",
+      "tier:B"
+    ],
+    "contacts": [],
+    "external_links": [
+      {
+        "label": "RSH Ethiopia Afaan Oromoo Safeguarding Portal",
+        "url": "https://safeguardingsupporthub.org/or/taxonomy/term/3",
+        "lang": "om",
+        "format": "Portal"
+      }
+    ],
+    "translation_review_status": {
+      "en": "human_reviewed",
+      "am": "draft",
+      "om": "draft",
+      "ti": "draft",
+      "so": "draft"
+    },
+    "title_i18n": {
+      "en": "Safeguarding Resource & Support Hub (RSH) Ethiopia — Afaan Oromoo SEAH Briefs",
+      "am": "የRSH ኢትዮጵያ የአፋን ኦሮሞ የጥበቃ (Safeguarding & SEAH) መመሪያዎች",
+      "om": "Wiirtuu Deeggarsa Eegumsaa (RSH) Itoophiyaa — Qajeelfamoota SEAH Afaan Oromoo",
+      "ti": "ማእከል ደገፍ ሓለዋ (RSH) ኢትዮጵያ — መምርሒታት SEAH ብኦሮምኛ",
+      "so": "Xarunta RSH Itoobiya — Qoraallada Badbaadada SEAH ee Af-Oromo"
+    },
+    "summary_i18n": {
+      "en": "Afaan Oromoo safeguarding briefs preventing sexual exploitation, abuse, and harassment (SEAH) by NGO/community staff.",
+      "am": "በድርጅቶችና በማኅበረሰብ ሠራተኞች የሚፈጸም የወሲብ ብዝበዛንና ትንኮሳን (SEAH) ለመከላከል በአፋን ኦሮሞ የተዘጋጁ መመሪያዎች።",
+      "om": "Qajeelfamoota Afaan Oromoo saamicha, miidhaa fi qorannoo saalaa (SEAH) dhaabbilee keessatti ittisuuf.",
+      "ti": "ብኣፋን ኦሮሞ ዝተዳለዉ መምርሒታት ምክልኻል ጾታዊ ምዝመዛን ትንኮሳን (SEAH)።",
+      "so": "Qoraallo Af-Oromo ah oo looga hortagayo dhibaataynta galmada ee ururada gargaarka (SEAH)."
+    },
+    "body_i18n": {
+      "en": "Local Ethiopian Afaan Oromoo briefs helping CSOs, community leaders, and beneficiaries report and prevent sexual exploitation, abuse, and harassment in aid and community programs.",
+      "am": "የሲቪል ማኅበረሰብ ድርጅቶች፣ የማኅበረሰብ መሪዎች እና ተጠቃሚዎች በእርዳታ እና በማኅበረሰብ ፕሮግራሞች ውስጥ የሚከሰቱ የፆታዊ ብዝበዛ፣ ጥቃት እና ትንኮሳን እንዲያሳውቁ እና እንዲከላከሉ የሚረዱ የኢትዮጵያ የኦሮምኛ አጭር መመሪያዎች።",
+      "om": "Barruulee gaggabaaboo Afaan Oromoo Itoophiyaa kan jaarmiyaalee hawaasa siivilii (CSOs), hoggantoota hawaasaa fi fayyadamtoonni sagantaalee gargaarsaa fi hawaasaa keessatti saamicha, miidhaa fi doorsisa saalaa akka gabaasanii fi ittisan gargaaran.",
+      "ti": "ውድባት ሲቪል ማሕበረሰብ፣ መራሕቲ ማሕበረሰብን ተጠቀምትን ኣብ መደባት ረድኤትን ማሕበረሰብን ጾታዊ ምዝመዛ፣ መጥቃዕትን ምሽጋርን ንኽሕብሩን ንኽከላኸሉን ዝሕግዙ ናይ ኢትዮጵያ ኦሮምኛ ሓጸርቲ ጽሑፋት።",
+      "so": "Qoraallo kooban oo Af-Oromo Itoobiyaan ah oo ka caawinaya ururada bulshada rayidka (CSOs), hoggaamiyayaasha bulshada, iyo ka faa'iidaystayaasha inay ka warbixiyaan oo ay ka hortagaan ka-faa'iidaysiga galmada, xadgudubka, iyo dhibaataynta barnaamijyada gargaarka iyo bulshada."
+    }
+  },
+  {
+    "external_ref": "R43",
+    "category": "social",
+    "status": "published",
+    "source_type": "researched",
+    "source_provenance": "IASC / Ethiopia Protection Cluster / UNICEF (2023) — Tier A",
+    "tags": [
+      "primary_source",
+      "suitability:(iii)",
+      "C14",
+      "C1",
+      "C5",
+      "C10",
+      "C12",
+      "tier:A"
+    ],
+    "contacts": [],
+    "external_links": [
+      {
+        "label": "IASC GBV Guidelines (2015 PDF)",
+        "url": "https://interagencystandingcommittee.org/sites/default/files/migrated/2021-03/IASC%20Guidelines%20for%20Integrating%20Gender-Based%20Violence%20Interventions%20in%20Humanitarian%20Action%2C%202015.pdf",
+        "lang": "en",
+        "format": "PDF"
+      },
+      {
+        "label": "Ethiopia 2023 Worksheet (ReliefWeb)",
+        "url": "https://reliefweb.int/report/ethiopia/guidelines-integrating-gender-based-violence-interventions-humanitarian-action-consultation-sectorcluster-coordinators-and-senior-program-managers-worksheet-how-support-implementation-guidelines",
+        "lang": "en",
+        "format": "HTML"
+      }
+    ],
+    "translation_review_status": {
+      "en": "human_reviewed",
+      "am": "draft",
+      "om": "draft",
+      "ti": "draft",
+      "so": "draft"
+    },
+    "title_i18n": {
+      "en": "IASC Guidelines for Integrating GBV Interventions & Ethiopia Worksheet (2023)",
+      "am": "የIASC የሰብዓዊ እርዳታ GBV መመሪያ እና የኢትዮጵያ አተገባበር ቅጽ (2023)",
+      "om": "Qajeelfama IASC fi Waraqaa Hojii Itoophiyaa (2023)",
+      "ti": "መምርሒ IASCን ቅጥዒ ትግበራ ኢትዮጵያን (2023)",
+      "so": "Tilmaamaha IASC ee Gargaarka & Shaxda Itoobiya (2023)"
+    },
+    "summary_i18n": {
+      "en": "Cross-sector humanitarian safety integration standards (camp layout, WASH lighting, food distribution safety) paired with Ethiopia's 2023 worksheet.",
+      "am": "በመጠለያ ጣቢያዎች፣ በውሃና መብራት አቅርቦት እና በእርዳታ ስርጭት ወቅት የGBV ስጋትን ለመቀነስ የሚያገለግል የ2023 መመሪያ።",
+      "om": "Qajeelfama dhaabbilee gargaarsaa keessatti nageenya bishaanii, ibsaa fi raabsa nyaataa mirkaneessu.",
+      "ti": "ኣብ መደበራት ረድኤት ድሕነት ማይ፣ መብራህቲን ምዕዳል ምግብን ዘረጋግጽ መምርሒ።",
+      "so": "Heerarka badbaadada xarumaha barakacayaasha, biyaha, ilayska, iyo qaybinta gargaarka."
+    },
+    "body_i18n": {
+      "en": "Guides humanitarian sector coordinators on reducing GBV risks across shelter/camp management, WASH, food/cash distribution, and education.",
+      "am": "የሰብዓዊ እርዳታ ዘርፍ አስተባባሪዎች በመጠለያ/ካምፕ አስተዳደር፣ በውሃና ንፅህና (WASH)፣ በምግብ/ገንዘብ ስርጭት እና በትምህርት ዘርፎች የGBV ስጋቶችን እንዴት መቀነስ እንደሚችሉ ይመራል።",
+      "om": "Qindeessitoota damee gargaarsa namoomaa bulchiinsa qubsuma/kaampii, WASH, raabsa nyaataa/maallaqaa fi barnoota keessatti balaa GBV akkamitti akka hir'isan qajeelcha.",
+      "ti": "ኣተሓባበርቲ ዓውዲ ሰብኣዊ ረድኤት ኣብ ምምሕዳር መጽለሊ/ካምፕ፣ ማይን ጽሬትን (WASH)፣ ምዕዳል መግቢ/ገንዘብን ትምህርትን ሓደጋታት GBV ከመይ ከም ዝንክዩ ይመርሕ።",
+      "so": "Waxay hagtaa isku-duwayaasha qaybaha gargaarka bani'aadminimo sida loo yareeyo khatarta GBV ee maamulka hoyga/kaamamka, WASH, qaybinta cuntada/lacagta, iyo waxbarashada."
+    }
+  },
+  {
+    "external_ref": "R44",
+    "category": "social",
+    "status": "published",
+    "source_type": "researched",
+    "source_provenance": "UNFPA / GBV AoR (2019) — Tier A",
+    "tags": [
+      "primary_source",
+      "suitability:(iii)",
+      "C14",
+      "C1",
+      "C4",
+      "C6",
+      "imported",
+      "tier:A"
+    ],
+    "contacts": [],
+    "external_links": [
+      {
+        "label": "Inter-Agency GBV Minimum Standards (PDF)",
+        "url": "https://www.unfpa.org/sites/default/files/pub-pdf/19-200_Minimun_Standards_Report_ENGLISH-Nov.FINAL_.pdf",
+        "lang": "en",
+        "format": "PDF"
+      }
+    ],
+    "translation_review_status": {
+      "en": "human_reviewed",
+      "am": "draft",
+      "om": "draft",
+      "ti": "draft",
+      "so": "draft"
+    },
+    "title_i18n": {
+      "en": "Inter-Agency Minimum Standards for GBV in Emergencies Programming",
+      "am": "በአደጋ ጊዜ ለGBV ፕሮግራሞች ዝቅተኛ መስፈርቶች (GBV AoR)",
+      "om": "Ulaagaalee Xiqqaa Sagantaalee GBV Yeroo Balaa (GBV AoR)",
+      "ti": "ዝተሓተ መዐቀኒታት መደባት GBV ኣብ ህጹጽ ኩነታት",
+      "so": "Heerarka Ugu Yar ee Barnaamijyada GBV Xilliyada Xasaradaha"
+    },
+    "summary_i18n": {
+      "en": "16 global minimum standards defining ethical case management, MHPSS, safety audits, and coordination in humanitarian settings.",
+      "am": "በአደጋ ጊዜ የጉዳይ አያያዝን፣ የሥነ-ልቦና ድጋፍን እና የደህንነት ኦዲትን የሚወስኑ 16 መስፈርቶች።",
+      "om": "Ulaagaalee 16 hojii dhimma GBV, deeggarsa xiinsammuu fi odiitii nageenyaa.",
+      "ti": "16 መዐቀኒታት ኣተሓሕዛ ጉዳይ፣ ስነ-ኣእምሮን ድሕነትን።",
+      "so": "16-ka heerar ee caalamiga ah ee maareynta kiisaska iyo taageerada xasaradaha."
+    },
+    "body_i18n": {
+      "en": "Defines 16 humanitarian quality standards covering guiding principles, health/PSS/legal referrals, dignity kits, safe spaces, and coordination.",
+      "am": "መሪ መርሆዎችን፣ የጤና/ሥነ-ልቦና/የሕግ ቅብብሎሾችን፣ የክብር ፓኬጆችን፣ ደህንነታቸው የተጠበቁ ቦታዎችን እና ቅንጅትን የሚሸፍኑ 16 የሰብዓዊ እርዳታ የጥራት ደረጃዎችን ይገልጻል።",
+      "om": "Istaandardiiwwan qulqullina gargaarsa namoomaa 16 kan qajeelfamoota bu'uuraa, ergguu fayyaa/PSS/seeraa, qophiiwwan kabajaa (dignity kits), iddoowwan nageenyaa fi qindoomina hammatan ibsa.",
+      "ti": "መሪሕ መትከላት፣ መላኣኽቲ ጥዕና/PSS/ሕጊ፣ ናይ ክብሪ ፓኬጃት፣ ውሑሳት ቦታታትን ውደባን ዝሽፍኑ 16 መዐቀኒታት ጽሬት ሰብኣዊ ረድኤት የነጽር።",
+      "so": "Waxay qeexdaa 16 halbeeg oo tayada gargaarka bani'aadminimo ah kuwaas oo daboolaya mabaadi'da hagidda, gudbinta caafimaadka/PSS/sharciga, agabka sharafta, goobaha ammaanka ah, iyo isku-duwidda."
+    }
+  },
+  {
+    "external_ref": "R45",
+    "category": "social",
+    "status": "published",
+    "source_type": "researched",
+    "source_provenance": "Ethiopia Inter-Agency PSEA Network (2026) — Tier A, Suitability (ii) (EN/AM/OM/TI/SO)",
+    "tags": [
+      "primary_source",
+      "suitability:(ii)",
+      "C14",
+      "C15",
+      "C1",
+      "local",
+      "psea",
+      "tier:A"
+    ],
+    "contacts": [],
+    "external_links": [
+      {
+        "label": "Ethiopia PSEA Network Repository",
+        "url": "https://response.reliefweb.int/ethiopia/psea-network/resources",
+        "lang": "multi",
+        "format": "Portal"
+      },
+      {
+        "label": "Code of Conduct (Amharic PDF)",
+        "url": "https://reliefweb.int/attachments/a4eccb71-8d8d-4088-bc91-2c5fdade99d3/code_of_conduct_amharic.pdf",
+        "lang": "am",
+        "format": "PDF"
+      },
+      {
+        "label": "Code of Conduct (Oromiffa PDF)",
+        "url": "https://reliefweb.int/attachments/d80f1771-82a0-46e3-aa91-8c1fee8ca497/code_of_conduct_oromiffa.pdf",
+        "lang": "om",
+        "format": "PDF"
+      },
+      {
+        "label": "Code of Conduct (Tigrigna PDF)",
+        "url": "https://reliefweb.int/attachments/4b40baae-2ba1-46fc-aeaf-bc92da025bc1/code_of_conduct_tigrigna.pdf",
+        "lang": "ti",
+        "format": "PDF"
+      },
+      {
+        "label": "Code of Conduct (Somali PDF)",
+        "url": "https://reliefweb.int/attachments/9d001fd3-7761-4b1a-817f-1dda72ab44de/code_of_conduct_somali.pdf",
+        "lang": "so",
+        "format": "PDF"
+      }
+    ],
+    "translation_review_status": {
+      "en": "human_reviewed",
+      "am": "draft",
+      "om": "draft",
+      "ti": "draft",
+      "so": "draft"
+    },
+    "title_i18n": {
+      "en": "Ethiopia Inter-Agency PSEA Network Code of Conduct & Multilingual Repository",
+      "am": "የኢትዮጵያ የPSEA መረብ የሥነ-ምግባር ደንብ እና ባለብዙ ቋንቋ ሰነዶች",
+      "om": "Seera Naamusaa Waloo PSEA Itoophiyaa (Afaanota Hedduun)",
+      "ti": "ስነ-ምግባር PSEA ኢትዮጵያ (ብብዙሕ ቋንቋታት)",
+      "so": "Xeerka Anshaxa ee Shabakadda PSEA Itoobiya (Luqado Badan)"
+    },
+    "summary_i18n": {
+      "en": "Multilingual (EN/AM/OM/TI/SO) humanitarian PSEA codes confirming aid is always free and prohibiting sexual exploitation/abuse by staff.",
+      "am": "እርዳታ ሁልጊዜ ነጻ መሆኑን እና በሠራተኞች የሚፈጸም የወሲብ ብዝበዛን የሚከለክሉ የአማርኛ፣ ኦሮምኛ፣ ትግርኛ እና ሶማሊኛ ሰነዶች።",
+      "om": "Sanadoota Afaan Amaaraa, Oromoo, Tigriffaa fi Somaaliin gargaarsi tola ta'uu fi saamicha saalaa dhorkan.",
+      "ti": "ረድኤት ብነጻ ምዃኑን ጾታዊ ምዝመዛ ከም ዝኽልከልን ዘርእዩ ሰነዳት ብ4 ቋንቋታት ኢትዮጵያ።",
+      "so": "Dukumiintiyada PSEA ee 5-ta luqadood oo xaqiijinaya in gargaarku bilaash yahay."
+    },
+    "body_i18n": {
+      "en": "Includes official 1-page multilingual Codes of Conduct in Amharic, Afaan Oromoo, Tigrigna, and Somali clarifying zero tolerance for sexual exploitation or exchange of aid for sexual favors.",
+      "am": "በአማርኛ፣ በኦሮምኛ፣ በትግርኛ እና በሶማልኛ የተዘጋጁ ባለ 1 ገጽ ይፋዊ የሥነ-ምግባር ደንቦችን ያካትታል፤ ለፆታዊ ብዝበዛ ወይም እርዳታን ከፆታዊ ጥቅም ጋር ለማገናኘት ዜሮ መቻቻልን ያብራራል።",
+      "om": "Seera Naamusaa fuula 1 afaanota hedduun (Afaan Amaaraa, Afaan Oromoo, Afaan Tigree fi Afaan Somaaleetiin) qophaa'e kan saamicha saalaa ykn gargaarsa faayidaa saalaatiin walqabsiisuu gonkumaa akka hin obsamne ibsu hammata.",
+      "ti": "ንጾታዊ ምዝመዛ ወይ ረድኤት ምስ ጾታዊ ረብሓ ምልዋጥ ዜሮ ትዕግስቲ ከም ዘሎ ዘነጽሩ ብኣምሓርኛ፣ ኦሮምኛ፣ ትግርኛን ሶማልኛን ዝተዳለዉ ወግዓውያን ባለ-1 ገጽ ስነ-ምግባር የጠቓልል።",
+      "so": "Waxay ka kooban tahay Xeerar Anshax oo rasmi ah oo 1-bog ah oo ku qoran Af-Axmaari, Af-Oromo, Af-Tigrinya, iyo Af-Soomaali kuwaas oo caddeynaya dulqaad la'aanta ka-faa'iidaysiga galmada ama ku beddelashada gargaarka dano galmo."
+    }
+  },
+  {
+    "external_ref": "R47",
+    "category": "legal",
+    "status": "published",
+    "source_type": "researched",
+    "source_provenance": "International Labour Organization (ILO, 2021) — Tier A, Suitability (ii)",
+    "tags": [
+      "primary_source",
+      "suitability:(ii)",
+      "C15",
+      "C2",
+      "workplace",
+      "imported",
+      "tier:A"
+    ],
+    "contacts": [],
+    "external_links": [
+      {
+        "label": "ILO Workplace Sexual Harassment Guide (PDF, 119 pp.)",
+        "url": "https://www.ilo.org/sites/default/files/wcmsp5/groups/public/@dgreports/@gender/documents/publication/wcms_814507.pdf",
+        "lang": "en",
+        "format": "PDF"
+      }
+    ],
+    "translation_review_status": {
+      "en": "human_reviewed",
+      "am": "draft",
+      "om": "draft",
+      "ti": "draft",
+      "so": "draft"
+    },
+    "title_i18n": {
+      "en": "ILO Preventing Workplace Sexual Harassment: Practical Guidance Material",
+      "am": "የዓለም ሥራ ድርጅት (ILO) በሥራ ቦታ ጾታዊ ትንኮሳን መከላከያ መመሪያ",
+      "om": "Qajeelfama ILO: Ittisa Qorannoo Saalaa Iddoo Hojii",
+      "ti": "መምርሒ ILO፡ ምክልኻል ጾታዊ ትንኮሳ ኣብ ቦታ ስራሕ",
+      "so": "Hagaha ILO ee Ka-hortagga Dhibaataynta Galmada ee Goobta Shaqada"
+    },
+    "summary_i18n": {
+      "en": "119-page ILO guide covering quid-pro-quo & hostile-environment harassment, employer duties, anti-retaliation, and complaint procedures.",
+      "am": "በሥራ ቦታ የሚደርስ ጾታዊ ትንኮሳን፣ የአሠሪ ግዴታዎችን እና ከበቀል የመጠበቅ መርሆዎችን የሚያብራራ የILO መመሪያ።",
+      "om": "Qajeelfama ILO fuula 119 waa'ee dirqama hojjechiisaa fi eegumsa haaloo bahuu irraa ibsu.",
+      "ti": "ብዛዕባ ግዴታ ኣስራሕን ምክልኻል ሕነ-ምፍዳይን ዝገልጽ 119 ገጽ መምርሒ ILO።",
+      "so": "Hagaha 119-bog ah ee ILO ee waajibaadka loo-shaqeeyaha iyo ilaalinta ka-hortagga aargoosiga."
+    },
+    "body_i18n": {
+      "en": "Global labor standard detailing definitions, employer prevention obligations, safe confidential grievance handling, and anti-retaliation guarantees.\nPair with Ethiopia Labour Proc. 1156/2019 (R09) for Ethiopian private-sector enforcement.",
+      "am": "ትርጉሞችን፣ የአሠሪ መከላከያ ግዴታዎችን፣ ደህንነቱ የተጠበቀ ሚስጥራዊ የቅሬታ አያያዝን እና የበቀል መከላከያ ዋስትናዎችን የሚዘረዝር ዓለም አቀፍ የሥራ ደረጃ።\nበኢትዮጵያ የግል ዘርፍ አፈጻጸም ከኢትዮጵያ የሠራተኛ አዋጅ 1156/2019 (R09) ጋር አጣምረው ይጠቀሙ።",
+      "om": "Istaandardii hojii addunyaa kan hiikaa, dirqama ittisaa qacarootaa, keessummeessaa komii iccitii fi wabii haaloo bahuu ittisuu bal'inaan ibsu.\nRaawwii damee dhuunfaa Itoophiyaatiif Labsii Hojjetaa Itoophiyaa 1156/2019 (R09) waliin qindeesi.",
+      "ti": "ትርጉማት፣ ግዴታታት ምክልኻል ኣስራሕቲ፣ ውሑስ ምስጢራዊ ኣተሓሕዛ ጥርዓንን ውሕስነት ጸረ-ሕነ ምፍዳይን ዝዝርዝር ዓለምለኻዊ መዐቀኒ ስራሕ።\nንትግበራ ውልቃዊ ዓውዲ ኢትዮጵያ ምስ ኣዋጅ ዕዮ ኢትዮጵያ 1156/2019 (R09) ኣጣምሩ።",
+      "so": "Halbeeg caalami ah oo shaqaale oo faahfaahinaya qeexitaannada, waajibaadka ka hortagga loo-shaqeeyaha, maaraynta cabashada qarsoodiga ah ee ammaanka ah, iyo dammaanad-qaadyada ka hortagga aargoosiga.\nKu lammaan Xeerka Shaqaalaha Itoobiya 1156/2019 (R09) ee dhaqangelinta qaybta gaarka loo leeyahay ee Itoobiya."
+    }
+  },
+  {
+    "external_ref": "R48",
+    "category": "legal",
+    "status": "published",
+    "source_type": "researched",
+    "source_provenance": "Ministry of Labor & Skills (MoLS Ethiopia, 2024) — Tier A",
+    "tags": [
+      "primary_source",
+      "suitability:(iii)",
+      "C15",
+      "C1",
+      "C5",
+      "local",
+      "tier:A"
+    ],
+    "contacts": [],
+    "external_links": [
+      {
+        "label": "MoLS Ethiopia EASE Social Assessment (PDF)",
+        "url": "https://mols.gov.et/wp-content/uploads/2024/01/Final-EASE-SA.pdf",
+        "lang": "en",
+        "format": "PDF"
+      }
+    ],
+    "translation_review_status": {
+      "en": "human_reviewed",
+      "am": "draft",
+      "om": "draft",
+      "ti": "draft",
+      "so": "draft"
+    },
+    "title_i18n": {
+      "en": "MoLS Ethiopia: EASE Social Assessment (Workplace Sexual Harassment Protections)",
+      "am": "የኢትዮጵያ ሥራና ክህሎት ሚኒስቴር (MoLS) የሥራ ቦታ ትንኮሳ ግምገማ (2024)",
+      "om": "MoLS Itoophiyaa: Qorannoo Hawaasummaa EASE (2024)",
+      "ti": "ሚኒስትሪ ስራሕን ክእለትን ኢትዮጵያ (MoLS): ገምጋም EASE (2024)",
+      "so": "MoLS Itoobiya: Qiimaynta Bulshada ee EASE (2024)"
+    },
+    "summary_i18n": {
+      "en": "2024 Ethiopian Ministry of Labor & Skills document detailing workplace GBV/sexual harassment definitions, referral obligations, and grievance mechanisms.",
+      "am": "በMoLS የተዘጋጀ የ2024 የሥራ ቦታ ጾታዊ ትንኮሳ እና የቅሬታ አፈታት ሰነድ።",
+      "om": "Sanada MoLS 2024 kan iyyannoo fi eegumsa iddoo hojii ibsu.",
+      "ti": "ናይ 2024 ሰነድ MoLS ንኣተሓሕዛ ጥርዓን ትንኮሳ ቦታ ስራሕ።",
+      "so": "Dukumiintiga MoLS 2024 ee qeexaya dhibaataynta goobta shaqada iyo habka cabashada."
+    },
+    "body_i18n": {
+      "en": "Ethiopian Ministry of Labor & Skills framework outlining survivor-centered grievance mechanisms and non-retaliation rules for skills/training and labor programs.",
+      "am": "የኢትዮጵያ ሥራና ክህሎት ሚኒስቴር ለክህሎት/ሥልጠና እና ለሥራ ፕሮግራሞች ተጎጂ-ተኮር የቅሬታ ማቅረቢያ ሥርዓቶችን እና የበቀል አለመፈጸም ደንቦችን የሚዘረዝር ማዕቀፍ።",
+      "om": "Maqaa/chaartii Ministeera Hojii fi Ogummaa Itoophiyaa kan sirna komii miidhamaa giddugaleessa godhatee fi seera haaloo bahuu dhabuu sagantaalee ogummaa/leenjii fi hojiitiif ibsu.",
+      "ti": "ሚኒስቴር ዕዮን ክእለትን ኢትዮጵያ ንመደባት ክእለት/ስልጠናን ስራሕን ተጎዳኢ-ማእከል ዝኾኑ ኣገባባት ጥርዓንን ሕግታት ዘይምፍዳይ ሕነን ዘብርህ መቓን።",
+      "so": "Qaab-dhismeedka Wasaaradda Shaqada & Xirfadaha Itoobiya oo qeexaya hababka cabashada ee ku salaysan badbaadaha iyo xeerarka aan aargoosiga lahayn ee barnaamijyada xirfadaha/tababarka iyo shaqada."
+    }
+  },
+  {
+    "external_ref": "R49",
+    "category": "social",
+    "status": "published",
+    "source_type": "researched",
+    "source_provenance": "UN Women / UNFPA / WHO / UNDP / UNODC (2015) — Tier A",
+    "tags": [
+      "primary_source",
+      "suitability:(iii)",
+      "Other",
+      "C1",
+      "C2",
+      "C4",
+      "C6",
+      "C9",
+      "tier:A"
+    ],
+    "contacts": [],
+    "external_links": [
+      {
+        "label": "UN Essential Services Package (7 Modules)",
+        "url": "https://www.unwomen.org/en/digital-library/publications/2015/12/essential-services-package-for-women-and-girls-subject-to-violence",
+        "lang": "en",
+        "format": "PDF"
+      }
+    ],
+    "translation_review_status": {
+      "en": "human_reviewed",
+      "am": "draft",
+      "om": "draft",
+      "ti": "draft",
+      "so": "draft"
+    },
+    "title_i18n": {
+      "en": "UN Essential Services Package for Women and Girls Subject to Violence",
+      "am": "የተባበሩት መንግሥታት ለጥቃት ተጎጂ ሴቶች መሠረታዊ አገልግሎቶች ማዕቀፍ",
+      "om": "Paakeejii Tajaajila Bu'uuraa UN Dubartoota Miidhamaniif",
+      "ti": "መሰረታዊ ኣገልግሎታት ሕቡራት መንግስታት ንግዳያት ደቂ-ኣንስትዮ",
+      "so": "Xirmada Adeegyada Aasaasiga ah ee Qaramada Midoobay"
+    },
+    "summary_i18n": {
+      "en": "Multi-sectoral quality benchmark across health, justice/policing, social services, and coordination (companion to Ethiopia's 2024–2025 SOPs).",
+      "am": "የጤና፣ የፍትሕ፣ የማኅበራዊ አገልግሎት እና የቅንጅት ጥራት መስፈርቶችን የሚያስቀምጥ የ7-ሞጁል ዓለም አቀፍ ማዕቀፍ።",
+      "om": "Ulaagaa qulqullinaa fayyaa, haqaa fi hawaasummaa moojulii 7 qabu.",
+      "ti": "7-ሞጁል ዓለምለኻዊ መዐቀኒ ሕክምና፣ ፍትሕን ማሕበራዊ ኣገልግሎትን።",
+      "so": "Halbeegga tayada caafimaadka, caddaaladda, iyo adeegyada bulshada ee 7-da qaybood."
+    },
+    "body_i18n": {
+      "en": "International 7-module framework (124 pp.) informing Ethiopia's One-Stop Centers and multi-sectoral SOPs across health, justice, social services, and governance.",
+      "am": "የኢትዮጵያን የአንድ መስኮት ማዕከላትን እና በጤና፣ በፍትሕ፣ በማኅበራዊ አገልግሎቶች እና በአስተዳደር ዘርፎች ዘርፈ-ብዙ መደበኛ የአሠራር ሥርዓቶችን (SOPs) የሚያሳውቅ ዓለም አቀፍ ባለ 7-ሞጁል ማዕቀፍ (124 ገጽ)።",
+      "om": "Maqaa addunyaa mooduula 7 (fuula 124) kan Wiirtuuwwan One-Stop Itoophiyaa fi SOPs damee hedduu fayyaa, haqaa, tajaajila hawaasaa fi bulchiinsa keessatti qajeelchu.",
+      "ti": "ንማእከላት ሓደ-መስኮት ኢትዮጵያን ብዙሕ-ዓውዳዊ SOPs ኣብ ጥዕና፣ ፍትሒ፣ ማሕበራዊ ኣገልግሎታትን ምምሕዳርን ዘፍልጥ ዓለምለኻዊ ባለ-7 ሞጁል መቓን (124 ገጽ)።",
+      "so": "Qaab-dhismeed caalami ah oo 7-qaybood ka kooban (124 bog) oo haga Xarumaha Hal-Joojinta (One-Stop Centers) ee Itoobiya iyo SOP-yada qaybaha badan ee caafimaadka, cadaaladda, adeegyada bulshada, iyo maamulka."
+    }
+  }
+]

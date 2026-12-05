@@ -1,0 +1,1289 @@
+[
+  {
+    "external_ref": "GUIDE-C1-REPORTING",
+    "category": "legal",
+    "status": "published",
+    "source_type": "curated",
+    "source_provenance": "MoWSA/UNFPA 2025 GBV Case Management Guideline (R01) & 2024 SOPs (R02)",
+    "tags": [
+      "playbook",
+      "C1",
+      "reporting",
+      "ethiopia"
+    ],
+    "contacts": [
+      {
+        "label": "EWLA Toll-Free Legal Hotline",
+        "number": "7711"
+      }
+    ],
+    "external_links": [
+      {
+        "label": "Ethiopia GBV Working Group Portal",
+        "url": "https://response.reliefweb.int/ethiopia/gender-based-violence-aor",
+        "lang": "en",
+        "format": "Portal"
+      }
+    ],
+    "translation_review_status": {
+      "en": "human_reviewed",
+      "am": "needs_review",
+      "om": "needs_review",
+      "ti": "needs_review",
+      "so": "needs_review"
+    },
+    "title_i18n": {
+      "en": "Reporting GBV in Ethiopia: Your Rights & What to Expect",
+      "am": "በኢትዮጵያ ጾታዊ ጥቃትን ማሳወቅ፦ መብቶችዎ እና የሚጠበቁ ሂደቶች",
+      "om": "Itoophiyaatti Miidhaa Koorniyaa Beeksifachuu: Mirga Keessanii fi Adeemsa Isaa",
+      "ti": "ኣብ ኢትዮጵያ ጾታዊ ጥቃት ምሕባር፡ መሰላትኩምን ከመይ ከም ዝኸይድን",
+      "so": "Ka Warbixinta Rabshadaha Jinsiga ee Itoobiya: Xuquuqdaada iyo Waxa La Filan Karo"
+    },
+    "summary_i18n": {
+      "en": "You control who hears your story. Reporting to police is your choice—you can seek medical care or One-Stop Center support first.",
+      "am": "ታሪክዎን ለማን እንደሚያጋሩ የሚወስኑት እርስዎ ነዎት። መጀመሪያ የሕክምና ወይም የአንድ-መስኮት ማዕከል ድጋፍ ማግኘት ይችላሉ።",
+      "om": "Seenaa keessan eenyutti akka himtan isintu murteessa. Dura tajaajila fayyaa ykn wiirtuu tajaajila tokkoo argachuu dandeessu.",
+      "ti": "ዛንታኹም ንመን ከም እተካፍሉ ንስኹም ኢኹም እትውስኑ። ቅድሚ ፖሊስ ምሕባርኩም ሕክምና ወይ ደገፍ ሓደ-መስኮት ክትረኽቡ ትኽእሉ።",
+      "so": "Adigaa go'aamiya cidda aad u sheegayso sheekadaada. Waxaad heli kartaa daryeel caafimaad ka hor intaadan booliska u gudbin."
+    },
+    "body_i18n": {
+      "en": "Under Ethiopia's 2024 National GBV SOPs and 2025 Case Management Guideline:\n1. You do NOT have to report to police before receiving emergency medical care, PEP, or counseling.\n2. At a One-Stop Center (OSC) or health facility, care follows survivor-centered principles: privacy, informed consent, zero victim-blaming, and the right to request a female/preferred-gender case manager.\n3. You decide at each step whether to accept medical, psychosocial, legal aid (such as EWLA 7711), or confidential shelter referrals.",
+      "am": "በ2024/2025 የኢትዮጵያ ብሔራዊ የGBV መመሪያዎች መሠረት፦\n1. የድንገተኛ ሕክምና፣ PEP ወይም የምክር አገልግሎት ለማግኘት ቀድመው ለፖሊስ ማመልከት አይገደዱም።\n2. በአንድ-መስኮት ማዕከል (OSC) ግላዊነት፣ በፈቃድ ላይ የተመሠረተ አገልግሎት እና የመረጡትን ባለሙያ የመጠየቅ መብት አለዎት።\n3. ለሕግ (EWLA 7711)፣ ለጤና ወይም ለምስጢራዊ መጠለያ መሄድዎን በእያንዳንዱ እርምጃ እርስዎ ይወስናሉ።",
+      "om": "Qajeelfama Biyyaalessaa GBV Itoophiyaa 2024/2025 jalatti:\n1. Yaala hatattamaa, PEP ykn gorsa argachuuf dursa poolisii bira dhaquun dirqama miti.\n2. Wiirtuu Tajaajila Tokkootti (OSC) iccitii, hayyama guutuu fi hojjetaa dhimmaa filatan gaafachuu ni dandeessu.\n3. Tajaajila seeraa (EWLA 7711), fayyaa ykn dawoo iccitii argachuu ofii keessanii murteessitu.",
+      "ti": "ብመሰረት ሃገራዊ መምርሒ 2024/2025 ኢትዮጵያ፦\n1. ህጹጽ ሕክምና፣ PEP ወይ ምኽሪ ንምርካብ ቅድሚኡ ናብ ፖሊስ ምሕባር ግዴታ ኣይኮነን።\n2. ኣብ ማእከል ሓደ-መስኮት (OSC) ምስጢራዊነትን ብፍቓድ ዝግበር ደገፍን መሰል ኣለኩም።\n3. ናይ ሕጊ ደገፍ (EWLA 7711) ወይ ምስጢራዊ መዕቆቢ ኣብ ነፍሲ ወከፍ ስጉምቲ ንስኹም ትውስኑ።",
+      "so": "Sida ku cad Hagaha Qaranka ee GBV 2024/2025:\n1. Kuma qasbanid inaad booliska wargeliso ka hor intaadan helin daryeel caafimaad oo degdeg ah ama PEP.\n2. Xarumaha Hal-Daaqad (OSC) waxay raacaan qarsoodiga, oggolaanshaha, iyo xuquuqda aad u leedahay lataliye aad dooratay.\n3. Adigaa go'aamiya tallaabo kasta oo caafimaad, sharci (EWLA 7711), ama hoy qarsoodi ah."
+    }
+  },
+  {
+    "external_ref": "GUIDE-C9-POST-RAPE",
+    "category": "health",
+    "status": "published",
+    "source_type": "curated",
+    "source_provenance": "Ethiopia GBV AoR 2024-2026 Pathway (R04), BMJ Open OSC Study (R20), FMOH Safe Abortion Guideline (R25)",
+    "tags": [
+      "playbook",
+      "C9",
+      "health",
+      "PEP",
+      "EC",
+      "ethiopia"
+    ],
+    "contacts": [
+      {
+        "label": "Emergency Ambulance",
+        "number": "907"
+      },
+      {
+        "label": "EWLA Legal Support",
+        "number": "7711"
+      }
+    ],
+    "external_links": [
+      {
+        "label": "FMOH Safe Abortion Services Guidelines (PDF)",
+        "url": "https://platform.who.int/docs/default-source/mca-documents/policy-documents/guideline/ETH-RH-18-01-GUIDELINE-2014-eng-Safe-Abortion-Services.pdf",
+        "lang": "en",
+        "format": "PDF"
+      }
+    ],
+    "translation_review_status": {
+      "en": "human_reviewed",
+      "am": "needs_review",
+      "om": "needs_review",
+      "ti": "needs_review",
+      "so": "needs_review"
+    },
+    "title_i18n": {
+      "en": "Urgent Post-Rape Care: 72h HIV PEP, 120h Contraception & Art. 551 Rights",
+      "am": "ከጾታዊ ጥቃት በኋላ አስቸኳይ ሕክምና፦ የ72 ሰዓት PEP፣ የ120 ሰዓት መከላከያ እና አንቀጽ 551",
+      "om": "Yaala Hatattamaa Gudeeddii Boodaa: Sa'aatii 72 PEP, Sa'aatii 120 Ittisa Ulfaa fi Keewwata 551",
+      "ti": "ድሕሪ ጾታዊ ጥቃት ህጹጽ ሕክምና፡ 72 ሰዓት PEP፣ 120 ሰዓት መከላኸሊ ጥንሲን ዓንቀጽ 551ን",
+      "so": "Daryeelka Degdegga ah Kufsiga Kadib: 72 saac PEP, 120 saac Ka-hortagga Uurka & Qodobka 551"
+    },
+    "summary_i18n": {
+      "en": "Time-critical windows: within 72 hours for HIV PEP and within 120 hours (5 days) for emergency contraception. Safe abortion for rape/incest needs no court proof (Art. 551).",
+      "am": "ወሳኝ ጊዜያት፦ የኤችአይቪ መከላከያ (PEP) በ72 ሰዓት ውስጥ፤ የድንገተኛ የእርግዝና መከላከያ በ120 ሰዓት (5 ቀናት) ውስጥ መወሰድ አለበት።",
+      "om": "Yeroo murteessaa: PEP sa'aatii 72 keessatti; ittisni ulfaa hatattamaa sa'aatii 120 (guyyaa 5) keessatti fudhatamuu qaba.",
+      "ti": "ወሳኒ ግዜ፡ PEP ኣብ ውሽጢ 72 ሰዓት፤ ህጹጽ መከላኸሊ ጥንሲ ኣብ ውሽጢ 120 ሰዓት (5 መዓልቲ)።",
+      "so": "Waqtiyada muhiimka ah: PEP gudaha 72 saacadood; ka-hortagga uurka degdegga ah gudaha 120 saacadood (5 maalmood)."
+    },
+    "body_i18n": {
+      "en": "Seek a public hospital, One-Stop Center, or health center as soon as possible:\n- Within 72 hours: HIV Post-Exposure Prophylaxis (PEP) and wound/STI assessment. Ask a clinician for the current FMOH regimen.\n- Within 120 hours (5 days): Emergency contraception (EC) to prevent unintended pregnancy.\n- Safe Abortion Rights (Criminal Code Art. 551(1) & FMOH Guidelines): Termination of pregnancy in a recognized facility is legal when pregnancy results from rape or incest, or endangers health/life. Under FMOH rules, a woman's statement of rape/incest suffices without police or court proof, and care should be provided within 3 working days.\n- Medical care does not expire even after 120 hours—doctors can still treat injuries, infections, and provide medico-legal documentation.",
+      "am": "በተቻለ ፍጥነት ወደ የመንግሥት ሆስፒታል ወይም አንድ-መስኮት ማዕከል ይሂዱ፦\n- በ72 ሰዓት ውስጥ፦ የኤችአይቪ መከላከያ (PEP) እና የአባላዘር በሽታ/ቁስል ሕክምና።\n- በ120 ሰዓት (5 ቀናት) ውስጥ፦ ድንገተኛ የእርግዝና መከላከያ።\n- በወንጀል ሕግ አንቀጽ 551 መሠረት በአስገድዶ መድፈር ወይም የቅርብ ዘመድ ግንኙነት ምክንያት የመጣ እርግዝናን በሕጋዊ ተቋም ማቋረጥ ይቻላል፤ የፖሊስ ወይም የፍርድ ቤት ማስረጃ አይጠየቅም።\n- ከ120 ሰዓት በኋላም ቢሆን ለጉዳት ሕክምና እና የሕክምና ማስረጃ (medico-legal certificate) ማግኘት ይችላሉ።",
+      "om": "Dafaa mana yaalaa mootummaa ykn wiirtuu OSC deemaa:\n- Sa'aatii 72 keessatti: Qoricha ittisa HIV (PEP) fi yaala madaa.\n- Sa'aatii 120 (guyyaa 5) keessatti: Qoricha ittisa ulfaa hatattamaa.\n- Keewwata Yakkaa 551 jalatti ulfa gudeeddii ykn firooma dhiyoo irraa dhufe dhaabbata fayyaa eeyyamametti addaan kutuun seeraan eeyyamamaadha; ragaan poolisii hin barbaachisu.\n- Sa'aatii 120 boodas yaalaa fi ragaa fayyaa argachuu ni dandeessu.",
+      "ti": "ብዝቐልጠፈ ናብ ሕክምና ወይ ማእከል ሓደ-መስኮት ኪዱ፦\n- ኣብ 72 ሰዓት፦ ንHIV ዝከላኸል መድሓኒት PEP።\n- ኣብ 120 ሰዓት (5 መዓልቲ)፦ ህጹጽ መከላኸሊ ጥንሲ።\n- ብዓንቀጽ 551 ሕጊ ገበን ብምኽንያት ጾታዊ ዓመጽ ዝመጸ ጥንሲ ብሕጋዊ ትካል ሕክምና ምቁራጽ ፍቑድ እዩ፤ መረጋገጺ ፖሊስ ኣይሕተትን።\n- ድሕሪ 120 ሰዓት እውን ሕክምናዊ መረዳእታን ደገፍን ክትረኽቡ ትኽእሉ።",
+      "so": "Sida ugu dhakhsaha badan u tag isbitaal dowladeed ama xarun OSC:\n- Gudaha 72 saacadood: Daaweynta ka-hortagga HIV (PEP).\n- Gudaha 120 saacadood (5 maalmood): Daawada degdegga ah ee ka-hortagga uurka.\n- Qodobka 551: Haddii uurku ka dhashay kufsi ama khatar caafimaad, joojinta uurka waa sharci xarumaha la aqoonsan yahay, loogamana baahna caddayn boolis ama maxkamad."
+    }
+  },
+  {
+    "external_ref": "GUIDE-C2-CRIMINAL-RIGHTS",
+    "category": "legal",
+    "status": "published",
+    "source_type": "curated",
+    "source_provenance": "FDRE Constitution (R06), Criminal Code Proc. 414/2004 (R07), Anti-Trafficking Proc. 1178/2020 (R12)",
+    "tags": [
+      "playbook",
+      "C2",
+      "legal",
+      "criminal_code",
+      "trafficking",
+      "ethiopia"
+    ],
+    "contacts": [
+      {
+        "label": "EWLA National Hotline",
+        "number": "7711"
+      },
+      {
+        "label": "EHRC Violation Line",
+        "number": "7307"
+      }
+    ],
+    "external_links": [
+      {
+        "label": "FDRE Constitution (MoJ Bilingual PDF)",
+        "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1-1987.pdf",
+        "lang": "am",
+        "format": "PDF"
+      },
+      {
+        "label": "FDRE Criminal Code (WIPO Lex EN)",
+        "url": "https://www.wipo.int/wipolex/en/legislation/details/11359",
+        "lang": "en",
+        "format": "HTML"
+      }
+    ],
+    "translation_review_status": {
+      "en": "human_reviewed",
+      "am": "needs_review",
+      "om": "needs_review",
+      "ti": "needs_review",
+      "so": "needs_review"
+    },
+    "title_i18n": {
+      "en": "Criminal Law Protections: Domestic Violence, Rape, Abduction, FGM & Trafficking",
+      "am": "የወንጀል ሕግ ጥበቃዎች፦ የቤት ውስጥ ጥቃት፣ አስገድዶ መድፈር፣ ጠለፋ፣ ግርዛት እና ሕገወጥ የሰዎች ዝውውር",
+      "om": "Eegumsa Seera Yakkaa: Miidhaa Mana Keessaa, Gudeeddii, Butii, Kittaannaa fi Daddabarsa Namootaa",
+      "ti": "ሕጋዊ መከላኸሊ ገበን፡ ዘቤታዊ ጥቃት፣ ጾታዊ ዓመጽ፣ ጭውያ፣ ግርዘትን ዘይሕጋዊ ንግዲ ሰባትን",
+      "so": "Ilaalinta Sharciga Ciqaabta: Rabshada Qoyska, Kufsiga, Afduubka, Gudniinka & Tahriibinta"
+    },
+    "summary_i18n": {
+      "en": "Ethiopian criminal and constitutional law bans bodily/mental violence, rape, abduction, FGM, harmful customs, and human trafficking (including victim compensation).",
+      "am": "የኢትዮጵያ ሕገ-መንግሥት እና የወንጀል ሕግ አካላዊ እና ሥነ-ልቦናዊ ጥቃትን፣ መድፈርን፣ ጠለፋን፣ የሴት ልጅ ግርዛትን እና የሰዎች ዝውውርን ይከለክላሉ።",
+      "om": "Heerri fi Seerri Yakkaa Itoophiyaa miidhaa qaamaa/sammuu, gudeeddii, butii, kittaannaa dubartootaa fi daddabarsa namootaa ni dhorku.",
+      "ti": "ሕገ-መንግስቲን ሕጊ ገበንን ኢትዮጵያ ኣካላዊ/ስነ-ኣእምሮኣዊ ጥቃት፣ ዓመጽ፣ ጭውያ፣ ግርዘትን ንግዲ ሰባትን ይኽልክሉ።",
+      "so": "Dastuurka iyo Sharciga Ciqaabta Itoobiya waxay mamnuucayaan rabshada jirka/maskaxda, kufsiga, afduubka, gudniinka fircooniga ah, iyo tahriibinta dadka."
+    },
+    "body_i18n": {
+      "en": "Key Ethiopian statutory protections:\n- FDRE Constitution (Arts. 9, 16, 18, 35(4), 36): Invalidates harmful customary practices oppressing women and guarantees bodily integrity and children's protection.\n- Criminal Code (Proc. No. 414/2004): Criminalizes domestic bodily/mental injury between spouses or cohabitants (Arts. 555–560), FGM (Art. 565 & related arts., reinforced by MoH's 2017 medicalization ban), abduction of women (Art. 587), and rape (Art. 620). Note: Confirm exact trial procedures with EWLA or local legal aid.\n- Anti-Trafficking Proclamation No. 1178/2020 (superseding Art. 597 & Proc. 909/2015): Guarantees victim protection/rehabilitation (Art. 24), witness protection (Art. 25), and court-ordered compensation (Art. 26).",
+      "am": "ዋና የኢትዮጵያ ሕጋዊ ጥበቃዎች፦\n- ሕገ-መንግሥት (አንቀጽ 16፣ 18፣ 35(4)፣ 36)፦ ሴቶችን የሚጎዱ ልማዳዊ ድርጊቶችን ይከለክላል።\n- የወንጀል ሕግ (አዋጅ 414/2004)፦ በትዳር ወይም አብሮ መኖር ውስጥ የሚፈጸም አካላዊና ሥነ-ልቦናዊ ጉዳት (አንቀጽ 555–560)፣ ግርዛት (አንቀጽ 565)፣ ጠለፋ (587) እና አስገድዶ መድፈር (620) ወንጀል ናቸው።\n- የሰዎች ዝውውር መከላከያ አዋጅ 1178/2020፦ ለተጎጂዎች ጥበቃ፣ የምስክር ከለላ እና የፍርድ ቤት ካሣ መብት ይሰጣል።",
+      "om": "Eegumsa seeraa ijoo Itoophiyaa:\n- Heera Mootummaa (Keewwata 16, 18, 35(4), 36): Aadaa miidhaa geessisu ni haqa.\n- Seera Yakkaa (Labsii 414/2004): Miidhaa mana keessaa (K. 555–560), kittaannaa dubartootaa (K. 565), butii (K. 587) fi gudeeddii (K. 620) yakka.\n- Labsii Daddabarsa Namootaa 1178/2020: Eegumsa miidhamtootaa fi beenyaa manni murtii murteessu ni mirkaneessa.",
+      "ti": "ቀንዲ ሕጋዊ መከላኸሊታት ኢትዮጵያ፦\n- ሕገ-መንግስቲ (ዓንቀጽ 16፣ 18፣ 35(4)፣ 36)፦ ንደቂ-ኣንስትዮ ዝጎድኡ ልምድታት ይኽልክል።\n- ሕጊ ገበን (ኣዋጅ 414/2004)፦ ዘቤታዊ ጥቃት (555–560)፣ ግርዘት (565)፣ ጭውያ (587)ን ጾታዊ ዓመጽ (620)ን ገበን እዮም።\n- ኣዋጅ 1178/2020፦ ንግዳያት ንግዲ ሰባት መከላኸሊ፣ ምስክር ሓለዋን ካሕሳን የረጋግጽ።",
+      "so": "Ilaalinta sharciga muhiimka ah ee Itoobiya:\n- Dastuurka (Qod. 16, 18, 35(4), 36): Wuxuu mamnuucayaa dhaqamada waxyeellada leh.\n- Sharciga Ciqaabta (414/2004): Dhaawaca qoyska (555-560), gudniinka (565), afduubka (587), iyo kufsiga (620) waa dembi.\n- Bayaanka Tahriibinta (1178/2020): Wuxuu dammaanad qaadayaa ilaalinta dhibbanayaasha iyo magdhowga maxkamadda."
+    }
+  },
+  {
+    "external_ref": "GUIDE-C2-FAMILY-WORK",
+    "category": "legal",
+    "status": "published",
+    "source_type": "curated",
+    "source_provenance": "Revised Family Code Proc. 213/2000 (R08) & Labour Proclamation 1156/2019 (R09)",
+    "tags": [
+      "playbook",
+      "C2",
+      "C15",
+      "family_law",
+      "workplace",
+      "ethiopia"
+    ],
+    "contacts": [
+      {
+        "label": "EWLA National Legal Aid Hotline",
+        "number": "7711"
+      }
+    ],
+    "external_links": [
+      {
+        "label": "Revised Family Code (FAOLEX PDF)",
+        "url": "https://faolex.fao.org/docs/pdf/eth208224.pdf",
+        "lang": "en",
+        "format": "PDF"
+      },
+      {
+        "label": "Labour Proclamation No. 1156/2019 (FAOLEX Bilingual PDF)",
+        "url": "https://faolex.fao.org/docs/pdf/eth204430.pdf",
+        "lang": "en",
+        "format": "PDF"
+      }
+    ],
+    "translation_review_status": {
+      "en": "human_reviewed",
+      "am": "needs_review",
+      "om": "needs_review",
+      "ti": "needs_review",
+      "so": "needs_review"
+    },
+    "title_i18n": {
+      "en": "Family Law, Separation & Workplace Harassment Rights (Scope & Limits)",
+      "am": "የቤተሰብ ሕግ፣ መለያየት እና በሥራ ቦታ የጾታዊ ትንኮሳ መብቶች",
+      "om": "Seera Maatii, Gargar Bahuu fi Mirga Hojii Irratti Qabsoo Qorannoo Saalaa",
+      "ti": "ሕጊ ስድራ-ቤት፣ ምፍልላይን ኣብ ስራሕ ጾታዊ መጥቃዕቲ ምክልኻልን",
+      "so": "Sharciga Qoyska, Kala-tagga & Xuquuqda Ka-hortagga Dhibaataynta Goobta Shaqada"
+    },
+    "summary_i18n": {
+      "en": "Covers consent to marriage, separate living, property rights (note: Proc. 213/2000 applies only in Addis Ababa & Dire Dawa) and Labour Proc. 1156/2019 sexual harassment rules (excluding domestic workers).",
+      "am": "ስለጋብቻ ፈቃድ፣ በፍርድ ቤት መለያየት እና ንብረት (አዲስ አበባ እና ድሬዳዋ ብቻ) እንዲሁም በአሠሪና ሠራተኛ አዋጅ 1156/2019 የሥራ ቦታ ትንኮሳ መብቶችን ያብራራል።",
+      "om": "Hayyama gaa'elaa, qabeenyaa fi addaan bahuu (Finfinnee fi Dirree Dhawaa qofatti) akkasumas labsii hojii 1156/2019 ibsa (hojjattoota manaa hin dabalatu).",
+      "ti": "ብዛዕባ ፍቓድ መርዓ፣ ምፍልላይን ንብረትን (ኣዲስ ኣበባን ድሬዳዋን ጥራይ) ከምኡ'ውን ኣዋጅ ስራሕ 1156/2019 ይገልጽ።",
+      "so": "Waxay sharraxaysaa oggolaanshaha guurka, hantida (Addis Ababa & Dire Dawa oo keliya) iyo xuquuqda sharciga shaqada 1156/2019."
+    },
+    "body_i18n": {
+      "en": "Important Legal Scope Disclaimers:\n1. Family Law (Proc. No. 213/2000): Applies ONLY in Addis Ababa and Dire Dawa; regional states apply their own Regional Family Codes (ask EWLA 7711 for your region).\n   - Guarantees equal rights to personal property/earnings (Arts. 60, 65), free consent to marriage (Art. 12), and agreement to live separately (Art. 53).\n2. Workplace Sexual Harassment (Labour Proc. No. 1156/2019):\n   - Explicitly defines sexual harassment (Art. 2(11)) and sexual violence (Art. 2(12)). Allows summary dismissal of perpetrators (Art. 27(1)(h)) and lets a survivor resign without notice with severance protection when harassed (Art. 32(1)(b)).\n   - EXCLUSION ALERT (Sec. 3(2)): Does NOT cover domestic workers ('contracts of personal service') or civil servants—if you work in domestic service or government, seek help via the Criminal Code, Civil Service complaint channels, or EWLA 7711.",
+      "am": "አስፈላጊ የሕግ ወሰን ማሳሰቢያዎች፦\n1. የፌዴራል የቤተሰብ ሕግ (አዋጅ 213/2000) የሚሠራው በአዲስ አበባ እና በድሬዳዋ ብቻ ነው፤ ክልሎች የራሳቸው የክልል የቤተሰብ ሕግ አላቸው።\n2. በሥራ ቦታ ጾታዊ ትንኮሳ (አዋጅ 1156/2019)፦ አንቀጽ 2(11)–(12) ጾታዊ ትንኮሳንና ጥቃትን ይተረጉማሉ፤ ሠራተኛው ያለ ማስጠንቀቂያ ሥራውን ለመልቀቅና ካሣ የማግኘት መብት አለው (አንቀጽ 32(1)(ለ))።\n   - ማሳሰቢያ (ክፍል 3(2))፦ ይህ የአሠሪና ሠራተኛ አዋጅ የቤት ሠራተኞችንና የመንግሥት ሠራተኞችን አይሸፍንም፤ በወንጀል ሕግ ወይም በEWLA 7711 በኩል እርዳታ ይጠይቁ።",
+      "om": "Hubachiisa Daangaa Seeraa:\n1. Seerri Maatii Federaalaa (213/2000) Finfinnee fi Dirree Dhawaa qofa keessatti hojjata; naannoleen seera maatii mataa isaanii qabu.\n2. Qorannoo Saalaa Hojii Irratti (Labsii 1156/2019): Keewwata 2(11)–(12) ibsa; mirga beeksisa malee hojii dhiisuu ni kenna.\n   - Hojjattoota manaa fi hojjattoota mootummaa hin hammatu (Sec. 3(2))—seera yakkaa ykn EWLA 7711 fayyadamaa.",
+      "ti": "ኣገዳሲ ሕጋዊ መተሓሳሰቢ፦\n1. ፌደራላዊ ሕጊ ስድራ-ቤት (213/2000) ኣብ ኣዲስ ኣበባን ድሬዳዋን ጥራይ ይሰርሕ፤ ክልላት ናይ ባዕለን ሕጊ ስድራ-ቤት ኣለወን።\n2. ጾታዊ ትንኮሳ ኣብ ስራሕ (ኣዋጅ 1156/2019)፦ ሰራሕተኛታት ገዛን መንግስታዊ ሰራሕተኛታትን ኣይሽፍንን (Sec. 3(2))—ብEWLA 7711 ሓገዝ ሕተቱ።",
+      "so": "Ogeysiis Muhiim ah:\n1. Sharciga Qoyska Federaalka (213/2000) wuxuu khuseeyaa Addis Ababa iyo Dire Dawa oo keliya.\n2. Sharciga Shaqada (1156/2019) wuxuu mamnuucaa dhibaataynta galmada (Qod. 2(11)-(12)) laakiin ma daboolayo shaqaalaha guryaha ama shaqaalaha rayidka ah—la xiriir EWLA 7711."
+    }
+  },
+  {
+    "external_ref": "GUIDE-C6-SHELTERS-OSC",
+    "category": "social",
+    "status": "published",
+    "source_type": "curated",
+    "source_provenance": "National Shelter SOPs (ENWS 2025 Final, R17), WGSS Standards (R18), OSC Manual Notice (R20)",
+    "tags": [
+      "playbook",
+      "C6",
+      "shelters",
+      "one_stop_centres",
+      "ethiopia"
+    ],
+    "contacts": [
+      {
+        "label": "EWLA Referral Hotline",
+        "number": "7711"
+      },
+      {
+        "label": "UNHCR Addis GBV (Refugees)",
+        "number": "0905012823"
+      }
+    ],
+    "external_links": [
+      {
+        "label": "WGSS Minimum Standards Ethiopia (ReliefWeb PDF)",
+        "url": "https://reliefweb.int/report/ethiopia/women-and-girls-friendly-spaces-minimum-standards",
+        "lang": "en",
+        "format": "PDF"
+      }
+    ],
+    "translation_review_status": {
+      "en": "human_reviewed",
+      "am": "needs_review",
+      "om": "needs_review",
+      "ti": "needs_review",
+      "so": "needs_review"
+    },
+    "title_i18n": {
+      "en": "How Safe Houses, Women's Friendly Spaces & One-Stop Centers Work",
+      "am": "ምስጢራዊ መጠለያዎች፣ የሴቶች ደህንነታቸው የተጠበቀ ቦታዎች እና አንድ-መስኮት ማዕከላት",
+      "om": "Akkaataa Dawoon Iccitii, Iddoon Nageenya Dubartootaa fi Wiirtuuwwan OSC Itti Hojjatan",
+      "ti": "ምስጢራዊ መዕቆቢታት፣ ድሕነቶም ዝተሓለወ ቦታታትን ማእከላት ሓደ-መስኮትን",
+      "so": "Sida Ay U Shaqeeyaan Hoyga Qarsoodiga ah, Goobaha Haweenka & Xarumaha OSC"
+    },
+    "summary_i18n": {
+      "en": "Explains One-Stop Centers (hospital medical/legal/psychosocial hubs), daytime WGSS spaces, and confidential shelters (which require referral to keep addresses safe).",
+      "am": "የአንድ-መስኮት ማዕከላትን፣ የቀን ደህንነታቸው የተጠበቀ ቦታዎችን (WGSS) እና ለደህንነት ሲባል አድራሻቸው ምስጢር የሆኑ መጠለያዎችን ያብራራል።",
+      "om": "Wiirtuu OSC, iddoo guyyaa WGSS fi dawoo iccitii (kan eegumsaaf jecha teessoon isaanii hin ibsamne) ni ibsa.",
+      "ti": "ማእከላት OSC፣ ናይ መዓልቲ WGSSን ንደሕንነት ተባሂሉ ኣድራሻኦም ምስጢር ዝኾኑ መዕቆቢታትን የብርህ።",
+      "so": "Waxay sharraxaysaa Xarumaha OSC, goobaha WGSS, iyo hoyga qarsoodiga ah ee lagu galo gudbin."
+    },
+    "body_i18n": {
+      "en": "1. One-Stop Centers (OSCs): Located inside public hospitals so medical care, medico-legal documentation, psychosocial support, and police/legal referrals happen in one private unit.\n2. Women & Girls' Friendly Spaces (WGSS): Daytime community centers offering safe rest, peer activities, information, and referrals.\n3. Confidential Safe Houses (ENWS 2025 SOPs): Shelter physical addresses are strictly hidden from all public maps to protect residents from perpetrators. To request shelter intake, visit an OSC, MoWSA Bureau, or call EWLA 7711 for a consent-based referral. Note: We prioritize survivor safety and autonomy over any forced mediation or reconciliation.",
+      "am": "1. አንድ-መስኮት ማዕከላት (OSCs)፦ በመንግሥት ሆስፒታሎች ውስጥ የሚገኙና ሕክምና፣ የሥነ-ልቦና እና የሕግ አገልግሎት በአንድ ቦታ የሚሰጡ ናቸው።\n2. የሴቶችና ልጃገረዶች ደህንነት ቦታዎች (WGSS)፦ በቀን የሚሰጡ ደህንነታቸው የተጠበቀ የመረጃና የእረፍት ቦታዎች።\n3. ምስጢራዊ መጠለያዎች፦ የነዋሪዎችን ደህንነት ለመጠበቅ አድራሻቸው አይታተምም፤ ወደ መጠለያ ለመግባት በOSC፣ በMoWSA ወይም በ7711 በኩል በፈቃድ ላይ የተመሠረተ ሪፈራል ይጠይቁ።",
+      "om": "1. Wiirtuu OSC: Hospitaala mootummaa keessatti yaala, gorsa fi deeggarsa seeraa bakka tokkotti kenna.\n2. WGSS: Iddoo boqonnaa fi odeeffannoo guyyaa.\n3. Dawoo Iccitii: Nageenya jiraattotaaf jecha teessoon isaanii dhoksaadha; OSC, MoWSA ykn EWLA 7711 karaa hayyamaatiin ergama argadhaa.",
+      "ti": "1. ማእከላት OSC፦ ኣብ ሆስፒታላት መንግስቲ ዝርከቡ ሕክምናን ምኽርን ሕግን ብሓንሳብ ዝህቡ ማእከላት እዮም።\n2. WGSS፦ ናይ መዓልቲ ውሑስ ቦታታት።\n3. ምስጢራዊ መዕቆቢታት፦ ንደሕንነት ኣድራሻኦም ኣይዝርጋሕን፤ ብOSC፣ MoWSA ወይ EWLA 7711 ብፍቓድ ሪፈራል ሕተቱ።",
+      "so": "1. Xarumaha OSC: Waxay ku yaalliin isbitaallada iyagoo bixiya caafimaad, talo-bixin, iyo sharci.\n2. Goobaha WGSS: Goobo maalinle ah oo haweenka.\n3. Hoyga Qarsoodiga: Cinwaankooda lama shaaciyo badbaadada awgeed; gudbin ka hel OSC, MoWSA, ama 7711."
+    }
+  },
+  {
+    "external_ref": "GUIDE-C4-PFA",
+    "category": "emotional",
+    "status": "published",
+    "source_type": "curated",
+    "source_provenance": "WHO Psychological First Aid Guide (R30) & UN Women 2025 Ethiopia Counselor Manual (R31)",
+    "tags": [
+      "playbook",
+      "C4",
+      "emotional",
+      "grounding",
+      "PFA"
+    ],
+    "contacts": [
+      {
+        "label": "MoH / EPHI Health & Mental Health Line",
+        "number": "8335"
+      }
+    ],
+    "external_links": [
+      {
+        "label": "WHO Psychological First Aid Guide",
+        "url": "https://www.who.int/publications/i/item/9789241548205",
+        "lang": "en",
+        "format": "Portal"
+      }
+    ],
+    "translation_review_status": {
+      "en": "human_reviewed",
+      "am": "needs_review",
+      "om": "needs_review",
+      "ti": "needs_review",
+      "so": "needs_review"
+    },
+    "title_i18n": {
+      "en": "Emotional Grounding & Psychological Support After Trauma",
+      "am": "ከአስቸጋሪ ሁኔታ በኋላ ሥነ-ልቦናዊ እረፍት እና የመጀመሪያ እርዳታ",
+      "om": "Tasgabbii Miiraa fi Deeggarsa Xiinsammuu Balaa Boodaa",
+      "ti": "ድሕሪ ስነ-ኣእምሮኣዊ ጸቕጢ ምርግጋእን ደገፍን",
+      "so": "Xasilinta Shucuureed & Taageerada Nafsiyeed Dhaawaca Kadib"
+    },
+    "summary_i18n": {
+      "en": "Trauma reactions like shock, numbness, or fear are normal responses to an abnormal event. Practical Look-Listen-Link grounding steps.",
+      "am": "ድንጋጤ፣ መደንዘዝ ወይም ፍርሃት ከአደጋ በኋላ የሚከሰቱ ተፈጥሯዊ ምላሾች ናቸው። ቀላል የመረጋጊያ እርምጃዎች።",
+      "om": "Naasuun, sodaan ykn miirri qabamuu deebii uumamaa taatee cimaa booda dhufudha. Tarkaanfilee tasgabbii.",
+      "ti": "ስንባደ፣ ፍርሒ ወይ ምድንዛዝ ድሕሪ ከቢድ ኩነታት ዝመጹ ንቡራት ምላሻት እዮም።",
+      "so": "Naxdinta, kabuubyada, ama cabsida waa jawaabo dabiici ah dhacdo xun kadib."
+    },
+    "body_i18n": {
+      "en": "What happened to you is NEVER your fault.\n- Normal Reactions: Trouble sleeping, shaking, numbness, anger, or sudden tears are common stress responses—not weakness.\n- 60-Second Grounding: Sit with both feet on the floor, breathe slowly (in for 4 seconds, out for 6 seconds), and name 3 things you can see and 2 things you can touch right now.\n- Connect at Your Own Pace: Reach a trusted friend, a Women & Girls' Friendly Space, or a counselor at a One-Stop Center when you feel ready.",
+      "am": "የደረሰብዎት ጥቃት በምንም መልኩ የእርስዎ ጥፋት አይደለም።\n- የእንቅልፍ መዛባት፣ መንቀጥቀጥ ወይም ድንጋጤ የተለመዱ የጭንቀት ምልክቶች እንጂ ድክመት አይደሉም።\n- ለ60 ሰከንድ መረጋጋት፦ እግርዎን መሬት ላይ አድርገው በዝግታ ይተንፍሱ (4 ሰከንድ ወደ ውስጥ፣ 6 ሰከንድ ወደ ውጭ)፤ በአካባቢዎ የሚያዩትን 3 ነገሮች እና የሚነኩትን 2 ነገሮች ይጥቀሱ።",
+      "om": "Wanti sirra ga'e gonkumaa balleessaa kee miti.\n- Tasgabbii Sekondii 60: Miila kee lafa irra kaa'iitii suuta hargani (sekondii 4 ol fudhu, sekondii 6 gadi baasi); wantoota argitu 3 fi wantoota tuqxu 2 waami.",
+      "ti": "ዝበጽሓኩም ጥቃት ብዝኾነ መገዲ ናትኩም ጌጋ ኣይኮነን።\n- ን60 ካልኢት ምርግጋእ፦ ብህድኣት ተንፍሱ (4 ካልኢት ውሽጢ፣ 6 ካልኢት ደገ)፤ ትርእይዎም 3 ነገራት ንትንክፍዎም 2 ነገራትን ጸውዑ።",
+      "so": "Waxa kugu dhacay marnaba khaladkaaga ma aha.\n- Xasilinta 60-ilbiriqsi: Si tartiib ah u neefso (4 ilbiriqsi gudaha, 6 ilbiriqsi dibadda) oo sheeg 3 shay oo aad aragto."
+    }
+  },
+  {
+    "external_ref": "GUIDE-C10-SAFETY-PLAN",
+    "category": "social",
+    "status": "published",
+    "source_type": "curated",
+    "source_provenance": "2024 National GBV SOPs (R02 p.41), ENWS 2025 Shelter SOPs (R17), Harborview Oromo Safety (R36)",
+    "tags": [
+      "playbook",
+      "C10",
+      "safety_planning",
+      "ethiopia"
+    ],
+    "contacts": [
+      {
+        "label": "EWLA Support Hotline",
+        "number": "7711"
+      }
+    ],
+    "external_links": [],
+    "translation_review_status": {
+      "en": "human_reviewed",
+      "am": "needs_review",
+      "om": "needs_review",
+      "ti": "needs_review",
+      "so": "needs_review"
+    },
+    "title_i18n": {
+      "en": "Personal Safety Planning Checklist (Home, Transit & Emergency Bag)",
+      "am": "የግል ደህንነት ዕቅድ ማረጋገጫ ዝርዝር (ቤት፣ ጉዞ እና የአደጋ ጊዜ ቦርሳ)",
+      "om": "Tarree Karoora Nageenya Dhuunfaa (Mana, Imalaa fi Boorsaa Hatattamaa)",
+      "ti": "ውልቃዊ መደብ ድሕነት (ገዛ፣ ጉዕዞን ህጹጽ ቦርሳን)",
+      "so": "Liiska Qorshaha Badbaadada Gaarka ah (Guriga, Safarka & Shandadda Degdegga)"
+    },
+    "summary_i18n": {
+      "en": "Practical steps to prepare safe exits, memorize trusted contacts, keep essential documents (Kebele ID/Fayda), and use code words.",
+      "am": "ደህንነቱ የተጠበቀ መውጫ መንገድ ማዘጋጀት፣ የታመኑ ስልክ ቁጥሮችን መያዝ፣ አስፈላጊ ሰነዶችን (የቀበሌ መታወቂያ) እና የምስጢር ቃሎችን መጠቀም።",
+      "om": "Karaa bahumsaa qopheessuu, lakkoofsa namoota amanamoo qabachuu, waraqaa eenyummaa (Kebele/Fayda) fi jecha iccitii qopheeffachuu.",
+      "ti": "ውሑስ መውጽኢ ምድላው፣ ቁጽርታት እሙናት ሰባት ምሓዝ፣ ኣገደስቲ ሰነዳት (መታወቂያ)ን ምስጢራዊ ቃልን ምድላው።",
+      "so": "Diyaarinta meel laga baxo, xafididda lambarada la aamini karo, dukumiintiyada muhiimka ah, iyo erayada sirta ah."
+    },
+    "body_i18n": {
+      "en": "Build a quiet plan when you are safe:\n1. Safe Exits & Rooms: Identify exits and avoid rooms without outer doors (or containing sharp objects/heavy tools) during an argument.\n2. Trusted Contact & Code Word: Agree on a neutral code word/phrase (e.g., via Trusted Contacts in this app) so family/friends know to call you or seek help without alerting the abuser.\n3. Emergency Bag (keep with a trusted neighbor/relative if unsafe at home): Copies of Kebele/Fayda ID, children's documents, small emergency cash, spare keys, essential medicines, and memorized phone numbers.\n4. Note: Quick Exit in this app hides the screen, but does not erase browser history on shared devices.",
+      "am": "በተረጋጋ ጊዜ ጸጥ ያለ ዕቅድ ያዘጋጁ፦\n1. ከአደጋ መውጫዎችን ይለዩ፤ በጭቅጭቅ ጊዜ መውጫ የሌላቸውን ክፍሎች ያስወግዱ።\n2. ከታመነ ሰው ጋር የሚስጥር ቃል ይወስኑ።\n3. የቀበሌ/ፋይዳ መታወቂያ ቅጂ፣ አስፈላጊ መድኃኒቶች እና አነስተኛ ገንዘብ የታመነ ጎረቤት ጋር ያስቀምጡ።\n4. ማሳሰቢያ፦ Quick Exit ማያ ገጹን ይሸፍናል እንጂ የስልኩን ታሪክ (browser history) አያጠፋም።",
+      "om": "Yeroo nagaa karoora qopheeffadhaa:\n1. Balbala bahumsaa adda baafadhaa.\n2. Fira amanamaa wajjin jecha iccitii qopheeffadhaa.\n3. Koppii waraqaa eenyummaa, maallaqa xiqqoo fi qoricha barbaachisaa ollaa amanamaa bira kaa'aa.\n4. Hubachiisa: Quick Exit seenaa biraawuzarii hin haqu.",
+      "ti": "ብህድኣት መደብ ድሕነት ኣዳልዉ፦\n1. ውሑስ መውጽኢ ኣለልዩ።\n2. ምስ እሙን ሰብ ምስጢራዊ ቃል ተሰማምዑ።\n3. ቅዳሕ መታወቂያ፣ ንእሽቶ ገንዘብን መድሓኒትን ኣብ እሙን ጎረቤት ኣቐምጡ።\n4. Quick Exit ንታሪኽ መርበብ ኣየጥፍእን።",
+      "so": "Samee qorshe qarsoodi ah markaad nabad tahay:\n1. Aqoonso albaabbada laga baxo.\n2. La heshii qof aad aaminto erey sir ah.\n3. Nuqul ka mid ah aqoonsiga iyo lacag yar u dhiib deris aad aaminto."
+    }
+  },
+  {
+    "external_ref": "GUIDE-C11-DIGITAL",
+    "category": "legal",
+    "status": "published",
+    "source_type": "curated",
+    "source_provenance": "NNEDV TechSafety (R37), Access Now (R38), PPE Ethiopia Guide (R39), Computer Crime Proc. 958/2016 (R10)",
+    "tags": [
+      "playbook",
+      "C11",
+      "digital_safety",
+      "TFGBV",
+      "ethiopia"
+    ],
+    "contacts": [
+      {
+        "label": "EWLA Hotline",
+        "number": "7711"
+      }
+    ],
+    "external_links": [
+      {
+        "label": "NNEDV Technology Safety Resources",
+        "url": "https://www.techsafety.org/resources",
+        "lang": "en",
+        "format": "Portal"
+      },
+      {
+        "label": "PPE Ethiopia Social Media Hate Speech Field Guide (PDF)",
+        "url": "https://ppeth.org/wp-content/uploads/2026/11/PPE-Social-Media-Hate-Speech-Mitigation-Field-Guide-Ethiopia-EN.pdf",
+        "lang": "en",
+        "format": "PDF"
+      }
+    ],
+    "translation_review_status": {
+      "en": "human_reviewed",
+      "am": "needs_review",
+      "om": "needs_review",
+      "ti": "needs_review",
+      "so": "needs_review"
+    },
+    "title_i18n": {
+      "en": "Digital Safety, Online Harassment & Cyber-Evidence Protection",
+      "am": "የዲጂታል ደህንነት፣ የመስመር ላይ ትንኮሳ እና የማስረጃ አያያዝ",
+      "om": "Nageenya Dijitaalaa, Miidhaa Toora Interneetii fi Eegumsa Ragaa",
+      "ti": "ዲጂታላዊ ድሕነት፣ ናይ ኢንተርነት ትንኮሳን ኣተሓሕዛ መረዳእታን",
+      "so": "Badbaadada Dijitaalka, Dhibaataynta Online-ka & Ilaalinta Caddaymaha"
+    },
+    "summary_i18n": {
+      "en": "Protect accounts/phones from shared-device surveillance, preserve screenshots with URLs/timestamps, and know Ethiopia's Computer Crime Proc. 958/2016 rights.",
+      "am": "ስልክን ከመከታተያ መተግበሪያዎች መጠበቅ፣ የማስረጃ ቅጽበታዊ ገጽ እይታዎችን (screenshots) ከቀንና ሰዓት ጋር ማስቀመጥ እና በአዋጅ 958/2016 መብቶችዎን ማወቅ።",
+      "om": "Bilbila hordoffii irraa eeguu, ragaa screenshot guyyaa fi sa'aatii wajjin ol kaa'uu fi Labsii Yakka Kompiitaraa 958/2016 beekuu.",
+      "ti": "ስልኪ ካብ ምክትታል ምሕላው፣ ስክሪንሾት ምስ ዕለትን ሰዓትን ምዕቃብን ኣዋጅ 958/2016 ምፍላጥን።",
+      "so": "Ka ilaali taleefanka dabagalka, kaydi sawirrada shaashadda oo leh taariikh iyo saacad, ogowna Bayaanka 958/2016."
+    },
+    "body_i18n": {
+      "en": "Practical Digital Safety Steps:\n- Lock & Audit Access: Use a strong screen PIN unknown to the abuser, turn on two-factor authentication, and check shared Google/Apple/Telegram/WhatsApp logged-in devices.\n- Shared-Device Caution: If an abuser monitors your phone, changing passwords or installing/deleting apps suddenly can escalate risk—plan safely on a trusted device.\n- Preserve Evidence Safely: Before blocking a harasser, save screenshots showing sender profile, full message, URL, and date/time (e.g., inside this app's encrypted Incident Diary).\n- Ethiopian Law: Computer Crime Proclamation No. 958/2016 covers illegal access (Art. 3) and crimes against liberty & reputation / cyber-intimidation (Art. 13); Hate Speech Proclamation No. 1185/2020 covers deliberate online hate inciting violence. Note: Access Now Helpline serves CSOs/activists/journalists rather than general IPV.",
+      "am": "ተግባራዊ የዲጂታል ደህንነት እርምጃዎች፦\n- አጠቃቀምን ይቆልፉ፦ አጥቂው የማያውቀው ፒን እና ባለሁለት ደረጃ ማረጋገጫ (2FA) ይጠቀሙ፤ የተገናኙ መሣሪያዎችን (Telegram/WhatsApp/Google) ያረጋግጡ።\n- ማስረጃን ከማገድ በፊት ያስቀምጡ፦ ቀን፣ ሰዓት እና የተጠቃሚውን መለያ የሚያሳይ screenshot በሚስጥራዊ ማስታወሻ (Incident Diary) ያስቀምጡ።\n- የኢትዮጵያ ሕግ፦ የኮምፒዩተር ወንጀል አዋጅ 958/2016 (አንቀጽ 3 እና አንቀጽ 13) እና የጥላቻ ንግግር አዋጅ 1185/2020 የዲጂታል ማስፈራራትንና ጥቃትን ይከለክላሉ።",
+      "om": "Tarkaanfilee Nageenya Dijitaalaa:\n- Lakkoofsa iccitii cimaa fi 2FA fayyadamaa; meeshaalee Telegram/WhatsApp/Google irratti walqabatan sakatta'aa.\n- Osoo hin cufin dura ragaa screenshot yeroo fi maqaa ergaa agarsiisu ol kaa'aa.\n- Seera: Labsii Yakka Kompiitaraa 958/2016 (Keewwata 3 fi 13) doorsisa interneetii ni dhorka.",
+      "ti": "ተግባራዊ ስጉምትታት ዲጂታላዊ ድሕነት፦\n- ሓያል PINን 2FAን ተጠቐሙ፤ ዝተኣሳሰሩ መሳርሒታት Telegram/WhatsApp መርምሩ።\n- ቅድሚ ምዕጻውኩም መረዳእታ (screenshot ምስ ዕለትን ሰዓትን) ኣብ ምስጢራዊ መዝገብ ዕቀቡ።\n- ኣዋጅ ገበን ኮምፒተር 958/2016 ንናይ ኢንተርነት ምፍርራሕ ይኽልክል።",
+      "so": "Tallaabooyinka Badbaadada Dijitaalka:\n- Isticmaal PIN adag iyo 2FA, hubina aaladaha ku xiran Telegram/WhatsApp.\n- Kaydi caddaymaha (screenshots taariikh leh) ka hor intaadan xirin qofka.\n- Bayaanka 958/2016 wuxuu mamnuucayaa gelitaanka sharci-darrada ah iyo handadaada online-ka."
+    }
+  },
+  {
+    "external_ref": "GUIDE-C3-SIGNS",
+    "category": "emotional",
+    "status": "published",
+    "source_type": "curated",
+    "source_provenance": "WHO IPV/SV Clinical Handbook (R27), 2024 National GBV SOPs (R02), South Ethiopia GBV Terms (R28)",
+    "tags": [
+      "playbook",
+      "C3",
+      "signs_of_abuse",
+      "coercive_control"
+    ],
+    "contacts": [
+      {
+        "label": "EWLA Support Hotline",
+        "number": "7711"
+      }
+    ],
+    "external_links": [],
+    "translation_review_status": {
+      "en": "human_reviewed",
+      "am": "needs_review",
+      "om": "needs_review",
+      "ti": "needs_review",
+      "so": "needs_review"
+    },
+    "title_i18n": {
+      "en": "Recognizing Signs of Abuse: Physical, Sexual, Emotional & Economic Control",
+      "am": "የጥቃት ምልክቶችን መለየት፦ አካላዊ፣ ጾታዊ፣ ሥነ-ልቦናዊ እና ኢኮኖሚያዊ ቁጥጥር",
+      "om": "Mallattoolee Miidhaa Adda Baafachuu: Qaamaa, Saalaa, Miiraa fi To'annoo Dinagdee",
+      "ti": "ምልክታት ጥቃት ምልላይ፡ ኣካላዊ፣ ጾታዊ፣ ስነ-ኣእምሮኣዊን ቁጠባዊን ምቁጽጻር",
+      "so": "Aqoonsiga Calaamadaha Xadgudubka: Jirka, Galmada, Shucuurta & Xakamaynta Dhaqaalaha"
+    },
+    "summary_i18n": {
+      "en": "Abuse is not only hitting—it includes forced sex even inside marriage, humiliation, isolating you from family, monitoring your phone, and seizing money.",
+      "am": "ጥቃት መደብደብ ብቻ አይደለም፤ ያለ ፈቃድ የሚፈጸም ወሲብ፣ ስድብ፣ ከቤተሰብ ማራቅ፣ ስልክ መቆጣጠር እና ገንዘብ መንጠቅን ያካትታል።",
+      "om": "Miidhaan rukuttaa qofa miti; qunnamtii saalaa dirqamaa, arrabsoo, maatii irraa adda baasuu, bilbila to'achuu fi maallaqa saamuu dabalata.",
+      "ti": "ጥቃት ምውቃዕ ጥራይ ኣይኮነን፤ ብዘይ ፍቓድ ዝግበር ጾታዊ ርክብ፣ ጸርፊ፣ ካብ ስድራ ምርሓቕን ገንዘብ ምውሳድን የጠቓልል።",
+      "so": "Xadgudubku ma aha garaacis keliya; waxaa ku jira galmo khasab ah, bahdilaad, go'doomin, iyo xakamaynta lacagta."
+    },
+    "body_i18n": {
+      "en": "Ethiopia's 2024 National GBV SOPs recognize multiple forms of harm:\n- Physical & Sexual Abuse: Hitting, choking, threats with weapons, unwanted sexual acts, or reproductive coercion.\n- Emotional & Coercive Control: Constant insults, threatening harm to you or your children, cutting you off from parents/friends, or stalking your phone and movements.\n- Economic Abuse: Taking your wages or equb savings, banning you from work/school, or denying inheritance and household support.",
+      "am": "የ2024 ብሔራዊ የGBV መመሪያ የሚከተሉትን የጥቃት ዓይነቶች ይለያል፦\n- አካላዊ እና ጾታዊ ጥቃት፦ መምታት፣ ማነቅ፣ ማስፈራራት ወይም ያለ ፈቃድ የሚደረግ ማንኛውም ወሲባዊ ድርጊት።\n- ሥነ-ልቦናዊ ቁጥጥር፦ የማያቋርጥ ስድብ፣ በልጆች ላይ ማስፈራራት፣ ከወላጆች/ጓደኞች መነጠል እና እንቅስቃሴን መከታተል።\n- ኢኮኖሚያዊ ጥቃት፦ ደመወዝ ወይም የዕቁብ ገንዘብ መንጠቅ፣ ከሥራ ወይም ከትምህርት መከልከል፣ ወይም የውርስ መብትን መንፈግ።",
+      "om": "Qajeelfamni Biyyaalessaa 2024 gosoota miidhaa kana ni beeka:\n- Qaamaa fi Saalaa: Rukutuu, hudhuu, doorsisuu ykn gocha saalaa hayyama malee.\n- Xiinsammuu fi To'annoo: Arrabsoo, maatii irraa adda baasuu fi sochii hordofuu.\n- Dinagdee: Mindaa ykn qusannoo uqubii fudhachuu, hojii/barnoota dhorkuu.",
+      "ti": "ሃገራዊ መምርሒ 2024 ነዞም ዝስዕቡ ጥቃታት ይፈሊ፦\n- ኣካላዊን ጾታዊን፦ ምውቃዕ፣ ምሕናቕ፣ ወይ ብዘይ ፍቓድ ዝግበር ጾታዊ ተግባር።\n- ስነ-ኣእምሮኣዊ ምቁጽጻር፦ ጸርፊ፣ ካብ ስድራ/መሓዙት ምፍላይን ምክትታልን።\n- ቁጠባዊ ጥቃት፦ ደሞዝ ወይ ዕቁብ ምውሳድ፣ ስራሕ/ትምህርቲ ምኽልካል።",
+      "so": "Hagaha Qaranka 2024 wuxuu aqoonsan yahay:\n- Jirka & Galmada: Garaacis, handadaad, ama galmo aan oggolaansho lahayn.\n- Xakamaynta Shucuurta: Cayda joogtada ah, go'doominta qoyska, iyo dabagalka.\n- Dhaqaalaha: Qaadashada mushaharka ama ayuutada, ama u diidista shaqo iyo waxbarasho."
+    }
+  },
+  {
+    "external_ref": "GUIDE-C5-ECONOMIC",
+    "category": "financial",
+    "status": "published",
+    "source_type": "curated",
+    "source_provenance": "Spotlight WEE Technical Note (R33), IRC EA$E Guide (R32), Revised Family Code Arts. 60 & 65 (R08)",
+    "tags": [
+      "playbook",
+      "C5",
+      "financial",
+      "economic_empowerment",
+      "ethiopia"
+    ],
+    "contacts": [
+      {
+        "label": "EWLA Property/Family Rights Hotline",
+        "number": "7711"
+      }
+    ],
+    "external_links": [],
+    "translation_review_status": {
+      "en": "human_reviewed",
+      "am": "needs_review",
+      "om": "needs_review",
+      "ti": "needs_review",
+      "so": "needs_review"
+    },
+    "title_i18n": {
+      "en": "Financial Independence & Economic Safety Steps",
+      "am": "የፋይናንስ ነጻነት እና የኢኮኖሚ ደህንነት እርምጃዎች",
+      "om": "Walabummaa Maallaqaa fi Tarkaanfilee Nageenya Dinagdee",
+      "ti": "ፋይናንሳዊ ናጽነትን ቁጠባዊ ድሕነትን",
+      "so": "Madax-bannaanida Maaliyadeed & Tallaabooyinka Badbaadada Dhaqaalaha"
+    },
+    "summary_i18n": {
+      "en": "Protect your savings and livelihood safely alongside legal rights to your own earnings, joint property, and regional women's bureau / NGO livelihood support.",
+      "am": "ገቢዎን፣ ቁጠባዎን እና የንብረት መብትዎን ደህንነቱ በተጠበቀ ሁኔታ መጠበቅ እንዲሁም ከሴቶች ቢሮ እና ከNGO የሥራ ድጋፎች ጋር መገናኘት።",
+      "om": "Qusannoo fi galii keessan eeggachuu, mirga qabeenyaa fi deeggarsa hojii Biiroo Dubartootaa fi NGO argachuu.",
+      "ti": "ዕቁር ገንዘብኩምን መሰል ንብረትኩምን ምሕላው ከምኡ'ውን ምስ ቢሮ ደቂ-ኣንስትዮን NGOን ደገፍ ስራሕ ምርካብ።",
+      "so": "Ilaali kaydkaaga iyo xuquuqda hantidaada adigoo raadinaya taageerada xafiisyada haweenka iyo NGO-yada."
+    },
+    "body_i18n": {
+      "en": "Economic security supports long-term safety:\n- Know Your Property Rights: Ethiopian family law guarantees spouses equal control over common property and protects your personal earnings/bank accounts (e.g., Proc. 213/2000 Arts. 60, 65 in Addis Ababa & Dire Dawa; check regional codes via EWLA 7711).\n- Safe Savings: Keep separate emergency savings, telebirr/bank PINs, or equb records confidential if home finances are controlled.\n- Integrated Support: Ask MoWSA Women's Bureaus, One-Stop Centers, or partner NGOs about TVET skills training, women's cooperatives, and Village Savings & Loan (VSLA) programs paired with safety planning.",
+      "am": "የኢኮኖሚ ደህንነት ለረጅም ጊዜ ደህንነት ይረዳል፦\n- የንብረት መብት፦ በግል ያፈሩት ገቢና የባንክ ሂሳብ እንዲሁም የጋራ ንብረት በሕግ የተጠበቁ ናቸው (በEWLA 7711 ያረጋግጡ)።\n- ደህንነቱ የተጠበቀ ቁጠባ፦ የቴሌብር/ባንክ ፒን እና የቁጠባ መረጃን በምስጢር ይያዙ።\n- የድጋፍ መንገዶች፦ ከMoWSA የሴቶች ቢሮ ወይም ከአጋር ድርጅቶች ስለ ቴክኒክና ሙያ ሥልጠና (TVET) እና የሴቶች የቁጠባ ማኅበራት ይጠይቁ።",
+      "om": "Nageenyi dinagdee nageenya yeroo dheeraaf murteessaadha:\n- Mirga Qabeenyaa: Galii dhuunfaa fi qabeenyi waliinii seeraan eegama.\n- Qusannoo Iccitii: PIN baankii/telebirr dhoksaa godhaa.\n- Deeggarsa Hojii: Biiroo Dubartootaa fi NGO irraa leenjii TVET fi waldaa qusannoo gaafadhaa.",
+      "ti": "ቁጠባዊ ድሕነት ንነዊሕ ግዜ ውሕስነት ይሕግዝ፦\n- መሰል ንብረት ብሕጊ ዝተሓለወ እዩ (ብEWLA 7711 ኣረጋግጹ)።\n- ናይ ባንክን ቴሌብርን ሚስጢር ቁጽሪ ሓልዉ።\n- ካብ ቢሮ ደቂ-ኣንስትዮን NGOን ስልጠና TVETን ሕብረት ስራሕን ሕተቱ።",
+      "so": "Amniga dhaqaaluhu wuxuu xoojiyaa badbaadada:\n- Xuquuqdaada hantida iyo dakhliga sharciga ayaa ilaaliya (la xiriir EWLA 7711).\n- Ka ilaali PIN-ka bangiga/telebirr qofka waxyeellada geysanaya.\n- Weydiiso xafiisyada MoWSA tababarrada xirfadaha TVET iyo iskaashatooyinka haweenka."
+    }
+  },
+  {
+    "external_ref": "GUIDE-C13-HELPER",
+    "category": "social",
+    "status": "published",
+    "source_type": "curated",
+    "source_provenance": "Ethiopia GBV Pocket Guide (R03 — verified EN/AM/OM/TI/SO scripts; updated MoWCY -> MoWSA per T4)",
+    "tags": [
+      "playbook",
+      "C13",
+      "supporting_survivor",
+      "R03",
+      "ethiopia"
+    ],
+    "contacts": [
+      {
+        "label": "EWLA National Hotline",
+        "number": "7711"
+      }
+    ],
+    "external_links": [
+      {
+        "label": "Ethiopia GBV Pocket Guide Hub (EN/AM/OM/TI/SO PDFs)",
+        "url": "https://reliefweb.int/report/ethiopia/ethiopia-how-support-survivors-gender-based-violence-when-gbv-actor-not-available",
+        "lang": "multi",
+        "format": "PDF"
+      }
+    ],
+    "translation_review_status": {
+      "en": "human_reviewed",
+      "am": "needs_review",
+      "om": "needs_review",
+      "ti": "needs_review",
+      "so": "needs_review"
+    },
+    "title_i18n": {
+      "en": "How to Safely Support a Survivor When Someone Tells You",
+      "am": "ጥቃት ለደረሰባቸው ሰዎች ድጋፍ ለማድረግ የሚረዳ መመሪያ (ለረዳቶች)",
+      "om": "Akkaataa Ittiin Baraaramtoota Miidhaa Koorniyaa Gargaaran",
+      "ti": "ግዳያት ጾታዊ ጥቃት ብኸመይ ብውሑስ መገዲ ክንሕግዝ ንኽእል",
+      "so": "Sida Loo Taageero Dhibanayaasha Rabshadaha Ku Salaysan Jinsiga"
+    },
+    "summary_i18n": {
+      "en": "Core Do's & Don'ts for friends, family, and helpers: listen calmly without blame, protect privacy, never force reporting, and let the survivor choose.",
+      "am": "ለጓደኞችና ቤተሰቦች መመሪያ፦ ያለ ወቀሳ በጸጥታ ማዳመጥ፣ ምስጢር መጠበቅ፣ ሳይገደዱ እንዲወስኑ መርዳት።",
+      "om": "Hojimaata gargaartotaaf: komii malee dhaggeeffachuu, iccitii eeguu fi dirqisiisuu dhiisuu.",
+      "ti": "ንመሓዙትን ስድራን መምርሒ፦ ብዘይ ነቐፌታ ምስማዕ፣ ምስጢር ምሕላው፣ ንግዳይ ምርጫ ምሃብ።",
+      "so": "Talooyinka caawiyaasha: si deggan u dhegayso eed la'aan, ilaali qarsoodiga, hana ku qasbin go'aan."
+    },
+    "body_i18n": {
+      "en": "Adapted from the Ethiopia GBV Pocket Guide (with updated institutional names to MoWSA):\nDO:\n- Ensure immediate physical safety and speak in a private, quiet place.\n- Listen patiently without interrupting, judging, or blaming ('It is not your fault; I believe you').\n- Share verified support options (One-Stop Centers, 7711, medical care within 72h/120h) and respect her/their decision.\nDO NOT:\n- Do NOT ask intrusive details about the assault, photograph the survivor, or record conversations.\n- Do NOT share the survivor's story or contact anyone (family, police, elders) without explicit informed consent.",
+      "am": "ከኢትዮጵያ የGBV የኪስ መመሪያ የተወሰደ (ከተሻሻለው የMoWSA መዋቅር ጋር)፦\nያድርጉ፦\n- አስቸኳይ ደህንነትን ያረጋግጡና በግል ቦታ ያነጋግሩ።\n- ያለ ፍርድ እና ወቀሳ ያዳምጡ ('የእርስዎ ጥፋት አይደለም፤ አምንዎታለሁ')።\n- የተረጋገጡ አገልግሎቶችን (7711፣ የአንድ-መስኮት ማዕከል) ያጋሩና ውሳኔያቸውን ያክብሩ።\nአያድርጉ፦\n- ዝርዝር ሁኔታዎችን አይጠይቁ፣ ፎቶ ወይም ድምጽ አይቅረጹ።\n- ያለ ግልጽ ፈቃድ ለቤተሰብ፣ ለሽማግሌዎች ወይም ለፖሊስ አይንገሩ።",
+      "om": "Qajeelcha Xiqqaa GBV Itoophiyaa irraa:\nGODHAA:\n- Nageenya mirkaneessaa, iddoo iccitii ta'etti dubbisaa.\n- Komii malee dhaggeeffadhaa ('Balleessaa kee miti; sin amana').\n- Tajaajila mirkanaa'an (7711, OSC) himaatii murtoo isaanii kabajaa.\nHIN GODHINA:\n- Suuraa ykn sagalee hin waraabinaa; hayyama malee nama biraatti hin himinaa.",
+      "ti": "ካብ መምርሒ GBV ኢትዮጵያ፦\nግበሩ፦\n- ውሑስን ብሕቱውን ቦታ ምረጹ።\n- ብዘይ ነቐፌታ ስምዑ ('ጌጋኻ/ኺ ኣይኮነን')።\n- ዝተረጋገጹ ኣማራጺታት (7711፣ OSC) ኣካፍሉ።\nኣይትግበሩ፦\n- ስእሊ ወይ ድምጺ ኣይትቕድሑ፤ ብዘይ ፍቓድ ንካልእ ሰብ ኣይተካፍሉ።",
+      "so": "Laga soo qaatay Hagaha GBV ee Itoobiya:\nSAMEE:\n- Hubi amniga, kula hadal meel gaar ah.\n- U dhegayso dulqaad eed la'aan ('Khaladkaaga ma aha').\n- U sheeg xulashooyinka la xaqiijiyay (7711, OSC) oo ixtiraam go'aankooda.\nHA SAMAYN:\n- Ha qaadin sawir ama cod; qofna ha u sheegin oggolaansho la'aan."
+    }
+  },
+  {
+    "external_ref": "GUIDE-C14-SPECIFIC",
+    "category": "social",
+    "status": "published",
+    "source_type": "curated",
+    "source_provenance": "2025 Case Management Guideline (R01), IOM Migrant Guide (R15), Anti-Trafficking Proc. 1178/2020 (R12), Ethiopia PSEA Network (R45)",
+    "tags": [
+      "playbook",
+      "C12",
+      "C14",
+      "migrants",
+      "youth",
+      "disabilities",
+      "psea",
+      "ethiopia"
+    ],
+    "contacts": [
+      {
+        "label": "UNHCR Addis GBV (Refugees)",
+        "number": "0905012823"
+      },
+      {
+        "label": "EWLA National Hotline",
+        "number": "7711"
+      }
+    ],
+    "external_links": [
+      {
+        "label": "Ethiopia Inter-Agency PSEA Resources (EN/AM/OM/TI/SO)",
+        "url": "https://response.reliefweb.int/ethiopia/psea-network/resources",
+        "lang": "multi",
+        "format": "Portal"
+      }
+    ],
+    "translation_review_status": {
+      "en": "human_reviewed",
+      "am": "needs_review",
+      "om": "needs_review",
+      "ti": "needs_review",
+      "so": "needs_review"
+    },
+    "title_i18n": {
+      "en": "Rights & Support for Migrants, Displaced People, Youth & Persons with Disabilities",
+      "am": "ለስደተኞች፣ ለተፈናቃዮች፣ ለወጣቶች እና ለአካል ጉዳተኞች የሚደረግ ጥበቃና ድጋፍ",
+      "om": "Mirgaa fi Deeggarsa Godaantotaa, Buqqaatotaa, Dargaggootaa fi Qaama Miidhamtootaa",
+      "ti": "መሰላትን ደገፍን ንስደተኛታት፣ ተመዛበልቲ፣ መንእሰያትን ሰባት ምስ ኣካላዊ ጉድኣትን",
+      "so": "Xuquuqda & Taageerada Muhaajiriinta, Barakacayaasha, Dhallinyarada & Dadka Naafada ah"
+    },
+    "summary_i18n": {
+      "en": "Every survivor—including migrants/returnees, IDPs/refugees, persons with disabilities, children, and male survivors—has the right to free, non-discriminatory aid and PSEA protection.",
+      "am": "ማንኛውም ተጎጂ—ስደተኞች፣ ተመላሾች፣ ተፈናቃዮች፣ አካል ጉዳተኞች እና ሕጻናትን ጨምሮ—ያለ ልዩነት ነጻ እርዳታ እና የPSEA ጥበቃ የማግኘት መብት አለው።",
+      "om": "Miidhamtoonni hundi—godaantonni, buqqaatonni, qaama miidhamtoonni fi daa'imman—gargaarsa bilisaa fi eegumsa PSEA argachuuf mirga qabu.",
+      "ti": "ኩሎም ግዳያት—ስደተኛታት፣ ተመዛበልቲ፣ ሰባት ምስ ኣካላዊ ጉድኣትን ቆልዑን—ብዘይ ኣፈላላይ ነጻ ሓገዝ ክረኽቡ መሰል ኣለዎም።",
+      "so": "Qof kasta—oo ay ku jiraan barakacayaasha, qaxootiga, iyo dadka naafada ah—wuxuu xaq u leeyahay gargaar lacag la'aan ah."
+    },
+    "body_i18n": {
+      "en": "Zero Tolerance for Aid-Related Exploitation & Inclusive Care:\n- Aid Is Always Free (PSEA — Ethiopia PSEA Network Codes): No humanitarian, government, or NGO worker may ever ask for sexual favors, money, or personal gifts in exchange for food, shelter, healthcare, or documents.\n- Migrants & Returnees (Proc. 1178/2020 & IOM 2024 Guide): Entitled to shelter, rehabilitation, and court-ordered compensation.\n- Disabilities, Children & Male Survivors (2025 Case Management Guideline): Services must provide accessible communication, child best-interest safeguards, and respectful non-discriminatory care.",
+      "am": "በእርዳታ ስም ለሚፈጸም ብዝበዛ ዜሮ ትዕግሥት (PSEA)፦\n- ማንኛውም የእርዳታ ወይም የመንግሥት ሠራተኛ ለምግብ፣ ለመጠለያ ወይም ለሕክምና ወሲባዊ ጥያቄ ወይም ገንዘብ መጠየቅ አይችልም።\n- የአካል ጉዳተኞች፣ የተመላሽ ስደተኞች፣ የሕጻናት እና የወንዶች የጥቃት ተጎጂዎች ያለ መድልዎ ሙሉ ድጋፍ የማግኘት መብት አላቸው።",
+      "om": "Seera PSEA (Balaaleffannaa Saalqunnamtii Hojjattoota Gargaarsaatiin):\n- Tajaajilli namoomaa hundinuu tola! Hojjetaan kamiyyuu nyaata, dawoo ykn yaalaaf faayidaa saalaa gaafachuu hin danda'u.\n- Godaantota deebi'aniif, qaama miidhamtootaa fi daa'immaniif deeggarsi walqixaan ni kennama.",
+      "ti": "ሕጊ PSEA፦ ረድኤት ኩሉ ግዜ ብነጻ እዩ፤ ዝኾነ ሰራሕተኛ ረድኤት ንምግቢ ወይ ሕክምና ጾታዊ ረብሓ ክሓትት ኣይክእልን። ስደተኛታትን ሰባት ምስ ኣካላዊ ጉድኣትን ማዕረ ደገፍ ይግብኦም።",
+      "so": "Gargaarka bani'aadanimada had iyo jeer waa bilaash (PSEA): Shaqaalena ma weydiisan karo galmo ama lacag si uu u bixiyo cunto ama hoy. Qaxootiga, dhallinyarada, iyo dadka naafada ah waxay xaq u leeyahay daryeel siman."
+    }
+  },
+  {
+    "external_ref": "R03",
+    "category": "social",
+    "status": "published",
+    "source_type": "researched",
+    "source_provenance": "MoWCY(MoWSA) / UNICEF / UN Women / UNFPA (2021) — Tier A, Suitability (i)",
+    "tags": [
+      "primary_source",
+      "suitability:(i)",
+      "C1",
+      "C4",
+      "C13",
+      "C14",
+      "local_adaptation",
+      "tier:A"
+    ],
+    "contacts": [
+      {
+        "label": "EWLA National Hotline",
+        "number": "7711"
+      }
+    ],
+    "external_links": [
+      {
+        "label": "ReliefWeb Multi-Language Hub",
+        "url": "https://reliefweb.int/report/ethiopia/ethiopia-how-support-survivors-gender-based-violence-when-gbv-actor-not-available",
+        "lang": "multi",
+        "format": "Portal"
+      },
+      {
+        "label": "Amharic PDF",
+        "url": "https://gbvguidelines.org/wp/wp-content/uploads/2021/06/GBV-Pocket-Guide-Amharic.pdf",
+        "lang": "am",
+        "format": "PDF"
+      },
+      {
+        "label": "Afaan Oromoo PDF",
+        "url": "https://gbvguidelines.org/wp/wp-content/uploads/2021/06/GBV-Pocket-Guide-Oromifa.pdf",
+        "lang": "om",
+        "format": "PDF"
+      },
+      {
+        "label": "Tigrinya PDF",
+        "url": "https://gbvguidelines.org/wp/wp-content/uploads/2021/07/GBV-Pocket-Guide-Tigrinya.pdf",
+        "lang": "ti",
+        "format": "PDF"
+      },
+      {
+        "label": "Somali PDF",
+        "url": "https://gbvguidelines.org/wp/wp-content/uploads/2021/07/GBV-Pocket-Guide-Somali.pdf",
+        "lang": "so",
+        "format": "PDF"
+      }
+    ],
+    "translation_review_status": {
+      "en": "human_reviewed",
+      "am": "needs_review",
+      "om": "needs_review",
+      "ti": "needs_review",
+      "so": "needs_review"
+    },
+    "title_i18n": {
+      "en": "Ethiopia GBV Pocket Guide: Supporting Survivors When No Specialist Is Available",
+      "am": "የኢትዮጵያ የGBV የኪስ መመሪያ (በአማርኛ፣ ኦሮምኛ፣ ትግርኛ፣ ሶማሊኛ እና እንግሊዝኛ)",
+      "om": "Qajeelcha Xiqqaa GBV Itoophiyaa: Deeggarsa Baraaramtootaa (Afaan 5n)",
+      "ti": "መምርሒ ኪስ GBV ኢትዮጵያ (ብትግርኛ፣ ኣምሓርኛ፣ ኦሮምኛ፣ ሶማልኛን እንግሊዝኛን)",
+      "so": "Hagaha Jeebka GBV ee Itoobiya (Af-Soomaali, Amxaari, Oromo, Tigrinya & Ingiriis)"
+    },
+    "summary_i18n": {
+      "en": "Official 5-language Ethiopian Pocket Guide providing step-by-step scripts for safe disclosure response. Note: Update MoWCY references to MoWSA.",
+      "am": "በአምስት የኢትዮጵያ ቋንቋዎች የተዘጋጀ ይፋዊ የድጋፍ መመሪያ። ማሳሰቢያ፦ የቀድሞው MoWCY ስም አሁን MoWSA ተብሏል።",
+      "om": "Qajeelcha afaanota 5n qophaa'e. Hubachiisa: Maqaan duraanii MoWCY gara MoWSAtti jijjiirameera.",
+      "ti": "ብ5 ቋንቋታት ዝተዳለወ ወግዓዊ መምርሒ። መተሓሳሰቢ፦ MoWCY ናብ MoWSA ተቐይሩ እዩ።",
+      "so": "Hagaha rasmiga ah ee 5-ta luqadood. Fiiro gaar ah: MoWCY waxaa loo beddelay MoWSA."
+    },
+    "body_i18n": {
+      "en": "Official Ethiopia adaptation (2021, ~20 pages per language) in English, Amharic, Afaan Oromoo, Tigrinya, and Somali.\nCovers safe non-blaming first-line response scripts, confidentiality rules (never photograph, record, or disclose without consent), and regional referral paths.\nT4 Caution: Older print references to 'MoWCY' refer to today's Ministry of Women and Social Affairs (MoWSA); Afaan Oromoo p.7 contains sensitive phrasing subject to Ethiopian Criminal Code Art. 629 legal review.",
+      "am": "በእንግሊዝኛ፣ በአማርኛ፣ በአፋን ኦሮሞ፣ በትግርኛ እና በሶማሊኛ የተዘጋጀ ይፋዊ የኢትዮጵያ የኪስ መመሪያ። የመጀመሪያ ደረጃ ማዳመጥን፣ ምስጢር አጠባበቅን እና ወደ ተቋማት መምራትን ይሸፍናል።",
+      "om": "Qajeelcha Itoophiyaa Afaan Ingilizii, Amaariffaa, Afaan Oromoo, Tigriffaa fi Somaaliin maxxanfame. Dhaggeeffannaa nagaa, eegumsa iccitii fi ergama tajaajilaa ibsa.",
+      "ti": "ብእንግሊዝኛ፣ ኣምሓርኛ፣ ኦሮምኛ፣ ትግርኛን ሶማልኛን ዝተሓትመ መምርሒ። ውሑስ ምስማዕን ምስጢር ምሕላውን የብርህ።",
+      "so": "Buug-gacmeedka rasmiga ah ee Itoobiya oo ku baxaya 5 luqadood: dhegaysi naxariis leh, qarsoodi, iyo gudbin adeeg."
+    }
+  },
+  {
+    "external_ref": "R25",
+    "category": "health",
+    "status": "published",
+    "source_type": "researched",
+    "source_provenance": "Federal Ministry of Health (FMOH) Ethiopia (2nd ed., 2014) — Tier A, Suitability (i)",
+    "tags": [
+      "primary_source",
+      "suitability:(i)",
+      "C9",
+      "C2",
+      "health",
+      "local",
+      "tier:A"
+    ],
+    "contacts": [
+      {
+        "label": "Emergency Ambulance",
+        "number": "907"
+      }
+    ],
+    "external_links": [
+      {
+        "label": "FMOH Safe Abortion Guidelines (WHO Platform PDF)",
+        "url": "https://platform.who.int/docs/default-source/mca-documents/policy-documents/guideline/ETH-RH-18-01-GUIDELINE-2014-eng-Safe-Abortion-Services.pdf",
+        "lang": "en",
+        "format": "PDF"
+      }
+    ],
+    "translation_review_status": {
+      "en": "human_reviewed",
+      "am": "needs_review",
+      "om": "draft",
+      "ti": "draft",
+      "so": "draft"
+    },
+    "title_i18n": {
+      "en": "FMOH Technical & Procedural Guidelines for Safe Abortion Services in Ethiopia",
+      "am": "የኢትዮጵያ ጤና ሚኒስቴር የደህንነት ጽንስ ማቋረጥ አገልግሎት መመሪያ",
+      "om": "Qajeelfama Tajaajila Ulfa Nagaan Addaan Kutuu Ministeera Fayyaa Itoophiyaa",
+      "ti": "መምርሒ ሚኒስትሪ ጥዕና ኢትዮጵያ ንውሑስ ምቁራጽ ጥንሲ",
+      "so": "Hagaha Farsamo ee Adeegga Badbaadada Ilma-soo-rididda Wasaaradda Caafimaadka Itoobiya"
+    },
+    "summary_i18n": {
+      "en": "Official FMOH rules operationalizing Criminal Code Art. 551: safe abortion for rape, incest, or health risk requires no police/court proof and must occur within 3 working days.",
+      "am": "በወንጀል ሕግ አንቀጽ 551 መሠረት በአስገድዶ መድፈር ወይም የጤና ስጋት ምክንያት ያለ ፍርድ ቤት/ፖሊስ ማስረጃ በ3 የሥራ ቀናት ውስጥ አገልግሎት እንደሚሰጥ ይደነግጋል።",
+      "om": "Keewwata 551 hojiirra oolcha: ulfa gudeeddii ykn balaa fayyaaf ragaa poolisii malee guyyoota hojii 3 keessatti tajaajilli akka kennamu ajaja.",
+      "ti": "ብዓንቀጽ 551 ብምኽንያት ጾታዊ ዓመጽ ወይ ሓደጋ ጥዕና ብዘይ መረጋገጺ ፖሊስ ኣብ 3 መዓልቲ ስራሕ ኣገልግሎት ከም ዝወሃብ ይውስን።",
+      "so": "Waxay dhaqangelisaa Qodobka 551: xaaladaha kufsiga ama khatarta caafimaadka waxaa adeegga lagu bixiyaa 3 maalmood shaqo gudahood iyadoo aan caddayn maxkamad loo baahnayn."
+    },
+    "body_i18n": {
+      "en": "Legally Active & Operationalized Standard (2nd ed., 2014):\n- Grounds under Criminal Code Art. 551(1): Pregnancy from rape or incest; danger to the woman's life/health; fetal incompatibility with life; physical/mental disability; or minor age.\n- No Legal Proof Burden: The woman's word that pregnancy resulted from rape or incest is legally sufficient without police or court certification.\n- Timeline: Services are to be delivered within 3 working days.\n- Caution: Check clinician updates for current WHO clinical medication protocols.",
+      "am": "በወንጀል ሕግ አንቀጽ 551(1) መሠረት በአስገድዶ መድፈር፣ በቅርብ ዘመድ ግንኙነት ወይም ለሕይወት/ጤና አስጊ በሆነ ሁኔታ የፖሊስ ወይም የፍርድ ቤት ማረጋገጫ ሳያስፈልግ በ3 የሥራ ቀናት ውስጥ ሕጋዊ አገልግሎት ይሰጣል።",
+      "om": "Istaandardii Seeraan Hojiirra Jiru (Maxxansa 2ffaa, 2014):\n- Sababoota Seera Yakkaa Kwt. 551(1) jalatti: Ulfa gudeeddii ykn walqunnamtii fira dhiyoo irraa dhufe; balaa lubbuu/fayyaa dubartii irra gahu; ulfi jiraachuu kan hin dandeenye yoo ta'e; hanqina qaamaa/sammuu; ykn umurii daa'imummaa.\n- Dirqamni Ragaa Seeraa Hin Jiru: Dubartiin ulfi gudeeddii ykn walqunnamtii fira dhiyoo irraa ta'uu ishee himuun qofti ragaa poolisii ykn mana murtii malee seeraan gahaadha.\n- Daangaa Yeroo: Tajaajilli guyyoota hojii 3 keessatti kennamuu qaba.\n- Of Eeggannoo: Qajeelfama qorichaa WHO yeroo ammaa irratti haaromsa ogeessota yaalaa ilaali.",
+      "ti": "ብሕጊ ዝጸንዐን ኣብ ተግባር ዝውዕልን መዐቀኒ (2ይ ሕታም፣ 2014):\n- ብመሰረት ሕጊ ገበን ዓንቀጽ 551(1): ብምዕማጽ ወይ ብርክብ ቀረባ ዘመድ ዝመጸ ጥንሲ፤ ንህይወት/ጥዕና እታ ሰበይቲ ዘስግእ ሓደጋ፤ ዕሸል ክነብር ዘይክእል ምዃን፤ ኣካላዊ/ኣእምሮኣዊ ስንክልና፤ ወይ ትሕቲ ዕድመ ምዃን።\n- ሕጋዊ መረጋገጺ ኣየድልን: ጥንሲ ብምዕማጽ ወይ ብርክብ ቀረባ ዘመድ ምዃኑ ቃል እታ ሰበይቲ ብዘይ ናይ ፖሊስ ወይ ቤት ፍርዲ መረጋገጺ ብሕጊ እኹል እዩ።\n- ግዜ ገደብ: ኣገልግሎት ኣብ ውሽጢ 3 መዓልቲ ስራሕ ክወሃብ ኣለዎ።\n- መጠንቀቕታ: ንእዋናዊ ክሊኒካዊ መምርሒ መድሓኒት WHO ምስ ክኢላ ጥዕና ኣረጋግጽ።",
+      "so": "Halbeeg Sharci ahaan Shaqeeya (Daabacaadda 2aad, 2014):\n- Shuruudaha Xeerka Ciqaabta Qodobka 551(1): Uur ka dhashay kufsi ama isu-galmood qaraabo dhow; khatar nolosha/caafimaadka haweeneyda; uurjiif aan noolaan karin; naafonimo jireed/maskaxeed; ama da' yar.\n- Caddeyn Sharci Looma Baahna: Hadalka haweeneyda ee ah in uurku ka dhashay kufsi ama qaraabo dhow ayaa sharci ahaan ku filan iyadoo aan loo baahnayn warqad booliis ama maxkamad.\n- Waqtiga: Adeegyada waa in lagu bixiyo 3 maalmood oo shaqo gudahood.\n- Taxaddar: Hubi cusbooneysiinta dhakhaatiirta ee habraaca daaweynta WHO ee hadda."
+    }
+  },
+  {
+    "external_ref": "R30",
+    "category": "emotional",
+    "status": "published",
+    "source_type": "researched",
+    "source_provenance": "WHO / War Trauma Foundation / World Vision (2011/2014) — Tier A, Suitability (i)",
+    "tags": [
+      "primary_source",
+      "suitability:(i)",
+      "C4",
+      "C13",
+      "C14",
+      "PFA",
+      "tier:A"
+    ],
+    "contacts": [],
+    "external_links": [
+      {
+        "label": "WHO Psychological First Aid Guide",
+        "url": "https://www.who.int/publications/i/item/9789241548205",
+        "lang": "en",
+        "format": "PDF"
+      },
+      {
+        "label": "WHO PFA Overview",
+        "url": "https://www.who.int/publications/i/item/psychological-first-aid",
+        "lang": "en",
+        "format": "HTML"
+      }
+    ],
+    "translation_review_status": {
+      "en": "human_reviewed",
+      "am": "needs_review",
+      "om": "draft",
+      "ti": "draft",
+      "so": "draft"
+    },
+    "title_i18n": {
+      "en": "WHO Psychological First Aid (PFA) Guide for Field Workers & Helpers",
+      "am": "የዓለም ጤና ድርጅት የሥነ-ልቦና የመጀመሪያ እርዳታ መመሪያ",
+      "om": "Qajeelfama Gargaarsa Jalqabaa Xiinsammuu Dhaabbata Fayyaa Addunyaa (WHO)",
+      "ti": "መምርሒ ቀዳማይ ረድኤት ስነ-ኣእምሮ ውድብ ጥዕና ዓለም (WHO)",
+      "so": "Hagaha Gargaarka Degdegga ah ee Nafsiyeed (WHO PFA)"
+    },
+    "summary_i18n": {
+      "en": "Global consensus humane response manual teaching Look-Listen-Link stabilization after crisis and trauma without intrusive debriefing.",
+      "am": "ከአደጋ እና ከጭንቀት በኋላ በLook-Listen-Link መርህ ሰብዓዊ ድጋፍ እና መረጋጋትን እንዴት መስጠት እንደሚቻል የሚያስተምር መመሪያ።",
+      "om": "Qajeelfama idil-addunyaa adeemsa Look-Listen-Link fayyadamuun balaa booda akkamitti deeggarsa tasgabbii akka kennamu barsiisu.",
+      "ti": "ድሕሪ ጸገም ብመሰረት Look-Listen-Link ብኸመይ ህድኣትን ደገፍን ከም ዝወሃብ ዘርኢ መምርሒ።",
+      "so": "Hagaha caalamiga ah ee baraya habka Look-Listen-Link si loo xasiliyo dadka dhibaatadu soo gaartay."
+    },
+    "body_i18n": {
+      "en": "Provides safe, humane, practical care for people in acute distress:\n- Look: Check safety, urgent basic needs, and serious distress.\n- Listen: Approach calmly, ask what they need, listen without pressuring them to talk.\n- Link: Help connect to loved ones, trusted contacts, medical/social services, and clear information.",
+      "am": "ከአደጋ በኋላ በLook (ደህንነት መመልከት)፣ Listen (በትዕግሥት ማዳመጥ) እና Link (ከአስፈላጊ ድጋፍና ከሚወዷቸው ሰዎች ጋር ማገናኘት) መርህ ላይ የተመሠረተ መመሪያ።",
+      "om": "Namoota dhiphina cimaa keessa jiraniif kunuunsa nageenyaa, namoomaa fi qabatamaa kenna:\n- Ilaali (Look): Nageenya, fedhiiwwan bu'uuraa ariifachiisaa fi dhiphina cimaa mirkaneessi.\n- Dhaggeeffadhu (Listen): Tasgabbiin dhiyaadhu, maal akka barbaadan gaafadhu, osoo hin dirqisiisin dhaggeeffadhu.\n- Walqabsiisi (Link): Jaallatamtoota, qunnamtii amanamoo, tajaajila yaalaa/hawaasaa fi odeeffannoo ifa ta'e waliin walqabsiisuuf gargaari.",
+      "ti": "ኣብ ከቢድ ጭንቀት ንዘለዉ ሰባት ውሑስ፣ ሰብኣውን ግብራውን ክንክን ይህብ:\n- ርአ (Look): ድሕነት፣ ህጹጽ መሰረታዊ ድሌታትን ከቢድ ጭንቀትን ኣረጋግጽ።\n- ስማዕ (Listen): ብህድኣት ቅረብ፣ እንታይ ከም ዘድልዮም ሕተት፣ ከየገደድካ ስማዕ።\n- ኣራኽብ (Link): ምስ ፈተውቲ፣ እሙናት ሰባት፣ ሕክምናዊ/ማሕበራዊ ኣገልግሎታትን ንጹር ሓበሬታን ንምርኻብ ሓግዝ።",
+      "so": "Wuxuu bixiyaa daryeel badbaado leh, bani'aadminimo iyo mid wax ku ool ah oo loogu talagalay dadka ku jira dhibaatada degdegga ah:\n- Eeg (Look): Hubi badbaadada, baahiyaha aasaasiga ah ee degdegga ah, iyo dhibaatada daran.\n- Dhageyso (Listen): U dhowow si degan, weydii waxay u baahan yihiin, dhageyso adigoon ku qasbin inay hadlaan.\n- Xiriiri (Link): Ka caawi inay la xiriiraan dadka ay jecel yihiin, xiriirada la aamini karo, adeegyada caafimaadka/bulshada, iyo macluumaad cad."
+    }
+  },
+  {
+    "external_ref": "R37",
+    "category": "legal",
+    "status": "published",
+    "source_type": "researched",
+    "source_provenance": "NNEDV Safety Net Project (2025) — Tier B, Suitability (i) (permission note)",
+    "tags": [
+      "primary_source",
+      "suitability:(i)",
+      "C11",
+      "C10",
+      "digital_safety",
+      "tier:B"
+    ],
+    "contacts": [],
+    "external_links": [
+      {
+        "label": "NNEDV TechSafety.org Resources",
+        "url": "https://www.techsafety.org/resources",
+        "lang": "en",
+        "format": "Portal"
+      },
+      {
+        "label": "NNEDV Digital Services Toolkit",
+        "url": "https://www.techsafety.org/digital-services-toolkit",
+        "lang": "en",
+        "format": "Portal"
+      }
+    ],
+    "translation_review_status": {
+      "en": "human_reviewed",
+      "am": "needs_review",
+      "om": "draft",
+      "ti": "draft",
+      "so": "draft"
+    },
+    "title_i18n": {
+      "en": "NNEDV Safety Net: Technology Safety, Stalkerware & Digital Services Toolkits",
+      "am": "የNNEDV የቴክኖሎጂ ደህንነት እና የዲጂታል አገልግሎት መመሪያዎች",
+      "om": "NNEDV Safety Net: Nageenya Teeknoolojii fi Meeshaalee Dijitaalaa",
+      "ti": "NNEDV ድሕነት ቴክኖሎጂን መሳርሒታት ዲጂታል ኣገልግሎትን",
+      "so": "NNEDV Safety Net: Qalabka Badbaadada Tignoolajiyada & Adeegyada Dijitaalka"
+    },
+    "summary_i18n": {
+      "en": "Survivor-centered phone privacy, location-sharing risk, spyware/stalkerware, and evidence toolkits. Note: NNEDV retired its mobile app in Jan 2025; use web guides only.",
+      "am": "ስልክን፣ አካባቢን እና የግል መረጃን ከክትትል ስለመጠበቅ የሚያስተምር የNNEDV መመሪያ። ማሳሰቢያ፦ መተግበሪያው በ2025 ተቋርጧል፤ የድረ-ገጽ መመሪያውን ብቻ ይጠቀሙ።",
+      "om": "Qajeelfama iccitii bilbilaa fi eegumsa dabagalaa. Hubachiisa: Appiin moobaayilaa bara 2025 dhaabbateera; weebsaayitii qofa fayyadamaa.",
+      "ti": "ምስጢር ስልክን ምክትታልን ምክልኻል ዘምህር መምርሒ። መተሓሳሰቢ፦ ናይ ሞባይል ኣፕ ኣብ 2025 ደው ኢሉ እዩ፤ ወብሳይት ጥራይ ተጠቐሙ።",
+      "so": "Qalabka ilaalinta taleefanka iyo xogta. Fiiro gaar ah: App-kii moobaylka waa la joojiyay Janaayo 2025; isticmaal bogga internetka oo keliya."
+    },
+    "body_i18n": {
+      "en": "Covers device security, location-tracking awareness, communication-tool safety, and digital evidence documentation.\nT4 Caution: NNEDV permanently retired its Tech Safety mobile app in January 2025—only link to TechSafety.org web resources; full Ethiopian adaptation requires legal alignment with Computer Crime Proc. 958/2016 and NNEDV permission.",
+      "am": "የመሣሪያ ደህንነትን፣ የአካባቢ ክትትል ግንዛቤን እና የዲጂታል ማስረጃ አያያዝን ይሸፍናል። የNNEDV ሞባይል አፕ በ2025 ስለተቋረጠ ወደ TechSafety.org ድረ-ገጽ ብቻ ይምሩ።",
+      "om": "Nageenya meeshaa, hubannoo hordoffii bakkaa (location tracking), nageenya meeshaalee qunnamtii fi galmeessa ragaa dijitaalaa hammata.\nOf Eeggannoo T4: NNEDV appii moobaayilaa Tech Safety Amajjii 2025 dhaabbataan dhaabeera—gara madda weebii TechSafety.org qofa eerumi; itti fayyadama guutuu Itoophiyaatiif Labsii Yakka Kompiitaraa 958/2016 fi hayyama NNEDV waliin walsimsiisuu barbaada.",
+      "ti": "ድሕነት መሳርሒ፣ ንቕሓት ምክትታል ቦታ፣ ድሕነት መራኸቢታትን ምስናድ ዲጂታላዊ መርትዖን ይሽፍን።\nመጠንቀቕታ T4: NNEDV ኣብ ጥሪ 2025 ነቲ ናይ ሞባይል ኣፕ Tech Safety ብቀዋምነት ኣቋሪጽዎ እዩ—ናብ መርበብ ሓበሬታ TechSafety.org ጥራይ ኣመልክት፤ ምሉእ ናይ ኢትዮጵያ ምምዕርራይ ምስ ኣዋጅ ገበን ኮምፒተር 958/2016ን ፍቓድ NNEDVን ክሰማማዕ ይግባእ።",
+      "so": "Wuxuu daboolaa amniga qalabka, wacyigelinta raad-raaca goobta, badbaadada aaladaha isgaarsiinta, iyo diiwaangelinta caddaynta dhijitaalka ah.\nTaxaddarka T4: NNEDV waxay si joogto ah u joojisay barnaamijkeeda moobaylka ee Tech Safety bishii Janaayo 2025—kaliya ku xir ilaha shabakadda TechSafety.org; la-qabsiga buuxa ee Itoobiya wuxuu u baahan yahay waafaqinta Xeerka Dambiyada Kumbiyuutarka 958/2016 iyo oggolaanshaha NNEDV."
+    }
+  },
+  {
+    "id": "GUIDE-C16-HARMFUL-PRACTICES",
+    "external_ref": "GUIDE-C16-HARMFUL-PRACTICES",
+    "title": "Harmful Practices: FGM/C, Child Marriage, Abduction (Telefa) & Forced Marriage",
+    "category": "health",
+    "local_or_imported": "local",
+    "source_type": "curated",
+    "status": "published",
+    "publisher": "FDRE Revised Criminal Code (2004), Revised Family Code (2000) & MoWSA/UNFPA Guidelines",
+    "source_provenance": "FDRE Revised Criminal Code (2004), Revised Family Code (2000) & MoWSA/UNFPA Guidelines",
+    "year": "2025",
+    "version": "1.0",
+    "source_url": "https://response.reliefweb.int/ethiopia/gender-based-violence-aor",
+    "license": "Public legal & health guidance",
+    "review_status": "unreviewed",
+    "last_checked_date": "2026-12-04",
+    "tags": [
+      "playbook",
+      "C16",
+      "harmful_practices",
+      "fgm",
+      "child_marriage",
+      "telefa",
+      "ethiopia"
+    ],
+    "contacts": [
+      {
+        "label": "EWLA Toll-Free Hotline",
+        "number": "7711"
+      }
+    ],
+    "external_links": [
+      {
+        "label": "Ethiopia GBV Working Group Portal",
+        "url": "https://response.reliefweb.int/ethiopia/gender-based-violence-aor",
+        "lang": "en",
+        "format": "Portal"
+      }
+    ],
+    "translation_review_status": {
+      "en": "unreviewed",
+      "am": "unreviewed",
+      "om": "draft",
+      "ti": "draft",
+      "so": "draft"
+    },
+    "title_i18n": {
+      "en": "Harmful Practices: FGM/C, Child Marriage, Abduction (Telefa) & Forced Marriage",
+      "am": "ጎጂ ልማዳዊ ድርጊቶች፦ የሴት ልጅ ግርዛት፣ ያለዕድሜ ጋብቻ፣ ጠለፋ እና በግዳጅ ጋብቻ",
+      "om": "Gochoota Miidhaa Geessisan: Kittaannaa Dubartootaa (FGM/C), Fuudhaa fi Heeruma Daa'imummaa, Butii (Telefa) fi Dirqiin Heerumsiisuu",
+      "ti": "ጎዳእቲ ልምድታት: ምኽንሻብ ደቂ ኣንስትዮ (FGM/C)፣ ናይ ቆልዓ መርዓ፣ ጭውያ (ጠለፋ)ን ብግዴታ መርዓን",
+      "so": "Dhaqamada Waxyeellada Leh: Gudniinka Gabdhaha (FGM/C), Guurka Carruurta, Afduubka (Telefa) & Guurka Qasabka ah"
+    },
+    "summary_i18n": {
+      "en": "Respectful, factual health and legal information on FGM/C, early/child marriage, marriage by abduction (telefa), and forced marriage in Ethiopia.",
+      "am": "ስለ ሴት ልጅ ግርዛት፣ ያለዕድሜ ጋብቻ፣ ጠለፋ እና በግዳጅ ጋብቻ በኢትዮጵያ ሕግ እና የጤና ጉዳቶች ላይ የተዘጋጀ አክባሪ እና ተጨባጭ መረጃ።",
+      "om": "Odeeffannoo fayyaa fi seeraa kabaja qabuu fi dhugaa irratti hundaa'e waa'ee FGM/C, fuudhaa fi heeruma umurii malee, butii (telefa), fi dirqiin heerumsiisuu Itoophiyaa keessatti.",
+      "ti": "ብዛዕባ FGM/C፣ ትሕቲ ዕድመ መርዓ፣ ብጭውያ መርዓ (ጠለፋ)ን ብግዴታ መርዓን ኣብ ኢትዮጵያ ኣኽብሮታውን ሓቀኛን ሓበሬታ ጥዕናን ሕግን።",
+      "so": "Macluumaad caafimaad iyo mid sharci oo ixtiraam leh oo xaqiiqo ah kuna saabsan FGM/C, guurka da'da yar, guurka afduubka (telefa), iyo guurka qasabka ah ee Itoobiya."
+    },
+    "body_i18n": {
+      "en": "1. Respectful & non-shaming support: Traditions and family expectations matter deeply, and you can seek safety and health without shaming your family or community.\n2. Health risks: Female genital mutilation/cutting (FGM/C) and early pregnancy from child marriage carry serious risks, including severe bleeding, infection, chronic pain, fistula, and childbirth complications.\n3. Ethiopian law: Under Ethiopia's Revised Criminal Code (2004) and Revised Family Code (2000), FGM/C, marriage under age 18, marriage by abduction (telefa), and forced marriage are illegal. Consent is required for marriage.\n4. Getting help: You can speak confidentially with a counselor or legal aid officer on 7711 (EWLA), visit a One-Stop Center or health clinic for medical care, or contact a local Women & Social Affairs office. You decide what step to take.",
+      "am": "1. አክባሪ ድጋፍ፦ ባህልና የቤተሰብ ግንኙነት አስፈላጊ ቢሆኑም፣ ቤተሰብዎን ወይም ማህበረሰብዎን ሳያዋርዱ ደህንነትዎን እና ጤናዎን መጠበቅ ይችላሉ።\n2. የጤና ጉዳቶች፦ የሴት ልጅ ግርዛት (FGM/C) እና ያለዕድሜ እርግዝና ከባድ የደም መፍሰስ፣ ኢንፌክሽን፣ የማያቋርጥ ህመም፣ ፊስቱላ እና የወሊድ ችግሮችን ሊያስከትሉ ይችላሉ።\n3. የኢትዮጵያ ሕግ፦ በ2004 የወንጀል ሕግ እና በ2000 የተሻሻለው የቤተሰብ ሕግ መሠረት የሴት ልጅ ግርዛት፣ ከ18 ዓመት በታች ጋብቻ፣ ጠለፋ እና ያለ ፈቃድ ጋብቻ በሕግ የተከለከሉ ናቸው።\n4. እርዳታ ለማግኘት፦ በ7711 (EWLA) በነፃ መደወል፣ ወደ ጤና ጣቢያ/One-Stop Center መሄድ ወይም የሴቶችና ማህበራዊ ጉዳይ ቢሮን ማነጋገር ይችላሉ።",
+      "om": "1. Deeggarsa kabaja qabuu fi hin qaanessine: Aadaa fi eeggannoon maatii baay'ee barbaachisaadha; maatii kee ykn hawaasa kee osoo hin qaanessin nageenyaa fi fayyaa barbaaduu dandeessa.\n2. Balaa fayyaa: Kittaannaan dubartootaa (FGM/C) fi ulfi umurii malee fuudhaa daa'imummaa irraa dhufu balaa cimaa kan akka dhiiguu hamaa, infekshinii, dhukkubbii yeroo dheeraa, fistuulaa fi rakkoolee da'umsaa fida.\n3. Seera Itoophiyaa: Seera Yakkaa Haaromfame (2004) fi Seera Maatii Haaromfame (2000) Itoophiyaa jalatti FGM/C, fuudhaa fi heerumni umurii 18 gadii, butiin (telefa) fi dirqiin heerumsiisuun seeraan dhorkaadha. Fuudhaa fi heerumaaf hayyamni bilisaa barbaachisaadha.\n4. Gargaarsa argachuu: Iccitiidhaan gorsaa ykn ogeessa deeggarsa seeraa 7711 (EWLA) irratti haasofsiisuu, yaala fayyaatiif Wiirtuu One-Stop ykn kilinika fayyaa deemuu, ykn waajjira Dhimma Dubartootaa fi Hawaasummaa naannoo qunnamuu dandeessa. Tarkaanfii fudhattu siitu murteessa.",
+      "ti": "1. ኣኽብሮታውን ዘየሕፍርን ደገፍ: ልምድታትን ትጽቢታት ስድራቤትን ኣገደስቲ እዮም፤ ንስድራቤትኪ ወይ ሕብረተሰብኪ ከየሕፈርኪ ድሕነትን ጥዕናን ክትደልዪ ትኽእሊ ኢኺ።\n2. ሓደጋታት ጥዕና: ምኽንሻብ ደቂ ኣንስትዮ (FGM/C)ን ብትሕቲ ዕድመ መርዓ ዝመጽእ ኣቐዲሙ ጥንስን ከቢድ ምድማይ፣ ረኽሲ፣ ሕዱር ቃንዛ፣ ፊስቱላን ጸገማት ሕርስን ሓዊሱ ከበድቲ ሓደጋታት የስዕቡ።\n3. ሕጊ ኢትዮጵያ: ብመሰረት ዝተመሓየሸ ሕጊ ገበን (2004)ን ዝተመሓየሸ ሕጊ ስድራቤት (2000)ን ኢትዮጵያ፣ FGM/C፣ ትሕቲ 18 ዓመት መርዓ፣ ብጭውያ መርዓ (ጠለፋ)ን ብግዴታ መርዓን ብሕጊ ክልኩላት እዮም። ንመርዓ ናጻ ፍቓድ የድሊ።\n4. ሓገዝ ምርካብ: ብምስጢር ምስ ኣማኻሪ ወይ በዓል ሞያ ሕጋዊ ሓገዝ ብ7711 (EWLA) ክትዘራረቢ፣ ንሕክምናዊ ክንክን ናብ ማእከል ሓደ-መስኮት (OSC) ወይ ክሊኒክ ጥዕና ክትከዲ፣ ወይ ናብ ናይ ከባቢ ቤት ጽሕፈት ደቂ ኣንስትዮን ማሕበራዊ ጉዳይን ክትቀርቢ ትኽእሊ። እንታይ ስጉምቲ ከም እትወስዲ ንስኺ ትውስኒ።",
+      "so": "1. Taageero ixtiraam leh oo aan ceebayn lahayn: Dhaqanka iyo filashooyinka qoysku way muhiim yihiin, waxaadna raadsan kartaa badbaado iyo caafimaad adigoon ceebayn qoyskaaga ama bulshadaada.\n2. Khataraha caafimaad: Gudniinka gabdhaha (FGM/C) iyo uurka da'da yar ee guurka carruurtu waxay leeyihiin khataro halis ah, oo ay ku jiraan dhiig-bax daran, caabuq, xanuun joogto ah, isku-furanka (fistula), iyo dhibaatooyin dhalmo.\n3. Sharciga Itoobiya: Sida ku cad Xeerka Ciqaabta ee Dib loo Eegay (2004) iyo Xeerka Qoyska ee Dib loo Eegay (2000) ee Itoobiya, FGM/C, guurka ka yar da'da 18, guurka afduubka (telefa), iyo guurka qasabka ahi waa sharci-darro. Oggolaansho xor ah ayaa guurka looga baahan yahay.\n4. Helitaanka caawimo: Waxaad si qarsoodi ah ula hadli kartaa la-taliye ama sarkaal gargaar sharci ah lambarka 7711 (EWLA), waxaad booqan kartaa Xarunta Hal-Joojinta (OSC) ama rug caafimaad daryeel caafimaad awgeed, ama waxaad la xiriiri kartaa xafiiska Arrimaha Haweenka & Bulshada ee deegaanka. Adigaa go'aamiya tallaabada aad qaadayso."
+    }
+  },
+  {
+    "id": "GUIDE-C3-MYTHS-LEAVING",
+    "external_ref": "GUIDE-C3-MYTHS-LEAVING",
+    "title": "Common Myths About Abuse, In-Law/Public Harassment & Why Leaving Is Hard",
+    "category": "emotional",
+    "local_or_imported": "local",
+    "source_type": "curated",
+    "status": "published",
+    "publisher": "BRUH-Enat Adapted Survivor Guidance (Ethiopia GBV Pocket Guide)",
+    "source_provenance": "BRUH-Enat Adapted Survivor Guidance (Ethiopia GBV Pocket Guide)",
+    "year": "2026",
+    "version": "1.0",
+    "source_url": "https://response.reliefweb.int/ethiopia/gender-based-violence-aor",
+    "license": "Adapted public guidance",
+    "review_status": "unreviewed",
+    "last_checked_date": "2026-12-04",
+    "tags": [
+      "playbook",
+      "C3",
+      "myths",
+      "in_law_abuse",
+      "harassment",
+      "leaving"
+    ],
+    "contacts": [
+      {
+        "label": "EWLA Toll-Free Hotline",
+        "number": "7711"
+      }
+    ],
+    "external_links": [
+      {
+        "label": "Ethiopia GBV Working Group Portal",
+        "url": "https://response.reliefweb.int/ethiopia/gender-based-violence-aor",
+        "lang": "en",
+        "format": "Portal"
+      }
+    ],
+    "translation_review_status": {
+      "en": "unreviewed",
+      "am": "unreviewed",
+      "om": "draft",
+      "ti": "draft",
+      "so": "draft"
+    },
+    "title_i18n": {
+      "en": "Common Myths About Abuse, In-Law/Public Harassment & Why Leaving Is Hard",
+      "am": "ስለ ጥቃት የተሳሳቱ አመለካከቶች፣ የቤተሰብ/የውጭ ትንኮሳ እና ለመውጣት የሚያስቸግሩ ምክንያቶች",
+      "om": "Hubannoo Dogoggoraa Waa'ee Miidhaa, Rakkina Fira/Iddoo Hawaasaa fi Maaliif Ba'uun Akka Ulfaatu",
+      "ti": "ልሙዳት ግጉያት እምነታት ብዛዕባ መጥቃዕቲ፣ ምሽጋር ኣሕሙ/ህዝባዊ ቦታን ስለምንታይ ምውጻእ ከም ዝኸብድን",
+      "so": "Khuraafaadka Caanka ah ee Ku Saabsan Xadgudubka, Dhibaataynta Qaraabada/Goobaha Dadweynaha & Sababta Bixitaanku u Adag Yahay"
+    },
+    "summary_i18n": {
+      "en": "Challenging common myths ('private matter', 'no hitting means no abuse', 'she provoked it'), recognizing in-law and street/school harassment, and understanding why leaving is hard.",
+      "am": "የተሳሳቱ አመለካከቶችን ማጥራት፣ በአማች/ቤተሰብ ወይም በትምህርት ቤት/መንገድ የሚደርስ ትንኮሳን መለየት እና ለመውጣት የሚያስቸግሩ ምክንያቶችን መረዳት።",
+      "om": "Hubannoo dogoggoraa mormuu ('dhimma dhuunfaa', 'rukuchuun hin jiru jechuun miidhaa miti', 'ishiin kaaste'), miidhaa firaa fi karaa/mana barnootaa beekuu, fi sababa ba'uun ulfaatu hubachuu.",
+      "ti": "ልሙዳት ግጉያት እምነታት ምቅዋም ('ናይ ውልቂ ጉዳይ እዩ'፣ 'ምውቃዕ እንተዘየለ መጥቃዕቲ ኣይኮነን'፣ 'ንሳ ኣለዓዒላቶ')፣ ምሽጋር ኣሕሙን መገዲ/ቤት ትምህርትን ምልላይ፣ ከምኡውን ስለምንታይ ምውጻእ ከም ዝኸብድ ምርዳእ።",
+      "so": "Ka hortagga khuraafaadka caanka ah ('waa arrin gaar ah', 'haddii aan waxba la garaacin xadgudub ma aha', 'iyadaa keensatay'), aqoonsiga dhibaataynta qaraabada iyo waddada/dugsiga, iyo fahamka sababta bixitaanku u adag yahay."
+    },
+    "body_i18n": {
+      "en": "1. Common myths vs. reality:\n- Myth: 'If he doesn't hit me, it isn't abuse.' Reality: Constant insults, threats, isolation, checking your phone, or controlling your money are forms of emotional and economic abuse.\n- Myth: 'It is a private family matter.' Reality: Everyone has the right to safety and dignity inside and outside the home.\n- Myth: 'She provoked it.' Reality: The person who harms is always responsible for their behavior; abuse is never your fault.\n2. Other settings: Abuse can also come from in-laws or relatives, or happen as sexual/verbal harassment at school, university, work, on the street, or online.\n3. Why leaving is hard: Leaving is complex because of financial dependence, children, social stigma, housing, or fear of escalation. You do not have to decide everything today—you can explore options at your own pace or call 7711.",
+      "am": "1. የተሳሳቱ አመለካከቶች እና እውነታው፦\n- 'ካልመታኝ ጥቃት አይደለም'፦ የማያቋርጥ ስድብ፣ ማስፈራራት፣ ከሰው ማግለል፣ ስልክ መፈተሽ ወይም ገንዘብ መከልከል የስነ-ልቦና እና የኢኮኖሚ ጥቃት ናቸው።\n- 'የቤተሰብ የውስጥ ጉዳይ ነው'፦ ማንኛውም ሰው በቤት ውስጥም ሆነ ከቤት ውጭ ደህንነቱ የመጠበቅ መብት አለው።\n- 'እሷ ናት ያስቆጣችው'፦ ጥቃት የፈጸመው ሰው ሁልጊዜ ለድርጊቱ ተጠያቂ ነው፤ ጥቃት የእርስዎ ጥፋት አይደለም።\n2. ሌሎች ሁኔታዎች፦ ጥቃት ከአማቾች/ዘመዶች ሊመጣ፣ ወይም በትምህርት ቤት፣ በዩኒቨርሲቲ፣ በስራ ቦታ እና በመንገድ ላይ ትንኮሳ ሆኖ ሊያጋጥም ይችላል።\n3. ለመውጣት የሚያስቸግሩ ምክንያቶች፦ የገንዘብ ጥገኝነት፣ ልጆች፣ ማህበራዊ መገለል ወይም ፍርሃት ውሳኔን ከባድ ያደርጋሉ። ዛሬ ሁሉንም ነገር መወሰን አይጠበቅብዎትም፤ በራስዎ ፍጥነት አማራጮችን መመልከት ወይም 7711 መደወል ይችላሉ።",
+      "om": "1. Hubannoo dogoggoraa fi dhugaa:\n- Dogoggora: 'Yoo inni na hin rukutne, miidhaa miti.' Dhugaa: Arrabsoo itti fufaa, doorsisuu, kophaatti baasuu, bilbila kee sakatta'uu, ykn maallaqa kee to'achuun miidhaa miiraa fi dinagdeeti.\n- Dogoggora: 'Dhimma maatii dhuunfaati.' Dhugaa: Namni hundi mana keessas ta'e alatti mirga nageenyaa fi kabajaa qaba.\n- Dogoggora: 'Ishiitu kaase.' Dhugaa: Namni miidhaa geessisu yeroo hunda amala isaatiif itti gaafatama; miidhaan gonkumaa badii kee miti.\n2. Haalota biroo: Miidhaan warra abbaa manaa/haadha manaa ykn firoota irraas dhufuu danda'a, ykn mana barnootaa, yuunivarsiitii, bakka hojii, karaa irratti ykn toora intarneetii irratti mudachuu danda'a.\n3. Maaliif ba'uun ulfaata: Ba'uun hirkattummaa maallaqaa, ijoollee, jibba hawaasaa, mana jireenyaa ykn sodaa miidhaa caaluu irraa kan ka'e walxaxaadha. Har'a waan hunda murteessuu hin qabdu—saffisa keetiin filannoowwan sakatta'uu ykn 7711 bilbiluu dandeessa.",
+      "ti": "1. ግጉያት እምነታት ኣንጻር ሓቂ:\n- ግጉይ እምነት: 'እንተዘይወቕዓኒ መጥቃዕቲ ኣይኮነን።' ሓቂ: ቀጻሊ ጸርፊ፣ ምፍርራሕ፣ ምግላል፣ ስልክኺ ምፍታሽ ወይ ገንዘብኪ ምቁጽጻር ስምዒታውን ቁጠባውን መጥቃዕቲ እዮም።\n- ግጉይ እምነት: 'ናይ ስድራቤት ውልቃዊ ጉዳይ እዩ።' ሓቂ: ነፍሲ ወከፍ ሰብ ኣብ ውሽጢ ገዛ ኮነ ካብ ገዛ ወጻኢ መሰል ድሕነትን ክብርን ኣለዎ።\n- ግጉይ እምነት: 'ንሳ ኣለዓዒላቶ።' ሓቂ: እቲ ጉድኣት ዘብጽሕ ሰብ ኩሉ ግዜ ንባህሪኡ ተሓታቲ እዩ፤ መጥቃዕቲ ፈጺሙ ናትኪ ጥፍኣት ኣይኮነን።\n2. ካልኦት ቦታታት: መጥቃዕቲ ካብ ኣሕሙ ወይ ኣዝማድ እውን ክመጽእ፣ ወይ ኣብ ቤት ትምህርቲ፣ ዩኒቨርሲቲ፣ ስራሕ፣ ጎደና ወይ ኦንላይን ከም ጾታዊ/ቃላዊ ምሽጋር ከጋጥም ይኽእል።\n3. ስለምንታይ ምውጻእ ከም ዝኸብድ: ምውጻእ ብሰንኪ ቁጠባዊ ጽግዕተኝነት፣ ቆልዑ፣ ማሕበራዊ መገለል፣ መንበሪ ገዛ ወይ ፍርሒ ምብኣስ ዝተሓላለኸ እዩ። ሎሚ ኩሉ ክትውስኒ የብልክን—ብናትኪ ፍጥነት ኣማራጺታት ክትምርምሪ ወይ ናብ 7711 ክትድውሊ ትኽእሊ።",
+      "so": "1. Khuraafaadka iyo xaqiiqada:\n- Khuraafaad: 'Haddii uusan i garaacin, xadgudub ma aha.' Xaqiiqo: Caay joogto ah, hanjabaad, go'doomin, hubinta taleefankaaga, ama xakamaynta lacagtaadu waa noocyo ka mid ah xadgudubka shucuureed iyo dhaqaale.\n- Khuraafaad: 'Waa arrin qoys oo gaar ah.' Xaqiiqo: Qof kastaa wuxuu xaq u leeyahay badbaado iyo sharaf gudaha iyo dibadda guriga.\n- Khuraafaad: 'Iyadaa keensatay.' Xaqiiqo: Qofka waxyeellada geysta ayaa had iyo jeer mas'uul ka ah dhaqankiisa; xadgudubku weligii khaladkaaga ma aha.\n2. Goobaha kale: Xadgudubku wuxuu sidoo kale ka imaan karaa sodohda/qaraabada, ama wuxuu ka dhici karaa dugsiga, jaamacadda, shaqada, waddada, ama internetka iyadoo ah dhibaatayn galmo/af ah.\n3. Sababta bixitaanku u adag yahay: Bixitaanku wuu adag yahay sababo la xiriira ku-tiirsanaanta dhaqaale, carruurta, ceebta bulshada, hoyga, ama cabsida sii xumaanshaha. Ma aha inaad maanta wax walba go'aamiso—waxaad ku sahamin kartaa xulashooyinka xawaarahaaga ama waxaad wici kartaa 7711."
+    }
+  },
+  {
+    "id": "GUIDE-C1-WHAT-TO-EXPECT",
+    "external_ref": "GUIDE-C1-WHAT-TO-EXPECT",
+    "title": "Documenting Abuse & What to Expect at the Hospital, Police & Court",
+    "category": "legal",
+    "local_or_imported": "local",
+    "source_type": "curated",
+    "status": "published",
+    "publisher": "MoWSA/UNFPA 2025 GBV Case Management Guideline & 2024 National SOPs",
+    "source_provenance": "MoWSA/UNFPA 2025 GBV Case Management Guideline & 2024 National SOPs",
+    "year": "2025",
+    "version": "1.0",
+    "source_url": "https://response.reliefweb.int/ethiopia/gender-based-violence-aor",
+    "license": "Public guidance",
+    "review_status": "unreviewed",
+    "last_checked_date": "2026-12-04",
+    "tags": [
+      "playbook",
+      "C1",
+      "documentation",
+      "hospital",
+      "police",
+      "court",
+      "ethiopia"
+    ],
+    "contacts": [
+      {
+        "label": "EWLA Toll-Free Hotline",
+        "number": "7711"
+      }
+    ],
+    "external_links": [
+      {
+        "label": "Ethiopia GBV Working Group Portal",
+        "url": "https://response.reliefweb.int/ethiopia/gender-based-violence-aor",
+        "lang": "en",
+        "format": "Portal"
+      }
+    ],
+    "translation_review_status": {
+      "en": "unreviewed",
+      "am": "unreviewed",
+      "om": "draft",
+      "ti": "draft",
+      "so": "draft"
+    },
+    "title_i18n": {
+      "en": "Documenting Abuse & What to Expect at the Hospital, Police & Court",
+      "am": "ማስረጃ መያዝ እና በሆስፒታል፣ በፖሊስ እና በፍርድ ቤት ምን እንደሚጠበቅ",
+      "om": "Miidhaa Galmeessuu fi Hospitaala, Poolisii fi Mana Murtiitti Maal Akka Eegamu",
+      "ti": "መጥቃዕቲ ምስናድን ኣብ ሆስፒታል፣ ፖሊስን ቤት ፍርድን እንታይ ክትጽበዩ ከም ዘለኩምን",
+      "so": "Diiwaangelinta Xadgudubka & Waxa Laga Filayo Isbitaalka, Booliiska & Maxkamadda"
+    },
+    "summary_i18n": {
+      "en": "Practical steps to safely document incidents and understand what happens at a hospital/One-Stop Center, police station, and court in Ethiopia.",
+      "am": "ጥቃትን በደህንነት መዝግቦ ስለመያዝ እና በኢትዮጵያ በሆስፒታል/OSC፣ በፖሊስ እና በፍርድ ቤት ስላሉ ሂደቶች መረጃ።",
+      "om": "Tarkaanfiiwwan qabatamaa haala nageenyaan taateewwan galmeessuu fi Itoophiyaa keessatti hospitaala/Wiirtuu One-Stop, buufata poolisii fi mana murtiitti maal akka ta'u hubachuu.",
+      "ti": "ፍጻመታት ብውሑስ መንገዲ ንምስናድን ኣብ ኢትዮጵያ ኣብ ሆስፒታል/ማእከል ሓደ-መስኮት፣ መደበር ፖሊስን ቤት ፍርድን እንታይ ከም ዘጋጥም ንምርዳእን ግብራዊ ስጉምትታት።",
+      "so": "Tallaabooyin wax ku ool ah oo si badbaado leh loogu diiwaangeliyo dhacdooyinka loona fahmo waxa ka dhaca isbitaalka/Xarunta Hal-Joojinta, saldhigga booliiska, iyo maxkamadda Itoobiya."
+    },
+    "body_i18n": {
+      "en": "1. Documenting safely: If safe, note dates, times, what happened, witnesses, and keep photos or screenshots in a safe place (such as with a trusted person or an encrypted diary). Never put yourself in danger to gather evidence.\n2. At the Hospital / One-Stop Center (OSC): You receive confidential medical care, PEP/EC if within clinical windows, and a medical certificate (which can support a legal case if you choose to report). Police papers are not required for medical care.\n3. At the Police (Women & Children Protection Unit / WCPU): You can give a statement, request a female officer, and ask for referral to an OSC or prosecutor. You do not have to face the perpetrator alone.\n4. At Court / Legal Aid: A public prosecutor handles criminal charges; for family, maintenance, or custody matters, free legal aid is available via EWLA (7711) or university legal aid centers.",
+      "am": "1. በደህንነት መመዝገብ፦ ደህንነቱ የተጠበቀ ከሆነ ቀን፣ ሰዓት፣ የሆነውን ነገር፣ ምስክሮችን ይመዝግቡ፤ ፎቶ ወይም ስክሪንሾት በሚያምኑት ሰው ዘንድ ወይም በተቆለፈ ማስታወሻ ያስቀምጡ። ማስረጃ ለመሰብሰብ ራስዎን አደጋ ላይ አይጣሉ።\n2. በሆስፒታል / One-Stop Center፦ ምስጢራዊ ሕክምና፣ በጊዜው ውስጥ PEP/EC እና የሕክምና ማስረጃ ያገኛሉ። ለሕክምና የፖሊስ ወረቀት አያስፈልግም።\n3. በፖሊስ (የሴቶችና ህፃናት ጥበቃ ክፍል)፦ ቃል መስጠት እና ሴት ፖሊስ እንዲያነጋግርዎ መጠየቅ ይችላሉ።\n4. በፍርድ ቤት / የሕግ ድጋፍ፦ የወንጀል ጉዳዮችን ዓቃቤ ሕግ ይከታተላል፤ ለቤተሰብ ወይም ቀለብ ጉዳዮች በEWLA (7711) ነፃ የሕግ ድጋፍ ማግኘት ይቻላል።",
+      "om": "1. Nageenyaan galmeessuu: Yoo nageenyi hayyame, guyyaa, sa'aatii, waan raawwatame, ragoota galmeessi, akkasumas suuraa ykn iskiriinshootii bakka nageenyaa (akka nama amanamuu ykn galmee iccitii) kaa'i. Ragaa walitti qabuuf gonkumaa balaa keessa of hin galchin.\n2. Hospitaala / Wiirtuu One-Stop (OSC): Kunuunsa fayyaa iccitii, yoo yeroo yaalaa keessa ta'e PEP/EC, fi waraqaa ragaa yaalaa (yoo himannaa dhiyeessuu filatte dhimma seeraa deeggaruu danda'a) argatta. Kunuunsa yaalaatiif waraqaan poolisii hin barbaachisu.\n3. Poolisii (Kutaa Eegumsa Dubartootaa fi Daa'immanii / WCPU): Jecha ragaa kennuu, poolisii dubartii gaafachuu, fi gara OSC ykn abbaa alangeetti akka ergamtu gaafachuu dandeessa. Nama miidhaa geessise kophaa kee arguu hin qabdu.\n4. Mana Murtii / Deeggarsa Seeraa: Abbaan alangee himannaa yakkaa gaggeessa; dhimma maatii, qallabaa ykn guddisa ijoolleetiif deeggarsi seeraa bilisaa karaa EWLA (7711) ykn wiirtuuwwan deeggarsa seeraa yuunivarsiitii argama.",
+      "ti": "1. ብድሕነት ምስናድ: ድሕነት እንተፈቒዱ፣ ዕለት፣ ሰዓት፣ እንታይ ከም ዘጋጠመን መሰኻኽርን መዝግብ፣ ስእሊ ወይ ስክሪንሾት ኣብ ውሑስ ቦታ (ከም እሙን ሰብ ወይ ዝተመስጠረ መዝገብ) ኣቐምጥ። መርትዖ ንምእካብ ፈጺምኪ ንርእስኺ ኣብ ሓደጋ ኣይተእትዊ።\n2. ኣብ ሆስፒታል / ማእከል ሓደ-መስኮት (OSC): ምስጢራዊ ሕክምናዊ ክንክን፣ ኣብ ውሽጢ ክሊኒካዊ ግዜ እንተሃልዩ PEP/EC፣ ከምኡውን ናይ ሕክምና ምስክር ወረቐት (ክትከሲ እንተመሪጽኪ ሕጋዊ ጉዳይ ክድግፍ ዝኽእል) ትረኽቢ። ንሕክምናዊ ክንክን ወረቐት ፖሊስ ኣየድልን።\n3. ኣብ ፖሊስ (ክፍሊ ሓለዋ ደቂ ኣንስትዮን ቆልዑን / WCPU): ቃል ክትህቢ፣ ሰበይቲ ኣባል ፖሊስ ክትሓቲን ናብ OSC ወይ ዓቃቢ ሕጊ ክትለኣኺ ክትሓቲን ትኽእሊ። ነቲ በዳሊ በይንኺ ክትገጥምዮ የብልክን።\n4. ኣብ ቤት ፍርዲ / ሕጋዊ ሓገዝ: ዓቃቢ ሕጊ ክሲ ገበን ይሕዝ፤ ንጉዳያት ስድራቤት፣ ቀለብ ወይ ሓላፍነት ቆልዑ ብEWLA (7711) ወይ ብማእከላት ሕጋዊ ሓገዝ ዩኒቨርሲቲታት ነጻ ሕጋዊ ሓገዝ ይርከብ።",
+      "so": "1. Diiwaangelinta badbaadada leh: Haddii ay ammaan tahay, qor taariikhaha, waqtiyada, waxa dhacay, markhaatiyaasha, oo sawirrada ama screenshots-ka ku hayso meel ammaan ah (sida qof la aamini karo ama xusuus-qor sir ah). Weligaa naftaada khatar ha gelin si aad caddayn u ururiso.\n2. Isbitaalka / Xarunta Hal-Joojinta (OSC): Waxaad heshaa daryeel caafimaad oo qarsoodi ah, PEP/EC haddii aad ku jirto waqtiga daaweynta, iyo shahaado caafimaad (taasoo taageeri karta kiis sharci ah haddii aad doorato inaad dacwayso). Warqad booliis looma baahna daryeelka caafimaadka.\n3. Booliiska (Qaybta Ilaalinta Haweenka & Carruurta / WCPU): Waxaad bixin kartaa warbixin, waxaad codsan kartaa sarkaal dumar ah, waxaadna codsan kartaa in laguu gudbiyo OSC ama xeer-ilaaliye. Kuma qasbanid inaad kaligaa wajahdo qofka waxyeellada geystay.\n4. Maxkamadda / Gargaarka Sharciga: Xeer-ilaaliyaha guud ayaa qaada dacwadaha ciqaabta; arrimaha qoyska, biilka, ama haynta carruurta, gargaar sharci oo bilaash ah ayaa laga heli karaa EWLA (7711) ama xarumaha gargaarka sharciga ee jaamacadaha."
+    }
+  },
+  {
+    "id": "GUIDE-C2-CONSTITUTION-GAPS",
+    "external_ref": "GUIDE-C2-CONSTITUTION-GAPS",
+    "title": "FDRE Constitution (Art. 34 & 35) and Known Gaps in Ethiopian GBV Law",
+    "category": "legal",
+    "local_or_imported": "local",
+    "source_type": "curated",
+    "status": "published",
+    "publisher": "FDRE Constitution (1995) & Ethiopian Legal Review",
+    "source_provenance": "FDRE Constitution (1995) & Ethiopian Legal Review",
+    "year": "2025",
+    "version": "1.0",
+    "source_url": "https://response.reliefweb.int/ethiopia/gender-based-violence-aor",
+    "license": "Public legal information",
+    "review_status": "unreviewed",
+    "last_checked_date": "2026-12-04",
+    "tags": [
+      "playbook",
+      "C2",
+      "constitution",
+      "legal_gaps",
+      "marital_rape",
+      "ethiopia"
+    ],
+    "contacts": [
+      {
+        "label": "EWLA Toll-Free Hotline",
+        "number": "7711"
+      }
+    ],
+    "external_links": [
+      {
+        "label": "Ethiopia GBV Working Group Portal",
+        "url": "https://response.reliefweb.int/ethiopia/gender-based-violence-aor",
+        "lang": "en",
+        "format": "Portal"
+      }
+    ],
+    "translation_review_status": {
+      "en": "unreviewed",
+      "am": "unreviewed",
+      "om": "draft",
+      "ti": "draft",
+      "so": "draft"
+    },
+    "title_i18n": {
+      "en": "FDRE Constitution (Art. 34 & 35) and Known Gaps in Ethiopian GBV Law",
+      "am": "የኢፌዴሪ ሕገ-መንግሥት (አንቀጽ 34 እና 35) እና በሕጉ ውስጥ ያሉ ክፍተቶች",
+      "om": "Heera Mootummaa FDRE (Kwt. 34 fi 35) fi Hanqinaalee Beekamoo Seera GBV Itoophiyaa Keessa Jiran",
+      "ti": "ሕገ-መንግስቲ ፌ.ዴ.ሪ.ኢ (ዓንቀጽ 34ን 35ን)ን ኣብ ሕጊ GBV ኢትዮጵያ ዘለዉ ዝፍለጡ ክፍተታትን",
+      "so": "Dastuurka FDRE (Qod. 34 & 35) iyo Goldaloolooyinka La Yaqaan ee Sharciga GBV ee Itoobiya"
+    },
+    "summary_i18n": {
+      "en": "Constitutional protections under Art. 34 and Art. 35, and honest explanation of legal gaps regarding marital rape and civil protection orders in Ethiopia.",
+      "am": "በሕገ-መንግሥቱ አንቀጽ 34 እና 35 ስር ያሉ መብቶች እና በጋብቻ ውስጥ የሚፈጸም አስገድዶ መድፈርና የጥበቃ ትዕዛዝ ላይ ያሉ የሕግ ክፍተቶች።",
+      "om": "Mirgoota heera mootummaa Kwt. 34 fi Kwt. 35 jalatti eegaman, fi ibsa dhugaa hanqinaalee seeraa gudeeddii gaa'ela keessaa fi ajaja eegumsaa siivilii Itoophiyaa ilaalchisee jiran.",
+      "ti": "ብመሰረት ዓንቀጽ 34ን ዓንቀጽ 35ን ዝተሓለዉ ሕገ-መንግስታዊ መሰላት፣ ከምኡውን ብዛዕባ ኣብ ሓዳር ዝግበር ምዕማጽን ሲቪላዊ ትእዛዛት ሓለዋን ኣብ ኢትዮጵያ ዘለዉ ሕጋዊ ክፍተታት ሓቀኛ መብርሂ።",
+      "so": "Xuquuqda dastuuriga ah ee ku hoos jirta Qod. 34 iyo Qod. 35, iyo sharaxaad daacad ah oo ku saabsan goldaloolooyinka sharciga ee la xiriira kufsiga guurka dhexdiisa iyo amarada ilaalinta madaniga ah ee Itoobiya."
+    },
+    "body_i18n": {
+      "en": "1. Constitutional rights: Under the FDRE Constitution, Article 34 protects equal rights in marriage and personal consent to marry, and Article 35 guarantees women equal rights, protection from harmful traditional practices, and equality in property and employment.\n2. Honest legal gaps to know: While physical domestic violence, abduction, and FGM/C are criminalized under the 2004 Criminal Code, Ethiopian law currently has notable gaps:\n- Marital rape is not explicitly criminalized as a standalone offense in the 2004 Criminal Code (though related physical assault or injury may still be prosecuted).\n- Ethiopia does not yet have a standalone, fast-track civil protection/restraining-order statute specifically for domestic violence.\n3. Legal help: Because options vary by facts and region, speak with a qualified lawyer or call EWLA toll-free at 7711 for general legal aid and case guidance. This is general information, not legal advice.",
+      "am": "1. ሕገ-መንግሥታዊ መብቶች፦ በኢፌዴሪ ሕገ-መንግሥት አንቀጽ 34 በጋብቻ ውስጥ እኩል መብትና በፈቃድ መጋባትን ይጠብቃል፤ አንቀጽ 35 ደግሞ የሴቶችን እኩልነት፣ ከጎጂ ልማዳዊ ድርጊቶች መጠበቅን እና የንብረትና የስራ እኩልነትን ያረጋግጣል።\n2. በሕጉ ውስጥ ያሉ ክፍተቶች፦\n- በ2004 የወንጀል ሕግ ውስጥ በጋብቻ ውስጥ የሚፈጸም አስገድዶ መድፈር በተናጠል ወንጀል ተደርጎ በግልጽ አልተደነገገም (ይሁን እንጂ የአካል ጉዳት ወይም ድብደባ በወንጀል ሊያስጠይቅ ይችላል)።\n- ለቤት ውስጥ ጥቃት ፈጣን የሲቪል ጥበቃ/የመራቅ ትዕዛዝ (civil protection order) የሚሰጥ ራሱን የቻለ ሕግ እስካሁን የለም።\n3. የሕግ ድጋፍ፦ ለዝርዝር ሁኔታዎ ነፃ የሕግ ምክር ለማግኘት 7711 (EWLA) ይደውሉ። ይህ አጠቃላይ መረጃ እንጂ የሕግ ምክር አይደለም።",
+      "om": "1. Mirgoota Heera Mootummaa: Heera Mootummaa FDRE jalatti, Keewwanni 34 mirga walqixxummaa gaa'ela keessaa fi hayyama dhuunfaa fuudhaa fi heerumaa eega; Keewwanni 35 immoo mirga walqixxummaa dubartootaa, eegumsa gochoota duudhaa miidhaa geessisan irraa, fi walqixxummaa qabeenyaa fi hojii ni mirkaneessa.\n2. Hanqinaalee seeraa dhugaa beekamuu qaban: Miidhaan qaamaa maatii keessaa, butiin fi FGM/C Seera Yakkaa bara 2004 jalatti yakka ta'anis, seerri Itoophiyaa yeroo ammaa hanqinaalee mul'atoo qaba:\n- Gudeeddiin gaa'ela keessaa (marital rape) Seera Yakkaa bara 2004 keessatti ifatti akka yakka kophaa isaatti hin tumamne (ta'us miidhaan qaamaa ykn haleellaan walqabate himatamuu ni danda'a).\n- Itoophiyaan ammallee seera addaa fi ariifachiisaa ajaja eegumsaa siivilii/dhihoo dhorkuu (civil protection/restraining-order statute) miidhaa maatii keessaatiif qofa qophaa'e hin qabdu.\n3. Deeggarsa seeraa: Filannoowwan haala dhimmichaa fi naannoo irratti waan garaagarummaa qabaniif, abukaatoo ga'umsa qabu waliin haasa'i ykn deeggarsa seeraa waliigalaa fi qajeelfama dhimmaatiif bilbila bilisaa EWLA 7711 bilbili. Kun odeeffannoo waliigalaati malee gorsa seeraa miti.",
+      "ti": "1. ሕገ-መንግስታዊ መሰላት: ብመሰረት ሕገ-መንግስቲ ፌ.ዴ.ሪ.ኢ፣ ዓንቀጽ 34 ኣብ ሓዳር ማዕረ መሰላትን ንምምርዓው ውልቃዊ ፍቓድን ይሕሉ፤ ዓንቀጽ 35 ከኣ ማዕረ መሰላት ደቂ ኣንስትዮ፣ ካብ ጎዳእቲ ባህላዊ ልምድታት ሓለዋ፣ ከምኡውን ኣብ ንብረትን ስራሕን ማዕርነት የረጋግጽ።\n2. ክፍለጡ ዝግብኦም ሓቀኛ ሕጋዊ ክፍተታት: ኣብ ውሽጢ ገዛ ዝግበር ኣካላዊ ዓመጽ፣ ጭውያን FGM/Cን ብሕጊ ገበን 2004 ገበን ኮይኖም እኳ እንተተደንገጉ፣ ሕጊ ኢትዮጵያ ኣብዚ እዋን ዝርኣዩ ክፍተታት ኣለውዎ:\n- ኣብ ውሽጢ ሓዳር ዝግበር ምዕማጽ (marital rape) ኣብ ሕጊ ገበን 2004 ከም ርእሱ ዝኸኣለ ገበን ብግልጺ ኣይተደንገገን (ምስኡ ዝተኣሳሰር ኣካላዊ መጥቃዕቲ ወይ ጉድኣት ግን ክኽሰስ ይኽእል እዩ)።\n- ኢትዮጵያ ገና ብፍሉይ ንዘቤታዊ ዓመጽ ዝውዕል ርእሱ ዝኸኣለን ቅልጡፍን ናይ ሲቪል ሓለዋ/ምኽልካል ትእዛዝ (civil protection/restraining-order) ሕጊ የብላን።\n3. ሕጋዊ ሓገዝ: ኣማራጺታት ብፍጻመን ብክልልን ስለዝፈላለዩ፣ ምስ ብቑዕ ጠበቓ ተዘራረቡ ወይ ንሓፈሻዊ ሕጋዊ ሓገዝን መምርሒ ጉዳይን ብነጻ መስመር EWLA ናብ 7711 ደውሉ። እዚ ሓፈሻዊ ሓበሬታ እዩ እምበር ሕጋዊ ምኽሪ ኣይኮነን።",
+      "so": "1. Xuquuqda dastuuriga ah: Sida ku cad Dastuurka FDRE, Qodobka 34 wuxuu ilaaliyaa xuquuqda siman ee guurka iyo oggolaanshaha shakhsi ahaaneed ee guurka, Qodobka 35-na wuxuu dammaanad qaadayaa xuquuqda siman ee haweenka, ka ilaalinta dhaqamada soo jireenka ah ee waxyeellada leh, iyo sinnaanta hantida iyo shaqada.\n2. Goldaloolooyinka sharciga ee daacadda ah ee la ogaado: In kasta oo rabshadaha jireed ee qoyska, afduubka, iyo FGM/C ay dembi ka yihiin Xeerka Ciqaabta ee 2004, sharciga Itoobiya wuxuu hadda leeyahay goldaloolooyin muuqda:\n- Kufsiga guurka dhexdiisa si cad looguma dejin dembi gooni ah Xeerka Ciqaabta ee 2004 (inkastoo weerarada jireed ama dhaawacyada la xiriira weli la dacwayn karo).\n- Itoobiya weli ma laha sharci madax-bannaan oo degdeg ah oo loogu talagalay amarada ilaalinta/celinta madaniga ah (civil protection/restraining order) oo gaar u ah rabshadaha qoyska.\n3. Gargaarka sharciga: Maadaama xulashooyinku ku kala duwan yihiin xaqiiqooyinka iyo gobolka, la hadal qareen aqoon leh ama wac EWLA lacag la'aan lambarka 7711 si aad u hesho gargaar sharci oo guud iyo hagid kiis. Tani waa macluumaad guud, ma aha talo sharci."
+    }
+  },
+  {
+    "id": "GUIDE-C12-CHILDREN",
+    "external_ref": "GUIDE-C12-CHILDREN",
+    "title": "Children & Adolescents: Recognizing Harm & Child-Friendly Support",
+    "category": "social",
+    "local_or_imported": "local",
+    "source_type": "curated",
+    "status": "published",
+    "publisher": "MoWSA/UNFPA 2025 GBV Case Management Guideline & FDRE Criminal Code",
+    "source_provenance": "MoWSA/UNFPA 2025 GBV Case Management Guideline & FDRE Criminal Code",
+    "year": "2025",
+    "version": "1.0",
+    "source_url": "https://response.reliefweb.int/ethiopia/gender-based-violence-aor",
+    "license": "Public child-protection guidance",
+    "review_status": "unreviewed",
+    "last_checked_date": "2026-12-04",
+    "tags": [
+      "playbook",
+      "C12",
+      "children",
+      "adolescents",
+      "child_protection",
+      "ethiopia"
+    ],
+    "contacts": [
+      {
+        "label": "EWLA Toll-Free Hotline",
+        "number": "7711"
+      },
+      {
+        "label": "Emergency Ambulance",
+        "number": "907"
+      }
+    ],
+    "external_links": [
+      {
+        "label": "Ethiopia GBV Working Group Portal",
+        "url": "https://response.reliefweb.int/ethiopia/gender-based-violence-aor",
+        "lang": "en",
+        "format": "Portal"
+      }
+    ],
+    "translation_review_status": {
+      "en": "unreviewed",
+      "am": "unreviewed",
+      "om": "draft",
+      "ti": "draft",
+      "so": "draft"
+    },
+    "title_i18n": {
+      "en": "Children & Adolescents: Recognizing Harm & Child-Friendly Support",
+      "am": "ህፃናት እና ወጣቶች፦ ጉዳትን መለየት እና ለህፃናት ተስማሚ ድጋፍ",
+      "om": "Daa'immanii fi Dargaggoota: Miidhaa Beekuu fi Deeggarsa Daa'immanii Mijataa Ta'e",
+      "ti": "ቆልዑን መንእሰያትን: ጉድኣት ምልላይን ንቆልዑ ምቹእ ዝኾነ ደገፍን",
+      "so": "Carruurta & Dhallinyarada: Aqoonsiga Waxyeellada & Taageerada Ku Habboon Carruurta"
+    },
+    "summary_i18n": {
+      "en": "How to recognize signs of abuse in a child or adolescent, protect their privacy (no identifying details), and reach child-friendly reporting and medical services.",
+      "am": "በህፃናት ወይም ወጣቶች ላይ የሚደርስ ጥቃትን መለየት፣ ግላዊነታቸውን መጠበቅ እና ለህፃናት ተስማሚ የሕክምናና የሪፖርት አገልግሎቶችን ማግኘት።",
+      "om": "Mallattoolee miidhaa daa'ima ykn dargaggeessa irratti akkamitti akka adda baasan, iccitii isaanii eeguu (bal'ina adda baasu osoo hin kennin), fi tajaajila gabaasaa fi yaalaa daa'immanii mijataa bira gahuu.",
+      "ti": "ምልክታት መጥቃዕቲ ኣብ ቆልዓ ወይ መንእሰይ ከመይ ከም እተለሊ፣ ምስጢራውነቶም ምሕላው (መንነት ዘፍልጥ ዝርዝር ከይተዋህበ)፣ ከምኡውን ናብ ቆልዑ ምቹእ ኣገልግሎት ጸብጻብን ሕክምናን ምብጻሕ።",
+      "so": "Sida loo aqoonsado calaamadaha xadgudubka ee ilmo ama dhallinyaro, ilaalinta asturnaantooda (iyadoo aan la bixin faahfaahin aqoonsi), iyo gaarista adeegyada warbixinta iyo caafimaadka ee carruurta ku habboon."
+    },
+    "body_i18n": {
+      "en": "1. Recognizing signs: Sudden fear of a person or place, unexplained injuries, withdrawal, nightmares, or running away can signal harm to a child or adolescent.\n2. Child-safe privacy: Never share a child's full name, school, or exact location in unencrypted chats or public forums.\n3. Where to get help: If a child is in immediate danger, contact 991 or 907 (ambulance). For child-friendly medical and psychosocial care, go to a One-Stop Center or hospital. You can also report to a Police Women & Children Protection Unit (WCPU), local Women & Social Affairs office, or call 7711 (EWLA) for guidance.",
+      "am": "1. ምልክቶችን መለየት፦ ድንገተኛ ፍርሃት፣ ያልተገለጹ ጉዳቶች፣ ከሰው መገለል ወይም ከቤት መሸሽ በህፃናት ላይ የሚደርስ ጉዳት ምልክቶች ሊሆኑ ይችላሉ።\n2. የህፃናት ደህንነትና ግላዊነት፦ የህፃኑን ሙሉ ስም፣ ትምህርት ቤት ወይም ትክክለኛ አድራሻ በግልጽ መልዕክቶች ላይ አያጋሩ።\n3. እርዳታ የት ይገኛል?፦ አስቸኳይ አደጋ ካለ 991 ወይም 907 ይደውሉ። ለህፃናት ተስማሚ ሕክምና ወደ One-Stop Center/ሆስፒታል፣ የፖሊስ የሴቶችና ህፃናት ጥበቃ ክፍል፣ የሴቶችና ማህበራዊ ጉዳይ ቢሮ ወይም 7711 (EWLA) ማግኘት ይችላሉ።",
+      "om": "1. Mallattoolee beekuu: Sodaan tasa nama ykn iddoo tokkoof qaban, madaan hin ibsamne, ofitti gammaduu dhabuu/kophaa ta'uu, abjuun sodaachuu, ykn mana irraa baduun miidhaa daa'ima ykn dargaggeessa irra gahaa jiru agarsiisuu danda'a.\n2. Iccitii nageenya daa'imaa: Haala iccitii hin qabne ykn waltajjii uummataa irratti gonkumaa maqaa guutuu daa'imaa, mana barumsaa ykn bakka sirrii hin qoodin.\n3. Gargaarsa eessaa argatu: Yoo daa'imni balaa hatattamaa keessa jiraate, 991 ykn 907 (ambulaansii) bilbili. Kunuunsa yaalaa fi xiin-sammuu daa'immanii mijataa argachuuf gara Wiirtuu One-Stop ykn hospitaalaa deemi. Akkasumas Kutaa Eegumsa Dubartootaa fi Daa'immanii Poolisii (WCPU), waajjira Dhimma Dubartootaa fi Hawaasummaa naannootti gabaasuu, ykn qajeelfamaaf 7711 (EWLA) bilbiluu dandeessa.",
+      "ti": "1. ምልክታት ምልላይ: ሃንደበታዊ ፍርሒ ናይ ሓደ ሰብ ወይ ቦታ፣ መብርሂ ዘይብሉ መጉዳእቲ፣ ምግላል፣ ሕማቕ ሕልምታት ወይ ካብ ገዛ ምህዳም ኣብ ቆልዓ ወይ መንእሰይ ጉድኣት ከም ዘሎ ክሕብር ይኽእል።\n2. ንቆልዓ ውሑስ ምስጢራውነት: ኣብ ዘይተመስጠረ ዝርርባት ወይ ህዝባዊ መድረኻት ፈጺምኩም ምሉእ ስም፣ ቤት ትምህርቲ ወይ ልክዕ ቦታ ናይ ቆልዓ ኣይተካፍሉ።\n3. ሓገዝ ኣበይ ይርከብ: ቆልዓ ኣብ ቀጥታዊ ሓደጋ እንተሃልዩ፣ ናብ 991 ወይ 907 (ኣምቡላንስ) ደውሉ። ንቆልዑ ምቹእ ሕክምናውን ስነ-ኣእምሮኣውን ክንክን ንምርካብ ናብ ማእከል ሓደ-መስኮት (OSC) ወይ ሆስፒታል ኪዱ። ከምኡውን ናብ ናይ ፖሊስ ክፍሊ ሓለዋ ደቂ ኣንስትዮን ቆልዑን (WCPU)፣ ናይ ከባቢ ቤት ጽሕፈት ደቂ ኣንስትዮን ማሕበራዊ ጉዳይን ክትሕብሩ ወይ ንምኽሪ ናብ 7711 (EWLA) ክትድውሉ ትኽእሉ።",
+      "so": "1. Aqoonsiga calaamadaha: Cabsi degdeg ah oo qof ama meel laga qabo, dhaawacyo aan la sharaxin, go'doon, riyooyin cabsi leh, ama ka cararida guriga ayaa muujin kara waxyeello soo gaarta ilmo ama dhallinyaro.\n2. Asturnaanta badbaadada leh ee ilmaha: Weligaa ha ku wadaagin sheekooyinka aan qarsoodiga ahayn ama goobaha dadweynaha magaca buuxa ee ilmaha, dugsiga, ama goobta saxda ah.\n3. Xagee laga helaa caawimo: Haddii ilmuhu ku jiro khatar degdeg ah, la xiriir 991 ama 907 (ambalaas). Daryeel caafimaad iyo nafsi ah oo carruurta ku habboon, tag Xarunta Hal-Joojinta (OSC) ama isbitaal. Waxaad sidoo kale u sheegi kartaa Qaybta Ilaalinta Haweenka & Carruurta ee Booliiska (WCPU), xafiiska Arrimaha Haweenka & Bulshada ee deegaanka, ama wac 7711 (EWLA) si aad u hesho hagid."
+    }
+  }
+]

@@ -1,0 +1,1654 @@
+{
+  "generated_at": "2026-12-02T13:36:33.782822+00:00",
+  "total_resources": 49,
+  "status_counts": {
+    "downloaded_html": 22,
+    "downloaded_pdf": 21,
+    "excluded_not_recommended": 3,
+    "http_error": 6,
+    "request_error": 23,
+    "scribd_login_gated": 2,
+    "skipped_reference_only": 15
+  },
+  "resources": [
+    {
+      "id": "R01",
+      "title": "National GBV Case Management Guideline (2025)",
+      "primary_category": "C1",
+      "secondary_categories": "C6;C10;C12;C14",
+      "origin": "Local",
+      "jurisdiction": "Ethiopia",
+      "publisher": "MoWSA;UNFPA;NCA;EngenderHealth",
+      "year": "2025",
+      "languages": "EN",
+      "license": "not stated",
+      "reliability_tier": "A",
+      "currency": "Current",
+      "suitability": "(ii) Chatbot KB",
+      "confidence": "HIGH",
+      "fetches": [
+        {
+          "url": "https://response.reliefweb.int/ethiopia/gender-based-violence-aor",
+          "final_url": "https://response.reliefweb.int/ethiopia/gender-based-violence-aor",
+          "status": "downloaded_html",
+          "http_status": 200,
+          "bytes": 111556,
+          "sha256": "f1a147dd0505ed0bbfc75b4a6167f7b1f7b3ca374da2c08bbfce81bf94f2048e",
+          "extracted_chars": 4577,
+          "discovered_pdf_links": [
+            "https://dhsprogram.com/pubs/pdf/PR163/PR163.pdf",
+            "https://www.gbvims.com/wp/wp-content/uploads/Interagency-GBV-Case-Management-Guidelines_Final_2017_HighResEn.pdf"
+          ],
+          "file_path": "raw_guidelines\\files\\R01_1.html",
+          "text_path": "raw_guidelines\\extracted\\R01_1.txt"
+        },
+        {
+          "url": "https://ethiopia.unfpa.org/en/news/ethiopia-launches-national-gbv-case-management-guideline-strengthen-survivor-centered-care",
+          "status": "request_error",
+          "error": "ConnectTimeout: "
+        },
+        {
+          "url": "https://www.scribd.com/document/1028030353/Final-GBV-CM-Guideline-September-2025-4",
+          "status": "scribd_login_gated",
+          "note": "Requires official MoWSA/UNFPA direct PDF in Batch 3."
+        }
+      ]
+    },
+    {
+      "id": "R02",
+      "title": "National Standard Operating Procedures (SOPs) for GBV Prevention, Risk Mitigation, and Response in Ethiopia (2024)",
+      "primary_category": "C1",
+      "secondary_categories": "C6;C9;C10;C12;C14",
+      "origin": "Local",
+      "jurisdiction": "Ethiopia",
+      "publisher": "MoWSA;UNFPA",
+      "year": "2024",
+      "languages": "EN",
+      "license": "not stated",
+      "reliability_tier": "A",
+      "currency": "Current",
+      "suitability": "(ii) Chatbot KB",
+      "confidence": "HIGH",
+      "fetches": [
+        {
+          "url": "https://response.reliefweb.int/ethiopia/gender-based-violence-aor",
+          "final_url": "https://response.reliefweb.int/ethiopia/gender-based-violence-aor",
+          "status": "downloaded_html",
+          "http_status": 200,
+          "bytes": 111556,
+          "sha256": "f1a147dd0505ed0bbfc75b4a6167f7b1f7b3ca374da2c08bbfce81bf94f2048e",
+          "extracted_chars": 4577,
+          "discovered_pdf_links": [
+            "https://dhsprogram.com/pubs/pdf/PR163/PR163.pdf",
+            "https://www.gbvims.com/wp/wp-content/uploads/Interagency-GBV-Case-Management-Guidelines_Final_2017_HighResEn.pdf"
+          ],
+          "file_path": "raw_guidelines\\files\\R02_1.html",
+          "text_path": "raw_guidelines\\extracted\\R02_1.txt"
+        },
+        {
+          "url": "https://www.scribd.com/document/833007057/Final-National-GBV-SOPs-June-2024-cover-page-included",
+          "status": "scribd_login_gated",
+          "note": "Requires official MoWSA/UNFPA direct PDF in Batch 3."
+        }
+      ]
+    },
+    {
+      "id": "R03",
+      "title": "Ethiopia GBV Pocket Guide: How to Support Survivors When a GBV Actor Is Not Available",
+      "primary_category": "C1",
+      "secondary_categories": "C4;C13;C14",
+      "origin": "Local_Adaptation",
+      "jurisdiction": "Ethiopia",
+      "publisher": "MoWCY(MoWSA);UNICEF;UN Women;UNFPA",
+      "year": "2021",
+      "languages": "EN;AM;OM;TI;SO (Afar unretrieved)",
+      "license": "not stated",
+      "reliability_tier": "A",
+      "currency": "Possibly outdated",
+      "suitability": "(i) In-app guide & Chatbot KB",
+      "confidence": "HIGH",
+      "fetches": [
+        {
+          "url": "https://reliefweb.int/report/ethiopia/ethiopia-how-support-survivors-gender-based-violence-when-gbv-actor-not-available",
+          "final_url": "https://reliefweb.int/report/ethiopia/ethiopia-how-support-survivors-gender-based-violence-when-gbv-actor-not-available",
+          "status": "downloaded_html",
+          "http_status": 200,
+          "bytes": 129648,
+          "sha256": "b9ce3eb9bcebab0ba081e8c53f4b2e2e1d6f34235aa821808a108f9f159a006f",
+          "extracted_chars": 3532,
+          "discovered_pdf_links": [
+            "https://reliefweb.int/attachments/f6d00ebe-8ae6-3064-a212-8750bea00973/How%20to%20support%20survivors%20of%20gender-based%20violence%20when%20a%20GBV%20actor%20is%20not%20available%20in%20your%20area%20-%20A%20step-by-step%20pocket%20guide%20for%20humanitarian%20practitioners.pdf",
+            "https://reliefweb.int/attachments/cd72aead-c7dd-3c35-9f5e-d495c14b11a0/How%20to%20support%20survivors%20of%20gender-based%20violence%20when%20a%20GBV%20actor%20is%20not%20available%20in%20your%20area%20-%20A%20step-by-step%20pocket%20guide%20for%20humanitarian%20practitioners%20%5BAM%5D.pdf",
+            "https://reliefweb.int/attachments/fc03ead8-0326-3e8c-8e97-db82194e8366/How%20to%20support%20survivors%20of%20gender-based%20violence%20when%20a%20GBV%20actor%20is%20not%20available%20in%20your%20area%20-%20A%20step-by-step%20pocket%20guide%20for%20humanitarian%20practitioners%20%5BOM%5D.pdf",
+            "https://reliefweb.int/attachments/de1856d6-95dd-3500-8190-1321da91c43e/How%20to%20support%20survivors%20of%20gender-based%20violence%20when%20a%20GBV%20actor%20is%20not%20available%20in%20your%20area%20-%20A%20step-by-step%20pocket%20guide%20for%20humanitarian%20practitioners%20%5BSO%5D.pdf",
+            "https://reliefweb.int/attachments/5e322daf-9fd0-3f5f-bb6c-386231395905/How%20to%20support%20survivors%20of%20gender-based%20violence%20when%20a%20GBV%20actor%20is%20not%20available%20in%20your%20area%20-%20A%20step-by-step%20pocket%20guide%20for%20humanitarian%20practitioners%20%5BTI%5D.pdf"
+          ],
+          "file_path": "raw_guidelines\\files\\R03_1.html",
+          "text_path": "raw_guidelines\\extracted\\R03_1.txt"
+        },
+        {
+          "url": "https://gbvguidelines.org/wp/wp-content/uploads/2021/06/GBV-Pocket-Guide-Amharic.pdf",
+          "status": "request_error",
+          "error": "ReadTimeout: "
+        },
+        {
+          "url": "https://gbvguidelines.org/wp/wp-content/uploads/2021/06/GBV-Pocket-Guide-Oromifa.pdf",
+          "status": "downloaded_pdf",
+          "http_status": 200,
+          "bytes": 1944822,
+          "sha256": "222dfffa2aeb6d31bec33f62554f2d2b94b3f752769520ee95d0f24b9988016e",
+          "page_count": 33,
+          "extracted_chars": 47875,
+          "file_path": "raw_guidelines\\files\\R03_3.pdf",
+          "text_path": "raw_guidelines\\extracted\\R03_3.txt"
+        },
+        {
+          "url": "https://gbvguidelines.org/wp/wp-content/uploads/2021/07/GBV-Pocket-Guide-Tigrinya.pdf",
+          "status": "request_error",
+          "error": "ReadTimeout: "
+        },
+        {
+          "url": "https://gbvguidelines.org/wp/wp-content/uploads/2021/07/GBV-Pocket-Guide-Somali.pdf",
+          "status": "downloaded_pdf",
+          "http_status": 200,
+          "bytes": 1634820,
+          "sha256": "fe6b32cf77ad8ccf7f363ea9e9a19d07502707e3b0de6c5ea06367ea01076aed",
+          "page_count": 33,
+          "extracted_chars": 47578,
+          "file_path": "raw_guidelines\\files\\R03_5.pdf",
+          "text_path": "raw_guidelines\\extracted\\R03_5.txt"
+        },
+        {
+          "url": "https://reliefweb.int/attachments/f6d00ebe-8ae6-3064-a212-8750bea00973/How%20to%20support%20survivors%20of%20gender-based%20violence%20when%20a%20GBV%20actor%20is%20not%20available%20in%20your%20area%20-%20A%20step-by-step%20pocket%20guide%20for%20humanitarian%20practitioners.pdf",
+          "status": "downloaded_pdf",
+          "http_status": 200,
+          "bytes": 1699337,
+          "sha256": "62459f9a0457dcc2737b143bc7f4aea29feb13dc43793457258836930529c4f8",
+          "page_count": 35,
+          "extracted_chars": 48066,
+          "file_path": "raw_guidelines\\files\\R03_att1.pdf",
+          "text_path": "raw_guidelines\\extracted\\R03_att1.txt"
+        },
+        {
+          "url": "https://reliefweb.int/attachments/cd72aead-c7dd-3c35-9f5e-d495c14b11a0/How%20to%20support%20survivors%20of%20gender-based%20violence%20when%20a%20GBV%20actor%20is%20not%20available%20in%20your%20area%20-%20A%20step-by-step%20pocket%20guide%20for%20humanitarian%20practitioners%20%5BAM%5D.pdf",
+          "status": "downloaded_pdf",
+          "http_status": 200,
+          "bytes": 1619178,
+          "sha256": "6d9865a0dfac9652a8379067f98a3b14e346504470f44c57693c805a183ab41f",
+          "page_count": 33,
+          "extracted_chars": 32004,
+          "file_path": "raw_guidelines\\files\\R03_att2.pdf",
+          "text_path": "raw_guidelines\\extracted\\R03_att2.txt"
+        },
+        {
+          "url": "https://reliefweb.int/attachments/fc03ead8-0326-3e8c-8e97-db82194e8366/How%20to%20support%20survivors%20of%20gender-based%20violence%20when%20a%20GBV%20actor%20is%20not%20available%20in%20your%20area%20-%20A%20step-by-step%20pocket%20guide%20for%20humanitarian%20practitioners%20%5BOM%5D.pdf",
+          "status": "request_error",
+          "error": "ConnectTimeout: "
+        },
+        {
+          "url": "https://reliefweb.int/attachments/de1856d6-95dd-3500-8190-1321da91c43e/How%20to%20support%20survivors%20of%20gender-based%20violence%20when%20a%20GBV%20actor%20is%20not%20available%20in%20your%20area%20-%20A%20step-by-step%20pocket%20guide%20for%20humanitarian%20practitioners%20%5BSO%5D.pdf",
+          "status": "downloaded_pdf",
+          "http_status": 200,
+          "bytes": 1640235,
+          "sha256": "f636b50220982ac2322223f0e52352cd984caf8baea451597a56157e2350ed99",
+          "page_count": 33,
+          "extracted_chars": 47578,
+          "file_path": "raw_guidelines\\files\\R03_att4.pdf",
+          "text_path": "raw_guidelines\\extracted\\R03_att4.txt"
+        },
+        {
+          "url": "https://reliefweb.int/attachments/5e322daf-9fd0-3f5f-bb6c-386231395905/How%20to%20support%20survivors%20of%20gender-based%20violence%20when%20a%20GBV%20actor%20is%20not%20available%20in%20your%20area%20-%20A%20step-by-step%20pocket%20guide%20for%20humanitarian%20practitioners%20%5BTI%5D.pdf",
+          "status": "downloaded_pdf",
+          "http_status": 200,
+          "bytes": 1615082,
+          "sha256": "6993e85f899116a6e4d6b2e69ab42e4401866bfa4d0c02c295d2eadb3c736ac7",
+          "page_count": 33,
+          "extracted_chars": 29603,
+          "file_path": "raw_guidelines\\files\\R03_att5.pdf",
+          "text_path": "raw_guidelines\\extracted\\R03_att5.txt"
+        }
+      ]
+    },
+    {
+      "id": "R04",
+      "title": "Ethiopia GBV Working Group / AoR Referral Pathways and Service Mappings (2020-2026)",
+      "primary_category": "C1",
+      "secondary_categories": "C6;C9;C12;C14",
+      "origin": "Local",
+      "jurisdiction": "Ethiopia (National & Regional)",
+      "publisher": "Ethiopia GBV WG (MoWSA);GBV AoR;UNFPA;Protection Cluster",
+      "year": "2026",
+      "languages": "EN;AM;OM",
+      "license": "not stated",
+      "reliability_tier": "A",
+      "currency": "Current (2024-2026) / Outdated (2020)",
+      "suitability": "(ii) Chatbot KB",
+      "confidence": "HIGH",
+      "fetches": [
+        {
+          "url": "https://response.reliefweb.int/ethiopia/gender-based-violence-aor",
+          "final_url": "https://response.reliefweb.int/ethiopia/gender-based-violence-aor",
+          "status": "downloaded_html",
+          "http_status": 200,
+          "bytes": 111556,
+          "sha256": "f1a147dd0505ed0bbfc75b4a6167f7b1f7b3ca374da2c08bbfce81bf94f2048e",
+          "extracted_chars": 4577,
+          "discovered_pdf_links": [
+            "https://dhsprogram.com/pubs/pdf/PR163/PR163.pdf",
+            "https://www.gbvims.com/wp/wp-content/uploads/Interagency-GBV-Case-Management-Guidelines_Final_2017_HighResEn.pdf"
+          ],
+          "file_path": "raw_guidelines\\files\\R04_1.html",
+          "text_path": "raw_guidelines\\extracted\\R04_1.txt"
+        },
+        {
+          "url": "https://reliefweb.int/report/ethiopia/gender-based-violence-referral-pathway",
+          "final_url": "https://reliefweb.int/report/ethiopia/gender-based-violence-referral-pathway",
+          "status": "downloaded_html",
+          "http_status": 200,
+          "bytes": 121072,
+          "sha256": "7ab70a3f934a6687b853c65d15bb013725da5b4ba92287fa31bc7c1d440b5fd8",
+          "extracted_chars": 2242,
+          "discovered_pdf_links": [
+            "https://reliefweb.int/attachments/1e87a537-9a6c-428b-89bd-22c12df0cd54/Mekele%20GBV%20Referral%20Pathway%28English%29%20%281%29.pdf"
+          ],
+          "file_path": "raw_guidelines\\files\\R04_2.html",
+          "text_path": "raw_guidelines\\extracted\\R04_2.txt"
+        },
+        {
+          "url": "https://reliefweb.int/report/ethiopia/updated-gbv-referral-pathway-tigray",
+          "final_url": "https://reliefweb.int/report/ethiopia/updated-gbv-referral-pathway-tigray",
+          "status": "downloaded_html",
+          "http_status": 200,
+          "bytes": 125671,
+          "sha256": "dd83b39b33bc0bdda9e61a7532010aa5226dd156049d3a1112598811998132af",
+          "extracted_chars": 6211,
+          "discovered_pdf_links": [
+            "https://reliefweb.int/attachments/0787eaf8-fae7-4149-8c8d-a3bcea1035d2/Updated%20GBV%20referral%20pathway%20Tigray.pdf"
+          ],
+          "file_path": "raw_guidelines\\files\\R04_3.html",
+          "text_path": "raw_guidelines\\extracted\\R04_3.txt"
+        },
+        {
+          "url": "https://reliefweb.int/report/ethiopia/ethiopia-west-guji-and-gedeo-gbv-referral-pathway-may-2020-enamom",
+          "final_url": "https://reliefweb.int/report/ethiopia/ethiopia-west-guji-and-gedeo-gbv-referral-pathway-may-2020-enamom",
+          "status": "downloaded_html",
+          "http_status": 200,
+          "bytes": 121666,
+          "sha256": "42b6506b1638d6e943c6700035e622ac11e5f54b300a12b564eff520dd515804",
+          "extracted_chars": 2930,
+          "discovered_pdf_links": [
+            "https://reliefweb.int/attachments/107093c3-9924-492c-b6a1-4e288c44bc38/west_guji_gbv_referral_pathway_gedeo_wguji_v4_20200520.pdf",
+            "https://reliefweb.int/attachments/b22ba3e9-ed20-478f-ba8f-cb2a309911f7/gedeo_zone_referral_pathway%20%281%29.pdf"
+          ],
+          "file_path": "raw_guidelines\\files\\R04_4.html",
+          "text_path": "raw_guidelines\\extracted\\R04_4.txt"
+        },
+        {
+          "url": "https://reliefweb.int/attachments/1e87a537-9a6c-428b-89bd-22c12df0cd54/Mekele%20GBV%20Referral%20Pathway%28English%29%20%281%29.pdf",
+          "status": "request_error",
+          "error": "ConnectTimeout: "
+        },
+        {
+          "url": "https://reliefweb.int/attachments/0787eaf8-fae7-4149-8c8d-a3bcea1035d2/Updated%20GBV%20referral%20pathway%20Tigray.pdf",
+          "status": "downloaded_pdf",
+          "http_status": 200,
+          "bytes": 767271,
+          "sha256": "b3828f6f5a4c951e6d693c8e85c082dde3b3da76debbedde938b03ccd60bc1d7",
+          "page_count": 5,
+          "extracted_chars": 26759,
+          "file_path": "raw_guidelines\\files\\R04_att2.pdf",
+          "text_path": "raw_guidelines\\extracted\\R04_att2.txt"
+        },
+        {
+          "url": "https://reliefweb.int/attachments/107093c3-9924-492c-b6a1-4e288c44bc38/west_guji_gbv_referral_pathway_gedeo_wguji_v4_20200520.pdf",
+          "status": "request_error",
+          "error": "ConnectTimeout: "
+        },
+        {
+          "url": "https://reliefweb.int/attachments/b22ba3e9-ed20-478f-ba8f-cb2a309911f7/gedeo_zone_referral_pathway%20%281%29.pdf",
+          "status": "request_error",
+          "error": "ConnectTimeout: "
+        }
+      ]
+    },
+    {
+      "id": "R05",
+      "title": "Standard Operating Procedure for the Response and Prevention of Sexual Violence in Ethiopia (2016)",
+      "primary_category": "C1",
+      "secondary_categories": "C9",
+      "origin": "Local",
+      "jurisdiction": "Ethiopia",
+      "publisher": "Federal Ministry of Health (FMOH)",
+      "year": "2016",
+      "languages": "EN",
+      "license": "not stated",
+      "reliability_tier": "A",
+      "currency": "Outdated (superseded by 2024 SOP)",
+      "suitability": "(iii) Reference only",
+      "confidence": "MEDIUM",
+      "fetches": [],
+      "skip_reason": "skipped_reference_only"
+    },
+    {
+      "id": "R06",
+      "title": "Constitution of the Federal Democratic Republic of Ethiopia (Proclamation No. 1/1995)",
+      "primary_category": "C2",
+      "secondary_categories": "C12;C5",
+      "origin": "Local",
+      "jurisdiction": "Ethiopia",
+      "publisher": "FDRE",
+      "year": "1995",
+      "languages": "AM;EN",
+      "license": "Public legislation (not stated)",
+      "reliability_tier": "A",
+      "currency": "Current",
+      "suitability": "(ii) Chatbot KB",
+      "confidence": "HIGH",
+      "fetches": [
+        {
+          "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1-1987.pdf",
+          "status": "request_error",
+          "error": "ReadTimeout: "
+        },
+        {
+          "url": "https://www.refworld.org/legal/legislation/natlegbod/1995/en/18206",
+          "status": "http_error",
+          "http_status": 403,
+          "content_type": "text/html; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "id": "R07",
+      "title": "The Criminal Code of the Federal Democratic Republic of Ethiopia (Proclamation No. 414/2004)",
+      "primary_category": "C2",
+      "secondary_categories": "C9;C12;C14",
+      "origin": "Local",
+      "jurisdiction": "Ethiopia",
+      "publisher": "FDRE",
+      "year": "2004",
+      "languages": "EN",
+      "license": "Public legislation (not stated)",
+      "reliability_tier": "A",
+      "currency": "Current",
+      "suitability": "(ii) Chatbot KB",
+      "confidence": "HIGH",
+      "fetches": [
+        {
+          "url": "https://www.wipo.int/wipolex/en/legislation/details/11359",
+          "final_url": "https://www.wipo.int/wipolex/en/legislation/details/11359",
+          "status": "downloaded_html",
+          "http_status": 200,
+          "bytes": 666183,
+          "sha256": "311656121c63dbb4fee164933455e958cde45365ad5e9b45e526cf456dc4ef96",
+          "extracted_chars": 582251,
+          "discovered_pdf_links": [
+            "https://wipolex-res.wipo.int/edocs/lexdocs/laws/en/et/et011en.pdf?last-modified=1323798406&Expires=1796218287&Signature=okMrklHHPFkt9B2afc50r1h9weov8lhWTN-2p7dRQTamA-6UPwCPdCc0xZ4iFLm6N1JWFUoqgwSY-NumX95VGth18gMV~s20bE7qe4em-HXQXqVVEaurQkUduJGzBws2oi2trlsyN3l2m2NRw4jVLBREG7xQhAfIjUSLbknF0Wj~dDDUqqn~3Vv2XgizW34fhMC73I7rNYXby7dXhzgYQriBvNq9bevqoyxuOhwJ1FeoX6DcpGyuFxN7-VUlJ~gvKffeq0At1pIaPPEc6qlK7B~DpwwcspI6pY-3MGpXkCVjnikh0MzAlgoXnEHpvKwYE7I--T9BrpSybm0-gxqjJQ__&Key-Pair-Id=K1QGBX7Y6FHYJN"
+          ],
+          "file_path": "raw_guidelines\\files\\R07_1.html",
+          "text_path": "raw_guidelines\\extracted\\R07_1.txt"
+        },
+        {
+          "url": "https://www.refworld.org/legal/legislation/natlegbod/2005/63782",
+          "status": "http_error",
+          "http_status": 403,
+          "content_type": "text/html; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "id": "R08",
+      "title": "The Revised Family Code (Proclamation No. 213/2000)",
+      "primary_category": "C2",
+      "secondary_categories": "C5;C12",
+      "origin": "Local",
+      "jurisdiction": "Federal Administrations (Addis Ababa & Dire Dawa only)",
+      "publisher": "FDRE",
+      "year": "2000",
+      "languages": "EN",
+      "license": "Public legislation (not stated)",
+      "reliability_tier": "A",
+      "currency": "Current",
+      "suitability": "(ii) Chatbot KB",
+      "confidence": "HIGH",
+      "fetches": [
+        {
+          "url": "https://faolex.fao.org/docs/pdf/eth208224.pdf",
+          "status": "downloaded_pdf",
+          "http_status": 200,
+          "bytes": 258965,
+          "sha256": "27f71c4e3f67d91bdeebd6360bf2af1284773b8f79ff86efecff7a8a738e9b42",
+          "page_count": 50,
+          "extracted_chars": 115192,
+          "file_path": "raw_guidelines\\files\\R08_1.pdf",
+          "text_path": "raw_guidelines\\extracted\\R08_1.txt"
+        },
+        {
+          "url": "https://www.refworld.org/legal/legislation/natlegbod/2000/73176",
+          "status": "http_error",
+          "http_status": 403,
+          "content_type": "text/html; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "id": "R09",
+      "title": "Labour Proclamation (Proclamation No. 1156/2019)",
+      "primary_category": "C2",
+      "secondary_categories": "C15;C5;C12",
+      "origin": "Local",
+      "jurisdiction": "Ethiopia (Private sector; excludes domestic workers & civil servants)",
+      "publisher": "FDRE",
+      "year": "2019",
+      "languages": "AM;EN",
+      "license": "Public legislation (not stated)",
+      "reliability_tier": "A",
+      "currency": "Current",
+      "suitability": "(ii) Chatbot KB",
+      "confidence": "HIGH",
+      "fetches": [
+        {
+          "url": "https://faolex.fao.org/docs/pdf/eth204430.pdf",
+          "status": "downloaded_pdf",
+          "http_status": 200,
+          "bytes": 3062607,
+          "sha256": "f90874876d91a70c13f6b7dbac3b09bf0f512a54bd1d9ef775acf658f3d4343f",
+          "page_count": 103,
+          "extracted_chars": 292352,
+          "file_path": "raw_guidelines\\files\\R09_1.pdf",
+          "text_path": "raw_guidelines\\extracted\\R09_1.txt"
+        },
+        {
+          "url": "https://natlex.ilo.org/dyn/natlex2/r/natlex/fe/details?p3_isn=109825",
+          "status": "http_error",
+          "http_status": 403,
+          "content_type": "text/html; charset=utf-8"
+        },
+        {
+          "url": "https://eplex.ilo.org/en/country-details/2019/ETH",
+          "status": "http_error",
+          "http_status": 403,
+          "content_type": "text/html; charset=utf-8"
+        }
+      ]
+    },
+    {
+      "id": "R10",
+      "title": "Computer Crime Proclamation (Proclamation No. 958/2016)",
+      "primary_category": "C2",
+      "secondary_categories": "C11",
+      "origin": "Local",
+      "jurisdiction": "Ethiopia",
+      "publisher": "FDRE",
+      "year": "2016",
+      "languages": "AM;EN",
+      "license": "Public legislation (not stated)",
+      "reliability_tier": "A",
+      "currency": "Current",
+      "suitability": "(ii) Chatbot KB",
+      "confidence": "HIGH",
+      "fetches": [
+        {
+          "url": "https://justice.gov.et/en/law/a-proclamation-to-provide-for-computer-crime/",
+          "final_url": "https://justice.gov.et/en/law/a-proclamation-to-provide-for-computer-crime/",
+          "status": "downloaded_html",
+          "http_status": 200,
+          "bytes": 159884,
+          "sha256": "afba0a8c42207e2961475be619eb11a327689264829e8bcca757ff2552771fbd",
+          "extracted_chars": 4837,
+          "discovered_pdf_links": [
+            "https://justice.gov.et/wp-content/uploads/2025/02/አዋጅ-ቁጥር-958-2008.pdf",
+            "https://justice.gov.et/wp-content/uploads/2025/02/አዋጅ-ቁጥር-760-2004.pdf",
+            "https://justice.gov.et/wp-content/uploads/2025/02/አዋጅ-ቁጥር-1205-2012.pdf",
+            "https://justice.gov.et/wp-content/uploads/2025/02/አዋጅ-ቁጥር-360-1995.pdf",
+            "https://justice.gov.et/wp-content/uploads/2025/02/አዋጅ-ቁጥር-746-2004.pdf",
+            "https://justice.gov.et/wp-content/uploads/2025/02/አዋጅ-ቁጥር-364-1995.pdf",
+            "https://justice.gov.et/wp-content/uploads/2025/03/አዋጅ-ቁጥር-547-1999.pdf",
+            "https://justice.gov.et/wp-content/uploads/2021/02/Network-Data-Center-Computer-and-Related-Equipment-Maintenance-and-Pre-Maintenance-Service-Provision-Directive-No.-7192013.pdf",
+            "https://justice.gov.et/wp-content/uploads/2020/12/Pharmaceutical-Retail-Trade-Organizations-Certification-and-Supervision-Model-Directive-No.-349-2013.pdf",
+            "https://justice.gov.et/wp-content/uploads/2012/12/Information-and-Communication-Technology-Asset-Security-and-Usage-Directive-No.-709-2013.pdf",
+            "https://justice.gov.et/wp-content/uploads/2020/12/Insurance-Corporate-Governance-Directive-No.-188-2020.pdf",
+            "https://justice.gov.et/wp-content/uploads/2017/04/Assessment-and-Verification-of-Professional-Competency-for-Small-and-Medium-Scale-Construction-Industry-Professionals-in-the-Building-Construction-Sub-Sector-Directive-No.-696-2013.pdf",
+            "https://justice.gov.et/wp-content/uploads/2019/06/Bank-Corporate-Governance-Directive-No.-607-2021-1st-Replacement.pdf"
+          ],
+          "file_path": "raw_guidelines\\files\\R10_1.html",
+          "text_path": "raw_guidelines\\extracted\\R10_1.txt"
+        },
+        {
+          "url": "https://natlex.ilo.org/dyn/natlex2/natlex2/files/download/103967/ETH103967.pdf",
+          "status": "http_error",
+          "http_status": 403,
+          "content_type": "text/html; charset=utf-8"
+        },
+        {
+          "url": "https://ethiodata.et/wp-content/uploads/2026/06/Ethiopia-Computer-Crime-Proclamation-No.-958_2016.pdf",
+          "status": "downloaded_pdf",
+          "http_status": 200,
+          "bytes": 556269,
+          "sha256": "8b151b79cb3685ae479ac001dfef4f72e10e14863cb7732bdabeddd45f672fb0",
+          "page_count": 28,
+          "extracted_chars": 64310,
+          "file_path": "raw_guidelines\\files\\R10_3.pdf",
+          "text_path": "raw_guidelines\\extracted\\R10_3.txt"
+        }
+      ]
+    },
+    {
+      "id": "R11",
+      "title": "Hate Speech and Disinformation Prevention and Suppression Proclamation (Proclamation No. 1185/2020)",
+      "primary_category": "C2",
+      "secondary_categories": "C11",
+      "origin": "Local",
+      "jurisdiction": "Ethiopia",
+      "publisher": "FDRE",
+      "year": "2020",
+      "languages": "AM;EN",
+      "license": "Public legislation (not stated)",
+      "reliability_tier": "A",
+      "currency": "Current",
+      "suitability": "(ii) Chatbot KB",
+      "confidence": "HIGH",
+      "fetches": [
+        {
+          "url": "https://justice.gov.et/en/law/hate-speech-and-disinformation-prevention-and-suppression-proclamation/",
+          "final_url": "https://justice.gov.et/en/law/hate-speech-and-disinformation-prevention-and-suppression-proclamation/",
+          "status": "downloaded_html",
+          "http_status": 200,
+          "bytes": 151317,
+          "sha256": "33c15bd94444a915ddae4e234deb239bb5663972139f2e27ff162c27fa17e4ec",
+          "extracted_chars": 3117,
+          "discovered_pdf_links": [
+            "https://justice.gov.et/wp-content/uploads/2025/02/አዋጅ-ቁጥር-1185-2012.pdf"
+          ],
+          "file_path": "raw_guidelines\\files\\R11_1.html",
+          "text_path": "raw_guidelines\\extracted\\R11_1.txt"
+        },
+        {
+          "url": "https://justice.gov.et/wp-content/uploads/2025/02/አዋጅ-ቁጥር-1185-2012.pdf",
+          "status": "downloaded_pdf",
+          "http_status": 200,
+          "bytes": 1047787,
+          "sha256": "df1abf633dc4616103a46f2ca59820d78d33444f8d12347b8f2702e6713800fc",
+          "page_count": 7,
+          "extracted_chars": 14759,
+          "file_path": "raw_guidelines\\files\\R11_att1.pdf",
+          "text_path": "raw_guidelines\\extracted\\R11_att1.txt"
+        }
+      ]
+    },
+    {
+      "id": "R12",
+      "title": "Prevention and Suppression of Trafficking in Persons and Smuggling of Persons Proclamation (Proclamation No. 1178/2020)",
+      "primary_category": "C2",
+      "secondary_categories": "C14;C1",
+      "origin": "Local",
+      "jurisdiction": "Ethiopia",
+      "publisher": "FDRE",
+      "year": "2020",
+      "languages": "AM;EN",
+      "license": "Public legislation (not stated)",
+      "reliability_tier": "A",
+      "currency": "Current",
+      "suitability": "(ii) Chatbot KB",
+      "confidence": "HIGH",
+      "fetches": [
+        {
+          "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1178-2012.pdf",
+          "status": "downloaded_pdf",
+          "http_status": 200,
+          "bytes": 412304,
+          "sha256": "86f5203ea9eeba02d4739e2b3ddcf4543466b7a475a6cf6c0a3b96a21567dc77",
+          "page_count": 36,
+          "extracted_chars": 640785,
+          "file_path": "raw_guidelines\\files\\R12_1.pdf",
+          "text_path": "raw_guidelines\\extracted\\R12_1.txt"
+        },
+        {
+          "url": "https://justice.gov.et/en/law/prevention-and-suppression-of-trafficking-in-persons-and-smuggling-of-persons-proclamation/",
+          "final_url": "https://justice.gov.et/en/law/prevention-and-suppression-of-trafficking-in-persons-and-smuggling-of-persons-proclamation/",
+          "status": "downloaded_html",
+          "http_status": 200,
+          "bytes": 160451,
+          "sha256": "0f26af1d3038edbe54f083c1a41deb619ff35942bdd47b7471a712bf7e588744",
+          "extracted_chars": 5518,
+          "discovered_pdf_links": [
+            "https://justice.gov.et/wp-content/uploads/2025/02/አዋጅ-ቁጥር-1178-2012.pdf",
+            "https://justice.gov.et/wp-content/uploads/2025/02/አዋጅ-ቁጥር-909-2007.pdf",
+            "https://justice.gov.et/wp-content/uploads/2025/02/አዋጅ-ቁጥር-1176-2012.pdf",
+            "https://justice.gov.et/wp-content/uploads/2025/02/አዋጅ-ቁጥር-301-1995.pdf",
+            "https://justice.gov.et/wp-content/uploads/2025/12/አዋጅ-ቁጥር-1387-2017-3.pdf",
+            "https://justice.gov.et/wp-content/uploads/2025/12/አዋጅ-ቁጥር-1387-2017-አባሪ.pdf",
+            "https://justice.gov.et/wp-content/uploads/2025/02/አዋጅ-ቁጥር-1185-2012.pdf",
+            "https://justice.gov.et/wp-content/uploads/2023/05/Implementation-of-Resettlement-for-Returning-Citizens-Affected-by-Displacement-Directive-No.-969-2015.pdf"
+          ],
+          "file_path": "raw_guidelines\\files\\R12_2.html",
+          "text_path": "raw_guidelines\\extracted\\R12_2.txt"
+        }
+      ]
+    },
+    {
+      "id": "R13",
+      "title": "Protection of Witnesses and Whistleblowers Proclamation (No. 699/2010) & Regulation No. 371/2008 E.C.",
+      "primary_category": "C2",
+      "secondary_categories": "C1;C10",
+      "origin": "Local",
+      "jurisdiction": "Ethiopia",
+      "publisher": "FDRE",
+      "year": "2010",
+      "languages": "AM;EN (Reg. retrieved; Proc. pending)",
+      "license": "Public legislation (not stated)",
+      "reliability_tier": "A",
+      "currency": "Current",
+      "suitability": "(iii) Reference only",
+      "confidence": "MEDIUM",
+      "fetches": [],
+      "skip_reason": "skipped_reference_only"
+    },
+    {
+      "id": "R14",
+      "title": "Multi-Country Analytical Study on Access to Justice for VAWG Survivors",
+      "primary_category": "C2",
+      "secondary_categories": "C6;C1",
+      "origin": "Local_Chapter",
+      "jurisdiction": "Ethiopia / East & Southern Africa",
+      "publisher": "UN Women",
+      "year": "2021",
+      "languages": "EN",
+      "license": "not stated",
+      "reliability_tier": "A",
+      "currency": "Possibly outdated",
+      "suitability": "(iii) Reference only",
+      "confidence": "MEDIUM",
+      "fetches": [],
+      "skip_reason": "skipped_reference_only"
+    },
+    {
+      "id": "R15",
+      "title": "Practical Guide on Access to Justice and Reporting Mechanisms for Migrant Workers",
+      "primary_category": "C2",
+      "secondary_categories": "C14;C1;C15",
+      "origin": "Local",
+      "jurisdiction": "Ethiopia",
+      "publisher": "IOM Ethiopia",
+      "year": "2024",
+      "languages": "EN",
+      "license": "not stated",
+      "reliability_tier": "A",
+      "currency": "Current",
+      "suitability": "(ii) Chatbot KB",
+      "confidence": "MEDIUM",
+      "fetches": [
+        {
+          "url": "https://ethiopia.iom.int/sites/g/files/tmzbdl996/files/documents/2024-07/formatted-practical-guide-on-access-to-justice-and-reporting-mechanism-14032488.pdf",
+          "status": "request_error",
+          "error": "ConnectTimeout: "
+        }
+      ]
+    },
+    {
+      "id": "R16",
+      "title": "EHRC GBV Complaint Reception Principles & AAU Human Rights / Legal Aid Framework",
+      "primary_category": "C2",
+      "secondary_categories": "C6;C1",
+      "origin": "Local",
+      "jurisdiction": "Ethiopia",
+      "publisher": "EHRC;AAU School of Law & Center for Human Rights",
+      "year": "2020",
+      "languages": "AM;EN",
+      "license": "not stated",
+      "reliability_tier": "A",
+      "currency": "Mixed",
+      "suitability": "(iii) Reference only",
+      "confidence": "MEDIUM",
+      "fetches": [],
+      "skip_reason": "skipped_reference_only"
+    },
+    {
+      "id": "R17",
+      "title": "National SOPs for Shelter Services to Women and Girls Survivors of Violence in Ethiopia (ENWS 2025 Final)",
+      "primary_category": "C6",
+      "secondary_categories": "C4;C5;C10;C14",
+      "origin": "Local",
+      "jurisdiction": "Ethiopia",
+      "publisher": "MoWSA;ENWS;UNFPA;UN Women",
+      "year": "2025",
+      "languages": "EN",
+      "license": "not stated (disclaimer)",
+      "reliability_tier": "A",
+      "currency": "Current",
+      "suitability": "(ii) Chatbot KB",
+      "confidence": "HIGH",
+      "fetches": [
+        {
+          "url": "https://africa.unwomen.org/sites/default/files/2026-09/sop_short_version_english_enws_2025_final.pdf",
+          "status": "request_error",
+          "error": "ConnectTimeout: "
+        }
+      ]
+    },
+    {
+      "id": "R18",
+      "title": "Women and Girls Friendly Spaces - Minimum Standards (Ethiopia)",
+      "primary_category": "C6",
+      "secondary_categories": "C4;C14",
+      "origin": "Local",
+      "jurisdiction": "Ethiopia",
+      "publisher": "Ethiopia Protection Cluster;UNHCR",
+      "year": "2021",
+      "languages": "EN",
+      "license": "not stated",
+      "reliability_tier": "A",
+      "currency": "Possibly outdated",
+      "suitability": "(ii) Chatbot KB",
+      "confidence": "HIGH",
+      "fetches": [
+        {
+          "url": "https://reliefweb.int/report/ethiopia/women-and-girls-friendly-spaces-minimum-standards",
+          "final_url": "https://reliefweb.int/report/ethiopia/women-and-girls-friendly-spaces-minimum-standards",
+          "status": "downloaded_html",
+          "http_status": 200,
+          "bytes": 124732,
+          "sha256": "97cfa1dc9c73657a68a9f35abcaba95b31405ddd4f26812fc233b041f9ccb61e",
+          "extracted_chars": 7188,
+          "discovered_pdf_links": [
+            "https://reliefweb.int/attachments/eb0e07e4-7448-3599-927c-da1d6c16ab5d/women_girls_friendly_spaces_minimum_standards._july21_final.pdf"
+          ],
+          "file_path": "raw_guidelines\\files\\R18_1.html",
+          "text_path": "raw_guidelines\\extracted\\R18_1.txt"
+        },
+        {
+          "url": "https://reliefweb.int/attachments/eb0e07e4-7448-3599-927c-da1d6c16ab5d/women_girls_friendly_spaces_minimum_standards._july21_final.pdf",
+          "status": "downloaded_pdf",
+          "http_status": 200,
+          "bytes": 816632,
+          "sha256": "adb85d7ad1b45f058ac64dee3a60b7428b8700cd6b3f6356ff4940fce9777907",
+          "page_count": 8,
+          "extracted_chars": 24963,
+          "file_path": "raw_guidelines\\files\\R18_att1.pdf",
+          "text_path": "raw_guidelines\\extracted\\R18_att1.txt"
+        }
+      ]
+    },
+    {
+      "id": "R19",
+      "title": "EWLA Free Legal Aid Annual Report (2023) & Bilingual ILO Policy Brief (2024)",
+      "primary_category": "C6",
+      "secondary_categories": "C7;C2;C15",
+      "origin": "Local",
+      "jurisdiction": "Ethiopia",
+      "publisher": "Ethiopian Women Lawyers Association (EWLA)",
+      "year": "2024",
+      "languages": "AM;EN",
+      "license": "not stated",
+      "reliability_tier": "B",
+      "currency": "Current",
+      "suitability": "(iii) Reference only",
+      "confidence": "HIGH",
+      "fetches": [],
+      "skip_reason": "skipped_reference_only"
+    },
+    {
+      "id": "R20",
+      "title": "Ethiopia One-Stop Center (OSC) Manual Notice & 2025-2026 Hospital OSC Empirical Studies",
+      "primary_category": "C6",
+      "secondary_categories": "C9;C1",
+      "origin": "Local",
+      "jurisdiction": "Ethiopia",
+      "publisher": "MoJ Ethiopia;BMJ Open;Univ. of Melbourne",
+      "year": "2026",
+      "languages": "AM;EN",
+      "license": "not stated",
+      "reliability_tier": "A",
+      "currency": "Current",
+      "suitability": "(iii) Reference only",
+      "confidence": "HIGH",
+      "fetches": [],
+      "skip_reason": "skipped_reference_only"
+    },
+    {
+      "id": "R21",
+      "title": "EWLA National Toll-Free SGBV Hotline (7711)",
+      "primary_category": "C7",
+      "secondary_categories": "C6;C2",
+      "origin": "Local",
+      "jurisdiction": "Ethiopia",
+      "publisher": "EWLA;Ethio Telecom;UNFPA",
+      "year": "2025",
+      "languages": "AM;OM;TI (voice);EN;AM (docs)",
+      "license": "Public service",
+      "reliability_tier": "A",
+      "currency": "Current",
+      "suitability": "(i) In-app guide & Chatbot KB",
+      "confidence": "HIGH",
+      "fetches": [
+        {
+          "url": "https://ethiopia.unfpa.org/en/news/unfpa-supported-hotline-sexual-and-gender-based-violence-launched",
+          "status": "request_error",
+          "error": "ConnectTimeout: "
+        },
+        {
+          "url": "https://ewla-et.org/wp-content/uploads/2024/06/EWLA-2023-Annual-Report%E1%8D%9F_-.pdf",
+          "status": "request_error",
+          "error": "ConnectTimeout: "
+        }
+      ]
+    },
+    {
+      "id": "R22",
+      "title": "Alegnta GBV Helpline (6388 - Setaweet Movement) [Unverified Live Status]",
+      "primary_category": "C7",
+      "secondary_categories": "C4;C6",
+      "origin": "Local",
+      "jurisdiction": "Ethiopia",
+      "publisher": "Setaweet Movement (via secondary book)",
+      "year": "2024",
+      "languages": "EN (secondary ref)",
+      "license": "Public service",
+      "reliability_tier": "C",
+      "currency": "Possibly outdated (unverified live)",
+      "suitability": "(iii) Reference only",
+      "confidence": "LOW",
+      "fetches": [],
+      "skip_reason": "skipped_reference_only"
+    },
+    {
+      "id": "R23",
+      "title": "Federal Ministry of Health Grievance Redress Service (GRS) Online Portal",
+      "primary_category": "C7",
+      "secondary_categories": "C1;C9",
+      "origin": "Local",
+      "jurisdiction": "Ethiopia",
+      "publisher": "Federal Ministry of Health (MoH)",
+      "year": "2026",
+      "languages": "OM",
+      "license": "not stated",
+      "reliability_tier": "A",
+      "currency": "Current",
+      "suitability": "(iii) Reference only",
+      "confidence": "MEDIUM",
+      "fetches": [],
+      "skip_reason": "skipped_reference_only"
+    },
+    {
+      "id": "R24",
+      "title": "A Practical Handbook for Health Workers: Health Response to GBV/SV (FMOH & WHO-Ethiopia, 2016)",
+      "primary_category": "C9",
+      "secondary_categories": "C1;C4;C10",
+      "origin": "Local",
+      "jurisdiction": "Ethiopia",
+      "publisher": "FMOH Ethiopia;WHO-Ethiopia",
+      "year": "2016",
+      "languages": "EN",
+      "license": "not stated",
+      "reliability_tier": "A",
+      "currency": "Outdated on ARV regimens",
+      "suitability": "(ii) Chatbot KB",
+      "confidence": "HIGH",
+      "fetches": [
+        {
+          "url": "https://platform.who.int/docs/default-source/mca-documents/policy-documents/operational-guidance/ETH-GBV-19-01-OPERATIONALGUIDANCE-2016-eng-Practical-Handbook-CEDAW-PH-Approach-HCWs.pdf",
+          "status": "downloaded_pdf",
+          "http_status": 200,
+          "bytes": 1350358,
+          "sha256": "13b7a3ce84b54af552f132c1824f4383a24239fa1da353a81d3e46d719eb2d1e",
+          "page_count": 52,
+          "extracted_chars": 83430,
+          "file_path": "raw_guidelines\\files\\R24_1.pdf",
+          "text_path": "raw_guidelines\\extracted\\R24_1.txt"
+        }
+      ]
+    },
+    {
+      "id": "R25",
+      "title": "Technical and Procedural Guidelines for Safe Abortion Services in Ethiopia (2nd ed., 2014)",
+      "primary_category": "C9",
+      "secondary_categories": "C2",
+      "origin": "Local",
+      "jurisdiction": "Ethiopia",
+      "publisher": "Federal Ministry of Health (FMOH)",
+      "year": "2014",
+      "languages": "EN",
+      "license": "not stated",
+      "reliability_tier": "A",
+      "currency": "Possibly outdated clinically / Active legally",
+      "suitability": "(i) In-app guide & Chatbot KB",
+      "confidence": "HIGH",
+      "fetches": [
+        {
+          "url": "https://platform.who.int/docs/default-source/mca-documents/policy-documents/guideline/ETH-RH-18-01-GUIDELINE-2014-eng-Safe-Abortion-Services.pdf",
+          "status": "downloaded_pdf",
+          "http_status": 200,
+          "bytes": 1307851,
+          "sha256": "21d25ef2c3f98688571cbed1fd776fab9664268eea8f420e86a6f30f2363fcfe",
+          "page_count": 40,
+          "extracted_chars": 71928,
+          "file_path": "raw_guidelines\\files\\R25_1.pdf",
+          "text_path": "raw_guidelines\\extracted\\R25_1.txt"
+        },
+        {
+          "url": "https://www.spirhr.org/2020/06/23/technical-and-procedural-guidelines-for-safe-abortion-services-in-ethiopia-second-edition-2014/",
+          "status": "request_error",
+          "error": "ConnectTimeout: "
+        }
+      ]
+    },
+    {
+      "id": "R26",
+      "title": "Emergency Preparedness and Response Guide for SRH in Emergency Situations (2024)",
+      "primary_category": "C9",
+      "secondary_categories": "C14;C1",
+      "origin": "Local",
+      "jurisdiction": "Ethiopia",
+      "publisher": "Federal Ministry of Health (FMOH)",
+      "year": "2024",
+      "languages": "EN",
+      "license": "not stated",
+      "reliability_tier": "A",
+      "currency": "Current",
+      "suitability": "(ii) Chatbot KB",
+      "confidence": "HIGH",
+      "fetches": [
+        {
+          "url": "https://www.moh.gov.et/sites/default/files/2024-07/Emergency%20preparedness%20and%20response%20guide%20for%20SRH%20in%20Emergency%20Situation_2024.pdf",
+          "status": "request_error",
+          "error": "ConnectTimeout: "
+        }
+      ]
+    },
+    {
+      "id": "R27",
+      "title": "Health Care for Women Subjected to IPV or Sexual Violence: A Clinical Handbook (WHO/RHR/14.26)",
+      "primary_category": "C9",
+      "secondary_categories": "C3;C4;C10",
+      "origin": "Imported",
+      "jurisdiction": "Global",
+      "publisher": "World Health Organization (WHO)",
+      "year": "2014",
+      "languages": "EN;FR;DE",
+      "license": "not stated",
+      "reliability_tier": "A",
+      "currency": "Possibly outdated",
+      "suitability": "(ii) Chatbot KB",
+      "confidence": "HIGH",
+      "fetches": [
+        {
+          "url": "https://www.who.int/publications/i/item/WHO-RHR-14.26",
+          "final_url": "https://www.who.int/publications/i/item/WHO-RHR-14.26",
+          "status": "downloaded_html",
+          "http_status": 200,
+          "bytes": 106363,
+          "sha256": "e9b548fd6e5ae14a75f7935229ce201d9e01cdf4ef63e0d703eb3e94f7f2289c",
+          "extracted_chars": 4353,
+          "discovered_pdf_links": [
+            "http://apps.who.int/iris/bitstream/10665/136101/5/WHO_RHR_14.26_ger.pdf?ua=1",
+            "https://apps.who.int/iris/bitstream/handle/10665/136101/WHO-RHR-14.26-jpn.pdf",
+            "https://apps.who.int/iris/bitstream/handle/10665/136101/WHO-RHR-14.26-arm.pdf",
+            "https://apps.who.int/iris/bitstream/handle/10665/367629/WHO-EURO-2023-7505-47272-69339-pol.pdf",
+            "https://apps.who.int/iris/bitstream/handle/10665/136101/WHO-RHR-14.26-rus.pdf"
+          ],
+          "file_path": "raw_guidelines\\files\\R27_1.html",
+          "text_path": "raw_guidelines\\extracted\\R27_1.txt"
+        }
+      ]
+    },
+    {
+      "id": "R28",
+      "title": "South Ethiopia Women & Children Bureau / GOAL Ethiopia GBV Awareness Deck (Amharic)",
+      "primary_category": "C3",
+      "secondary_categories": "C12;C13",
+      "origin": "Local",
+      "jurisdiction": "South Ethiopia Region / Ethiopia",
+      "publisher": "South Ethiopia Bureau;GOAL Ethiopia",
+      "year": "2025",
+      "languages": "AM",
+      "license": "not stated",
+      "reliability_tier": "B",
+      "currency": "Current",
+      "suitability": "(iii) Reference only",
+      "confidence": "MEDIUM",
+      "fetches": [],
+      "skip_reason": "skipped_reference_only"
+    },
+    {
+      "id": "R29",
+      "title": "Farm Radio International: Domestic Violence Causes and Effects (Amharic Script - Mali Context)",
+      "primary_category": "C3",
+      "secondary_categories": "C13;C12",
+      "origin": "Imported",
+      "jurisdiction": "Mali (translated to Amharic)",
+      "publisher": "Farm Radio International",
+      "year": "not_stated",
+      "languages": "AM",
+      "license": "not stated",
+      "reliability_tier": "B",
+      "currency": "not stated",
+      "suitability": "(iv) Not recommended",
+      "confidence": "HIGH",
+      "fetches": [],
+      "skip_reason": "excluded_not_recommended"
+    },
+    {
+      "id": "R30",
+      "title": "Psychological First Aid: Guide for Field Workers (2011) & Facilitator's Manual (2014)",
+      "primary_category": "C4",
+      "secondary_categories": "C13;C14",
+      "origin": "Imported",
+      "jurisdiction": "Global",
+      "publisher": "WHO;War Trauma Foundation;World Vision",
+      "year": "2011",
+      "languages": "EN;FR;ES;BN;ZH;ET;EL;UK",
+      "license": "not stated",
+      "reliability_tier": "A",
+      "currency": "Current (core consensus)",
+      "suitability": "(i) In-app guide & Chatbot KB",
+      "confidence": "HIGH",
+      "fetches": [
+        {
+          "url": "https://www.who.int/publications/i/item/9789241548205",
+          "final_url": "https://www.who.int/publications/i/item/9789241548205",
+          "status": "downloaded_html",
+          "http_status": 200,
+          "bytes": 109719,
+          "sha256": "c3386197a1124af0c853a5c6a500741b62c665692034ff02d68ea443b66ae1a1",
+          "extracted_chars": 4022,
+          "discovered_pdf_links": [
+            "https://apps.who.int/iris/bitstream/handle/10665/44615/9789241548618-afr.pdf",
+            "https://apps.who.int/iris/bitstream/handle/10665/44615/9789246548200_ara.pdf?sequence=22&isAllowed=y",
+            "https://apps.who.int/iris/bitstream/handle/10665/44615/9789241548205-ind.pdf",
+            "https://apps.who.int/iris/bitstream/handle/10665/44615/9789926804787-bos.pdf",
+            "https://apps.who.int/iris/bitstream/handle/10665/44615/9789245548201_chi.pdf?sequence=17&isAllowed=y",
+            "https://apps.who.int/iris/bitstream/handle/10665/44615/9788090650992-cze.pdf?ua=1",
+            "http://iris.paho.org/xmlui/bitstream/handle/123456789/6285/Guide%20PFA%20-%20Handleiding%20PEH%20%28Dutch%292.pdf?sequence=1&isAllowed=y&ua=1",
+            "https://apps.who.int/iris/bitstream/handle/10665/44615/9789949743643-est.pdf",
+            "https://apps.who.int/iris/bitstream/handle/10665/44615/9789645191465_per.pdf?sequence=36&isAllowed=y",
+            "http://apps.who.int/iris/bitstream/10665/44615/57/9789241548205_ger.pdf?ua=1",
+            "http://apps.who.int/iris/bitstream/10665/44615/63/9786188273719-gre.pdf?ua=1",
+            "https://apps.who.int/iris/bitstream/handle/10665/44615/9789241548205_jpn.pdf?sequence=18&isAllowed=y",
+            "https://apps.who.int/iris/bitstream/handle/10665/44615/9789241548205-kac.pdf?ua=1",
+            "https://apps.who.int/iris/bitstream/handle/10665/44615/9789241548205-kar.pdf?ua=1",
+            "http://apps.who.int/iris/bitstream/handle/10665/44615/9789241548205-hin.pdf?ua=1"
+          ],
+          "file_path": "raw_guidelines\\files\\R30_1.html",
+          "text_path": "raw_guidelines\\extracted\\R30_1.txt"
+        },
+        {
+          "url": "https://iris.who.int/bitstreams/e7e129fb-b306-496d-84a5-67bb70abc130/download",
+          "status": "request_error",
+          "error": "ConnectTimeout: "
+        },
+        {
+          "url": "https://www.who.int/publications/i/item/psychological-first-aid",
+          "final_url": "https://www.who.int/publications/i/item/psychological-first-aid",
+          "status": "downloaded_html",
+          "http_status": 200,
+          "bytes": 104554,
+          "sha256": "889e1717e159be713c1b12d3429bcf9ca83795b3b91834fb568c24bd77333360",
+          "extracted_chars": 4004,
+          "discovered_pdf_links": [
+            "https://apps.who.int/iris/bitstream/handle/10665/44615/9789241548205-ben.pdf?ua=1",
+            "http://apps.who.int/iris/bitstream/10665/102380/5/9789245548614_chi.pdf?ua=1",
+            "https://apps.who.int/iris/bitstream/handle/10665/102380/9789949743650-est.pdf",
+            "https://www.who.int/iris/bitstream/10665/102380/1/9789241548618_eng.pdf?ua=1",
+            "http://apps.who.int/iris/bitstream/10665/102380/8/9786188273702-gre.pdf?ua=1",
+            "http://apps.who.int/iris/bitstream/10665/102380/11/9786176150817-ukr.pdf?ua=1"
+          ],
+          "file_path": "raw_guidelines\\files\\R30_3.html",
+          "text_path": "raw_guidelines\\extracted\\R30_3.txt"
+        }
+      ]
+    },
+    {
+      "id": "R31",
+      "title": "Working Manual for SVAWG Counselors in Ethiopia (2025)",
+      "primary_category": "C4",
+      "secondary_categories": "C6;C1",
+      "origin": "Local",
+      "jurisdiction": "Ethiopia",
+      "publisher": "UN Women Africa / Ethiopia",
+      "year": "2025",
+      "languages": "EN",
+      "license": "not stated",
+      "reliability_tier": "A",
+      "currency": "Current",
+      "suitability": "(ii) Chatbot KB",
+      "confidence": "MEDIUM",
+      "fetches": [
+        {
+          "url": "https://africa.unwomen.org/sites/default/files/2026-09/working_manual_for_svawg_counselors_final_2025.pdf",
+          "status": "request_error",
+          "error": "ConnectTimeout: "
+        }
+      ]
+    },
+    {
+      "id": "R32",
+      "title": "Economic and Social Empowerment (EA\\$E) Implementation Guide",
+      "primary_category": "C5",
+      "secondary_categories": "C10;C3",
+      "origin": "Imported",
+      "jurisdiction": "Low-resource Africa",
+      "publisher": "International Rescue Committee (IRC)",
+      "year": "2014",
+      "languages": "EN",
+      "license": "not stated",
+      "reliability_tier": "B",
+      "currency": "Possibly outdated",
+      "suitability": "(ii) Chatbot KB",
+      "confidence": "MEDIUM",
+      "fetches": [
+        {
+          "url": "https://www.gbvresponders.org/wp-content/uploads/2014/07/001_EAE_Implementation-Guide_English.pdf",
+          "status": "request_error",
+          "error": "ConnectTimeout: "
+        }
+      ]
+    },
+    {
+      "id": "R33",
+      "title": "Technical Guidance Note on Women's Economic Empowerment and EVAWG",
+      "primary_category": "C5",
+      "secondary_categories": "C1;C6",
+      "origin": "Imported",
+      "jurisdiction": "Global LMIC",
+      "publisher": "Spotlight Initiative (UN/EU)",
+      "year": "2024",
+      "languages": "EN",
+      "license": "not stated",
+      "reliability_tier": "A",
+      "currency": "Current",
+      "suitability": "(ii) Chatbot KB",
+      "confidence": "MEDIUM",
+      "fetches": [
+        {
+          "url": "https://www.spotlightinitiative.org/sites/default/files/2024-05/Technical_Guidance_Note_Women_economic_empowerment.pdf",
+          "status": "request_error",
+          "error": "ConnectTimeout: "
+        }
+      ]
+    },
+    {
+      "id": "R34",
+      "title": "IASC Thematic Area Guide: Livelihoods & GBV Risk Mitigation",
+      "primary_category": "C5",
+      "secondary_categories": "C14;C10",
+      "origin": "Imported",
+      "jurisdiction": "Global Humanitarian",
+      "publisher": "IASC",
+      "year": "2015",
+      "languages": "EN",
+      "license": "not stated",
+      "reliability_tier": "A",
+      "currency": "Possibly outdated",
+      "suitability": "(iii) Reference only",
+      "confidence": "MEDIUM",
+      "fetches": [],
+      "skip_reason": "skipped_reference_only"
+    },
+    {
+      "id": "R35",
+      "title": "JW.org Afaan Oromoo Youth Sexual Assault & Harassment Articles [Rejected]",
+      "primary_category": "C8",
+      "secondary_categories": "C3;C12",
+      "origin": "Imported",
+      "jurisdiction": "Global Religious",
+      "publisher": "Watch Tower / JW.org",
+      "year": "not_stated",
+      "languages": "OM",
+      "license": "Copyrighted (not stated)",
+      "reliability_tier": "C",
+      "currency": "not stated",
+      "suitability": "(iv) Not recommended",
+      "confidence": "HIGH",
+      "fetches": [],
+      "skip_reason": "excluded_not_recommended"
+    },
+    {
+      "id": "R36",
+      "title": "A Safer Family, A Safer World (Afaan Oromoo Translation)",
+      "primary_category": "C10",
+      "secondary_categories": "C12;C13",
+      "origin": "Imported",
+      "jurisdiction": "US Diaspora (needs Ethiopian adaptation)",
+      "publisher": "Harborview Abuse & Trauma Center (UW)",
+      "year": "2023",
+      "languages": "OM",
+      "license": "not stated",
+      "reliability_tier": "B",
+      "currency": "Current",
+      "suitability": "(ii) Chatbot KB",
+      "confidence": "MEDIUM",
+      "fetches": [
+        {
+          "url": "https://uwhatc.uw.edu/wp-content/uploads/2023/04/Oromo-A-Safer-Family.-A-Safer-World.pdf",
+          "status": "request_error",
+          "error": "ConnectTimeout: "
+        }
+      ]
+    },
+    {
+      "id": "R37",
+      "title": "NNEDV Safety Net Project: Technology Safety & Privacy Toolkit and Digital Services Toolkit",
+      "primary_category": "C11",
+      "secondary_categories": "C10",
+      "origin": "Imported",
+      "jurisdiction": "United States (needs Ethiopian adaptation)",
+      "publisher": "NNEDV Safety Net Project",
+      "year": "2025",
+      "languages": "EN",
+      "license": "Permission required (not stated)",
+      "reliability_tier": "B",
+      "currency": "Current",
+      "suitability": "(i) In-app guide & Chatbot KB",
+      "confidence": "HIGH",
+      "fetches": [
+        {
+          "url": "https://www.techsafety.org/resources",
+          "final_url": "https://www.techsafety.org/resources",
+          "status": "downloaded_html",
+          "http_status": 200,
+          "bytes": 159307,
+          "sha256": "8384d48fb51fa040761a675b6951d5f8401714d785792fb1ec295234955e463a",
+          "extracted_chars": 3458,
+          "discovered_pdf_links": [],
+          "file_path": "raw_guidelines\\files\\R37_1.html",
+          "text_path": "raw_guidelines\\extracted\\R37_1.txt"
+        },
+        {
+          "url": "https://www.techsafety.org/digital-services-toolkit",
+          "final_url": "https://www.techsafety.org/digital-services-toolkit",
+          "status": "downloaded_html",
+          "http_status": 200,
+          "bytes": 131501,
+          "sha256": "016f82bf8559c0376dc2c678b05ec25e1d0fc5cf57cb65c6806cc4f9a0e61c07",
+          "extracted_chars": 4465,
+          "discovered_pdf_links": [
+            "https://www.techsafety.org/s/NNEDV_Communication-Tools_Handout-plyr.pdf",
+            "https://www.techsafety.org/s/NNEDV_Communication-Tools_2020-SP-femx.pdf",
+            "https://www.techsafety.org/s/NNEDV_Intake-Section-How-To-Contact-Me_2020.pdf"
+          ],
+          "file_path": "raw_guidelines\\files\\R37_2.html",
+          "text_path": "raw_guidelines\\extracted\\R37_2.txt"
+        }
+      ]
+    },
+    {
+      "id": "R38",
+      "title": "Access Now Digital Security Helpline & Digital Security Guides",
+      "primary_category": "C11",
+      "secondary_categories": "C7;C14",
+      "origin": "Imported",
+      "jurisdiction": "Global",
+      "publisher": "Access Now",
+      "year": "2026",
+      "languages": "EN;ES;FR;DE;PT;RU;TL;AR;IT;UK",
+      "license": "not stated (ToS restrictions)",
+      "reliability_tier": "B",
+      "currency": "Current",
+      "suitability": "(ii) Chatbot KB",
+      "confidence": "HIGH",
+      "fetches": [
+        {
+          "url": "https://www.accessnow.org/help/",
+          "final_url": "https://www.accessnow.org/help/",
+          "status": "downloaded_html",
+          "http_status": 200,
+          "bytes": 401500,
+          "sha256": "9863d7bb0beb263a793b0699c867eeea82dfd7e4ebc6a6545f68711610aa33a6",
+          "extracted_chars": 16503,
+          "discovered_pdf_links": [],
+          "file_path": "raw_guidelines\\files\\R38_1.html",
+          "text_path": "raw_guidelines\\extracted\\R38_1.txt"
+        },
+        {
+          "url": "https://www.accessnow.org/digital-security/",
+          "final_url": "https://www.accessnow.org/digital-security/",
+          "status": "downloaded_html",
+          "http_status": 200,
+          "bytes": 420393,
+          "sha256": "3fb2e9c8bc8cfb55c0492915b695ea3b482114553250372af084ffc16bdd77f9",
+          "extracted_chars": 18754,
+          "discovered_pdf_links": [
+            "https://www.accessnow.org/wp-content/uploads/2025/08/Access-Now-Submission-to-WSIS20-Stakeholder-Consultations-1.pdf"
+          ],
+          "file_path": "raw_guidelines\\files\\R38_2.html",
+          "text_path": "raw_guidelines\\extracted\\R38_2.txt"
+        },
+        {
+          "url": "https://www.accessnow.org/help/helpline-services/",
+          "final_url": "https://www.accessnow.org/help/helpline-services/",
+          "status": "downloaded_html",
+          "http_status": 200,
+          "bytes": 338559,
+          "sha256": "59c8c7335c11758588a6abb9b407aa41912696cd1693b32b4a9286d536ac452d",
+          "extracted_chars": 14906,
+          "discovered_pdf_links": [],
+          "file_path": "raw_guidelines\\files\\R38_3.html",
+          "text_path": "raw_guidelines\\extracted\\R38_3.txt"
+        }
+      ]
+    },
+    {
+      "id": "R39",
+      "title": "Social Media Hate Speech Mitigation Field Guide Ethiopia (2026) & #defyhatenow Amharic Card 6 (2025)",
+      "primary_category": "C11",
+      "secondary_categories": "C2;C6",
+      "origin": "Local",
+      "jurisdiction": "Ethiopia",
+      "publisher": "Peaceful Pathways Ethiopia;#defyhatenow",
+      "year": "2026",
+      "languages": "EN;AM",
+      "license": "not stated",
+      "reliability_tier": "B",
+      "currency": "Current",
+      "suitability": "(ii) Chatbot KB",
+      "confidence": "MEDIUM",
+      "fetches": [
+        {
+          "url": "https://ppeth.org/wp-content/uploads/2026/11/PPE-Social-Media-Hate-Speech-Mitigation-Field-Guide-Ethiopia-EN.pdf",
+          "status": "downloaded_pdf",
+          "http_status": 200,
+          "bytes": 20284946,
+          "sha256": "eabe4d6ec1bf4a2396d6886b6802d4cc3b41175beb3058d6cb01d92eebce5d6b",
+          "page_count": 69,
+          "extracted_chars": 175765,
+          "file_path": "raw_guidelines\\files\\R39_1.pdf",
+          "text_path": "raw_guidelines\\extracted\\R39_1.txt"
+        },
+        {
+          "url": "https://defyhatenow.org/wp-content/uploads/2025/12/Amharic-feild-guide-card-6.pdf",
+          "status": "downloaded_pdf",
+          "http_status": 200,
+          "bytes": 383865,
+          "sha256": "d36e47bceb8e1ef3504f9aa7cdf66f1d29e0bdb61ce825eb514c00eaf363c0fb",
+          "page_count": 1,
+          "extracted_chars": 1824,
+          "file_path": "raw_guidelines\\files\\R39_2.pdf",
+          "text_path": "raw_guidelines\\extracted\\R39_2.txt"
+        }
+      ]
+    },
+    {
+      "id": "R40",
+      "title": "National Costed Roadmap to End Child Marriage and FGM/C (2020-2024/2025)",
+      "primary_category": "C12",
+      "secondary_categories": "C1;C2;C13",
+      "origin": "Local",
+      "jurisdiction": "Ethiopia",
+      "publisher": "MoWCY(MoWSA);UNICEF;UNFPA",
+      "year": "2019",
+      "languages": "EN",
+      "license": "not stated",
+      "reliability_tier": "A",
+      "currency": "Outdated timeframe (2020-2024)",
+      "suitability": "(iii) Reference only",
+      "confidence": "HIGH",
+      "fetches": [],
+      "skip_reason": "skipped_reference_only"
+    },
+    {
+      "id": "R41",
+      "title": "RESPECT Women: Preventing Violence Against Women (2nd ed., Nov 2025)",
+      "primary_category": "C13",
+      "secondary_categories": "C3;C5;C12;C15",
+      "origin": "Imported",
+      "jurisdiction": "Global",
+      "publisher": "World Health Organization (WHO)",
+      "year": "2025",
+      "languages": "EN",
+      "license": "CC BY-NC-SA 3.0 IGO",
+      "reliability_tier": "A",
+      "currency": "Current",
+      "suitability": "(ii) Chatbot KB",
+      "confidence": "HIGH",
+      "fetches": [
+        {
+          "url": "https://www.who.int/publications/i/item/9789240117020",
+          "final_url": "https://www.who.int/publications/i/item/9789240117020",
+          "status": "downloaded_html",
+          "http_status": 200,
+          "bytes": 105569,
+          "sha256": "c0fc91eba2bc69e454985caf09e791ce2042b34d0070389190590f872a49bdb6",
+          "extracted_chars": 4026,
+          "discovered_pdf_links": [
+            "https://www.unwomen.org/sites/default/files/Headquarters/Attachments/Sections/Library/Publications/2020/RESPECT-implementation-guide-Strategy-summary-Relationship-skills-strengthened-en.pdf",
+            "https://www.unwomen.org/sites/default/files/Headquarters/Attachments/Sections/Library/Publications/2020/RESPECT-implementation-guide-Strategy-summary-Empowerment-of-women-en.pdf",
+            "https://www.unwomen.org/sites/default/files/Headquarters/Attachments/Sections/Library/Publications/2020/RESPECT-implementation-guide-Strategy-summary-Services-ensured-en.pdf",
+            "https://www.unwomen.org/sites/default/files/Headquarters/Attachments/Sections/Library/Publications/2020/RESPECT-implementation-guide-Strategy-summary-Poverty-reduced-en.pdf",
+            "https://www.unwomen.org/sites/default/files/Headquarters/Attachments/Sections/Library/Publications/2020/RESPECT-implementation-guide-Strategy-summary-Environments-made-safe-en.pdf",
+            "https://www.unwomen.org/sites/default/files/Headquarters/Attachments/Sections/Library/Publications/2020/RESPECT-implementation-guide-Strategy-summary-Child-and-adolescent-abuse-prevented-en.pdf",
+            "https://www.unwomen.org/sites/default/files/Headquarters/Attachments/Sections/Library/Publications/2020/RESPECT-implementation-guide-Strategy-summary-Transformed-attitudes-beliefs-and-norms-en.pdf"
+          ],
+          "file_path": "raw_guidelines\\files\\R41_1.html",
+          "text_path": "raw_guidelines\\extracted\\R41_1.txt"
+        },
+        {
+          "url": "https://iris.who.int/server/api/core/bitstreams/90fcb5c1-3b08-4ce6-99d5-bf6a7c243229/content",
+          "status": "downloaded_pdf",
+          "http_status": 200,
+          "bytes": 580115,
+          "sha256": "de427aacfd2c29259af60d5e0583e79983ab74ea160087904e6a0f29f786a962",
+          "page_count": 33,
+          "extracted_chars": 40417,
+          "file_path": "raw_guidelines\\files\\R41_2.pdf",
+          "text_path": "raw_guidelines\\extracted\\R41_2.txt"
+        }
+      ]
+    },
+    {
+      "id": "R42",
+      "title": "Safeguarding Resource & Support Hub (RSH) Ethiopia - Afaan Oromoo SEAH & GBV Briefs",
+      "primary_category": "C13",
+      "secondary_categories": "C14;C15",
+      "origin": "Local",
+      "jurisdiction": "Ethiopia",
+      "publisher": "Safeguarding Resource & Support Hub (RSH)",
+      "year": "2026",
+      "languages": "OM",
+      "license": "not stated",
+      "reliability_tier": "B",
+      "currency": "Current",
+      "suitability": "(ii) Chatbot KB",
+      "confidence": "MEDIUM",
+      "fetches": [
+        {
+          "url": "https://safeguardingsupporthub.org/or/taxonomy/term/3",
+          "status": "request_error",
+          "error": "ConnectTimeout: "
+        },
+        {
+          "url": "https://safeguardingsupporthub.org/or/taxonomy/term/3?page=1",
+          "status": "request_error",
+          "error": "ConnectTimeout: "
+        }
+      ]
+    },
+    {
+      "id": "R43",
+      "title": "IASC Guidelines for Integrating GBV Interventions in Humanitarian Action (2015) & Ethiopia Worksheet (2023)",
+      "primary_category": "C14",
+      "secondary_categories": "C1;C5;C10;C12",
+      "origin": "Imported",
+      "jurisdiction": "Global / Ethiopia adaptation",
+      "publisher": "IASC;Ethiopia Protection Cluster;UNICEF",
+      "year": "2023",
+      "languages": "EN",
+      "license": "not stated",
+      "reliability_tier": "A",
+      "currency": "Possibly outdated (2015 base)",
+      "suitability": "(iii) Reference only",
+      "confidence": "HIGH",
+      "fetches": [],
+      "skip_reason": "skipped_reference_only"
+    },
+    {
+      "id": "R44",
+      "title": "Inter-Agency Minimum Standards for GBV in Emergencies Programming (2019)",
+      "primary_category": "C14",
+      "secondary_categories": "C1;C4;C6",
+      "origin": "Imported",
+      "jurisdiction": "Global Humanitarian",
+      "publisher": "UNFPA;GBV AoR",
+      "year": "2019",
+      "languages": "EN",
+      "license": "not stated",
+      "reliability_tier": "A",
+      "currency": "Possibly outdated",
+      "suitability": "(iii) Reference only",
+      "confidence": "HIGH",
+      "fetches": [],
+      "skip_reason": "skipped_reference_only"
+    },
+    {
+      "id": "R45",
+      "title": "Ethiopia Inter-Agency PSEA Network Code of Conduct & Multilingual Training Repository",
+      "primary_category": "C14",
+      "secondary_categories": "C15;C1",
+      "origin": "Local",
+      "jurisdiction": "Ethiopia",
+      "publisher": "Ethiopia PSEA Network (ReliefWeb)",
+      "year": "2026",
+      "languages": "EN;AM;OM;SO",
+      "license": "not stated",
+      "reliability_tier": "A",
+      "currency": "Current",
+      "suitability": "(ii) Chatbot KB",
+      "confidence": "MEDIUM",
+      "fetches": [
+        {
+          "url": "https://response.reliefweb.int/ethiopia/psea-network/resources",
+          "final_url": "https://response.reliefweb.int/ethiopia/psea-network/resources",
+          "status": "downloaded_html",
+          "http_status": 200,
+          "bytes": 108434,
+          "sha256": "d5b9ea2a4ef7b0a50a55ca941e7261fa1b40fcb042ba7d08a122282015ca1b82",
+          "extracted_chars": 6714,
+          "discovered_pdf_links": [
+            "https://reliefweb.int/attachments/a4eccb71-8d8d-4088-bc91-2c5fdade99d3/code_of_conduct_amharic.pdf",
+            "https://reliefweb.int/attachments/4b40baae-2ba1-46fc-aeaf-bc92da025bc1/code_of_conduct_tigrigna.pdf",
+            "https://reliefweb.int/attachments/9d001fd3-7761-4b1a-817f-1dda72ab44de/code_of_conduct_somali.pdf",
+            "https://reliefweb.int/attachments/d80f1771-82a0-46e3-aa91-8c1fee8ca497/code_of_conduct_oromiffa.pdf",
+            "https://www.icvanetwork.org/uploads/2022/12/PSEA-word-Nuer-editable-version_edited.pdf",
+            "https://safeguardingsupporthub.org/sites/default/files/2020-12/Ethiopia%20Country%20Assessment%20report_May%202020_full.pdf"
+          ],
+          "file_path": "raw_guidelines\\files\\R45_1.html",
+          "text_path": "raw_guidelines\\extracted\\R45_1.txt"
+        },
+        {
+          "url": "https://reliefweb.int/attachments/a4eccb71-8d8d-4088-bc91-2c5fdade99d3/code_of_conduct_amharic.pdf",
+          "status": "downloaded_pdf",
+          "http_status": 200,
+          "bytes": 3969284,
+          "sha256": "5b5d2259ab2389ac8c5eafba4ddcb81c371abcaeb6fbd0521b9b9497c257b0df",
+          "page_count": 1,
+          "extracted_chars": 2177,
+          "file_path": "raw_guidelines\\files\\R45_att1.pdf",
+          "text_path": "raw_guidelines\\extracted\\R45_att1.txt"
+        },
+        {
+          "url": "https://reliefweb.int/attachments/4b40baae-2ba1-46fc-aeaf-bc92da025bc1/code_of_conduct_tigrigna.pdf",
+          "status": "request_error",
+          "error": "ConnectTimeout: "
+        },
+        {
+          "url": "https://reliefweb.int/attachments/9d001fd3-7761-4b1a-817f-1dda72ab44de/code_of_conduct_somali.pdf",
+          "status": "request_error",
+          "error": "ConnectTimeout: "
+        },
+        {
+          "url": "https://reliefweb.int/attachments/d80f1771-82a0-46e3-aa91-8c1fee8ca497/code_of_conduct_oromiffa.pdf",
+          "status": "downloaded_pdf",
+          "http_status": 200,
+          "bytes": 4245446,
+          "sha256": "ea38790be76054ea15619261cfc5bfdf217da58ed2667cb9c3ea577172e26e39",
+          "page_count": 1,
+          "extracted_chars": 2664,
+          "file_path": "raw_guidelines\\files\\R45_att4.pdf",
+          "text_path": "raw_guidelines\\extracted\\R45_att4.txt"
+        }
+      ]
+    },
+    {
+      "id": "R46",
+      "title": "UNHCR Egypt Refugee Protection & PSEA Multilingual Help Pages [Wrong Country]",
+      "primary_category": "C14",
+      "secondary_categories": "C1;C3",
+      "origin": "Imported",
+      "jurisdiction": "Egypt (NOT Ethiopia)",
+      "publisher": "UNHCR",
+      "year": "2026",
+      "languages": "AM;OM",
+      "license": "not stated",
+      "reliability_tier": "A",
+      "currency": "Current",
+      "suitability": "(iv) Not recommended",
+      "confidence": "HIGH",
+      "fetches": [],
+      "skip_reason": "excluded_not_recommended"
+    },
+    {
+      "id": "R47",
+      "title": "ILO Preventing Workplace Sexual Harassment: Guidance Material",
+      "primary_category": "C15",
+      "secondary_categories": "C2",
+      "origin": "Imported",
+      "jurisdiction": "Global",
+      "publisher": "International Labour Organization (ILO)",
+      "year": "2021",
+      "languages": "EN",
+      "license": "not stated",
+      "reliability_tier": "A",
+      "currency": "Current",
+      "suitability": "(ii) Chatbot KB",
+      "confidence": "MEDIUM",
+      "fetches": [
+        {
+          "url": "https://www.ilo.org/sites/default/files/wcmsp5/groups/public/@dgreports/@gender/documents/publication/wcms_814507.pdf",
+          "status": "downloaded_pdf",
+          "http_status": 200,
+          "bytes": 19491287,
+          "sha256": "a31e5c20cda38e2e29f223ca118d47de4bcccc898543683d158b65231750a220",
+          "page_count": 118,
+          "extracted_chars": 307794,
+          "file_path": "raw_guidelines\\files\\R47_1.pdf",
+          "text_path": "raw_guidelines\\extracted\\R47_1.txt"
+        }
+      ]
+    },
+    {
+      "id": "R48",
+      "title": "Ministry of Labor and Skills (MoLS) Ethiopia: EASE Social Assessment (Workplace Sexual Harassment)",
+      "primary_category": "C15",
+      "secondary_categories": "C1;C5",
+      "origin": "Local",
+      "jurisdiction": "Ethiopia",
+      "publisher": "Ministry of Labor and Skills (MoLS)",
+      "year": "2024",
+      "languages": "EN",
+      "license": "not stated",
+      "reliability_tier": "A",
+      "currency": "Current",
+      "suitability": "(iii) Reference only",
+      "confidence": "MEDIUM",
+      "fetches": [],
+      "skip_reason": "skipped_reference_only"
+    },
+    {
+      "id": "R49",
+      "title": "Essential Services Package for Women and Girls Subject to Violence (2015)",
+      "primary_category": "Other",
+      "secondary_categories": "C1;C2;C4;C6;C9",
+      "origin": "Imported",
+      "jurisdiction": "Global LMIC",
+      "publisher": "UN Women;UNFPA;WHO;UNDP;UNODC",
+      "year": "2015",
+      "languages": "EN;AR;ES;FR;MK;RU;VI;ZH;TH",
+      "license": "not stated",
+      "reliability_tier": "A",
+      "currency": "Possibly outdated",
+      "suitability": "(iii) Reference only",
+      "confidence": "HIGH",
+      "fetches": [],
+      "skip_reason": "skipped_reference_only"
+    }
+  ]
+}

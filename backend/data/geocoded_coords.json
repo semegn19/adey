@@ -1,0 +1,273 @@
+{
+  "facilities": {
+    "Abi Adi One-Stop Center": {
+      "lat": 13.62506,
+      "lng": 38.99866,
+      "source": "OpenStreetMap Node 12560793496 (Abiy Adi Health Center / Hospital)",
+      "display_name": "Abiy Adi Hospital / Health Center, Abiy Addi, Tigray"
+    },
+    "Adama One-Stop Center": {
+      "lat": 8.5491,
+      "lng": 39.276,
+      "source": "OpenStreetMap / Mapcarta (Adama Hospital Medical College)",
+      "display_name": "Adama Hospital Medical College, Adama, Oromia"
+    },
+    "Addis Ababa Police Commission - Women and Child Protection Units": {
+      "lat": 9.0419,
+      "lng": 38.7506,
+      "source": "OpenStreetMap Way 49991068 (Addis Ababa Police Commission HQ)",
+      "display_name": "Addis Ababa Police Commission HQ, Dejazmach Belay Zeleke Road, Arada, Addis Ababa"
+    },
+    "Adigrat General Hospital One-Stop Center": {
+      "lat": 14.268588,
+      "lng": 39.466336,
+      "source": "OpenStreetMap Nominatim",
+      "display_name": "Adigrat General Hospital, Adigrat, Tigray"
+    },
+    "Arba Minch Referral / General Hospital One-Stop Center": {
+      "lat": 6.028105,
+      "lng": 37.552413,
+      "source": "OpenStreetMap Nominatim",
+      "display_name": "Arba Minch General / Referral Hospital, Arba Minch, South Ethiopia"
+    },
+    "Arba Minch Referral Hospital One-Stop Center": {
+      "lat": 6.028105,
+      "lng": 37.552413,
+      "source": "OpenStreetMap Nominatim",
+      "display_name": "Arba Minch General / Referral Hospital, Arba Minch, South Ethiopia"
+    },
+    "Assosa Hospital One-Stop Center": {
+      "lat": 10.068422,
+      "lng": 34.544713,
+      "source": "OpenStreetMap Nominatim",
+      "display_name": "Assosa General Hospital, Assosa, Benishangul-Gumuz"
+    },
+    "Axum One-Stop Center": {
+      "lat": 14.1203,
+      "lng": 38.7285,
+      "source": "Mapcarta (St. Mary Hospital Axum)",
+      "display_name": "St. Mary's Hospital, Axum, Tigray"
+    },
+    "Ayder Referral Hospital One-Stop Center": {
+      "lat": 13.50977,
+      "lng": 39.46902,
+      "source": "Mapcarta (Ayder Comprehensive Specialized Hospital)",
+      "display_name": "Ayder Comprehensive Specialized Hospital, Mekelle, Tigray"
+    },
+    "Bahir Dar University Legal Aid Center": {
+      "lat": 11.571312,
+      "lng": 37.328944,
+      "source": "OpenStreetMap Nominatim",
+      "display_name": "Bahir Dar University, Bahir Dar, Amhara"
+    },
+    "Berhale Primary Hospital One-Stop Centre": {
+      "lat": 13.839912,
+      "lng": 40.006306,
+      "source": "OpenStreetMap Nominatim",
+      "display_name": "Berhale Primary Hospital, Berhale, Zone 2, Afar"
+    },
+    "Chiro Hospital GBV One-Stop Center": {
+      "lat": 9.0706,
+      "lng": 40.8667,
+      "source": "OpenStreetMap / Mapcarta (Chiro Hospital)",
+      "display_name": "Chiro Hospital, Chiro, West Hararghe, Oromia"
+    },
+    "Debre Berhan One-Stop Center": {
+      "lat": 9.678608,
+      "lng": 39.535133,
+      "source": "OpenStreetMap Nominatim (Debre Berhan Referral Hospital)",
+      "display_name": "Debre Berhan Comprehensive Specialized Hospital, Debre Berhan, North Shewa, Amhara"
+    },
+    "Dessie One-Stop Center": {
+      "lat": 11.1311,
+      "lng": 39.63607,
+      "source": "Mapcarta (Dessie Referral Hospital)",
+      "display_name": "Dessie Comprehensive Specialized Hospital, Dessie, Amhara"
+    },
+    "Dil Chora Hospital One-Stop Center": {
+      "lat": 9.58808,
+      "lng": 41.85952,
+      "source": "Mapcarta (Dil Chora Hospital)",
+      "display_name": "Dil Chora Referral Hospital, Dire Dawa"
+    },
+    "Dilla University Referral Hospital One-Stop Center": {
+      "lat": 6.421,
+      "lng": 38.2879,
+      "source": "Mapcarta / AddisMap",
+      "display_name": "Dilla University Referral Hospital, Dilla, Gedeo, South Ethiopia"
+    },
+    "Dubti General Hospital One-Stop Health Center": {
+      "lat": 11.72654,
+      "lng": 41.0944,
+      "source": "PLOS / Geo Facility Record (Dubti General Hospital)",
+      "display_name": "Dubti General Hospital, Dubti, Afar"
+    },
+    "Ethiopian Human Rights Commission (EHRC) Head Office": {
+      "lat": 9.0091,
+      "lng": 38.76479,
+      "source": "Mapcarta / Map.et (Sunshine Tower / Meskel Square-Hyatt Regency area)",
+      "display_name": "EHRC Head Office, Sunshine Tower No. 5, Bole Road near Meskel Square, Addis Ababa"
+    },
+    "Ethiopian Women Lawyers Association (EWLA) Head Office": {
+      "lat": 8.9961,
+      "lng": 38.7445,
+      "source": "OpenStreetMap / Mapcarta (Bulgaria Mikael landmark)",
+      "display_name": "EWLA Head Office area, Bulgaria Mazoria (behind Bulgaria St. Michael Church), Kirkos, Addis Ababa"
+    },
+    "FGAE Adama Clinic": {
+      "lat": 8.537873,
+      "lng": 39.253487,
+      "source": "OpenStreetMap Nominatim",
+      "display_name": "Family Guidance Association of Ethiopia (FGAE), Adama, Oromia"
+    },
+    "FGAE Jimma Clinic": {
+      "lat": 7.670481,
+      "lng": 36.836601,
+      "source": "OpenStreetMap Nominatim",
+      "display_name": "Family Guidance Association of Ethiopia (FGAE), Jimma, Oromia"
+    },
+    "Gambella General Hospital One-Stop Center": {
+      "lat": 8.242467,
+      "lng": 34.581122,
+      "source": "OpenStreetMap Nominatim",
+      "display_name": "Gambella General Hospital, Gambella"
+    },
+    "Gandhi Memorial Hospital One-Stop Center": {
+      "lat": 9.0153,
+      "lng": 38.7554,
+      "source": "OpenStreetMap Node 1110691820 / Way 50833478",
+      "display_name": "Gandhi Memorial Hospital, Ras Desta Damtew Street, Addis Ababa"
+    },
+    "Gode One-Stop Center": {
+      "lat": 5.959882,
+      "lng": 43.551324,
+      "source": "OpenStreetMap Nominatim (Gode Hospital)",
+      "display_name": "Gode General Hospital, Gode, Somali"
+    },
+    "Gondar University Hospital One-Stop Center": {
+      "lat": 12.616295,
+      "lng": 37.454688,
+      "source": "OpenStreetMap Nominatim",
+      "display_name": "University of Gondar Comprehensive Specialized Hospital, Gondar, Amhara"
+    },
+    "Hawassa Referral Hospital One-Stop Center": {
+      "lat": 7.027434,
+      "lng": 38.465564,
+      "source": "Hakiminfo (Hawassa University Comprehensive Specialized Hospital)",
+      "display_name": "Hawassa University Referral Hospital, Hawassa, Sidama"
+    },
+    "International Organization for Migration (IOM) Ethiopia Special Liaison Office": {
+      "lat": 9.01082,
+      "lng": 38.76787,
+      "source": "OpenStreetMap Way 193060373 (Ziquala Complex / YeMez Building area)",
+      "display_name": "IOM Ethiopia SLO, YeMez Building behind Zequala Building, Kirkos Woreda 8, Addis Ababa"
+    },
+    "Jimma University Specialized Hospital One-Stop Center": {
+      "lat": 7.6734,
+      "lng": 36.8344,
+      "source": "OpenStreetMap / Mapcarta (Jimma University Medical Center)",
+      "display_name": "Jimma University Medical Center, Jimma, Oromia"
+    },
+    "Karamara General Hospital One-Stop Center for Gender-Based Violence Response": {
+      "lat": 9.359583,
+      "lng": 42.801194,
+      "source": "OpenStreetMap Nominatim",
+      "display_name": "Karamara General Hospital, Jigjiga, Somali"
+    },
+    "Lalibela Hospital One-Stop Center": {
+      "lat": 12.039654,
+      "lng": 39.053269,
+      "source": "OpenStreetMap Nominatim",
+      "display_name": "Lalibela Hospital, Lalibela, North Wollo, Amhara"
+    },
+    "MSI Ethiopia Reproductive Choices Support Office": {
+      "lat": 8.99582,
+      "lng": 38.75845,
+      "source": "GeoView (MSI Ethiopia / Marie Stopes Kirkos)",
+      "display_name": "MSI Ethiopia Reproductive Choices, Kirkos Sub-City, Woreda 02, House No. 174, Addis Ababa"
+    },
+    "Maychew One-Stop Center": {
+      "lat": 12.779912,
+      "lng": 39.541499,
+      "source": "OpenStreetMap Nominatim (Lemlem Karl Hospital)",
+      "display_name": "Lemlem Karl General Hospital, Maychew, Tigray"
+    },
+    "Mekelle Hospital One-Stop Center": {
+      "lat": 13.499747,
+      "lng": 39.48378,
+      "source": "OpenStreetMap Nominatim",
+      "display_name": "Mekelle Hospital, Mekelle, Tigray"
+    },
+    "Menelik II Referral Hospital One-Stop Center": {
+      "lat": 9.038586,
+      "lng": 38.773056,
+      "source": "OpenStreetMap Nominatim",
+      "display_name": "Menelik II Referral Hospital, Russia Avenue, Yeka, Addis Ababa"
+    },
+    "Metema Hospital One-Stop Center": {
+      "lat": 12.775758,
+      "lng": 36.412666,
+      "source": "OpenStreetMap Nominatim",
+      "display_name": "Metema Hospital, Metema Yohannes, West Gondar, Amhara"
+    },
+    "Ministry of Justice - Women and Crosscutting Directorate": {
+      "lat": 9.010466,
+      "lng": 38.771232,
+      "source": "AddisMap / GeoView",
+      "display_name": "FDRE Ministry of Justice, Jomo Kenyatta Avenue (in front of Bambis), Kirkos, Addis Ababa"
+    },
+    "Nekemte Hospital One-Stop Center": {
+      "lat": 9.082396,
+      "lng": 36.552611,
+      "source": "OpenStreetMap Nominatim",
+      "display_name": "Nekemte Specialized Hospital, Nekemte, Oromia"
+    },
+    "Shire One-Stop Center": {
+      "lat": 14.114155,
+      "lng": 38.303933,
+      "source": "OpenStreetMap Nominatim / Mapcarta (Suhul Referral Hospital)",
+      "display_name": "Suhul General / Referral Hospital, Shire Indasilassie, Tigray"
+    },
+    "St. Paul's Hospital Millennium Medical College One-Stop Center": {
+      "lat": 9.048834,
+      "lng": 38.728577,
+      "source": "OpenStreetMap Nominatim",
+      "display_name": "St. Paul's Hospital Millennium Medical College, Swaziland Street, Gullele, Addis Ababa"
+    },
+    "Tirunesh Beijing General Hospital One-Stop Center": {
+      "lat": 8.8775,
+      "lng": 38.7896,
+      "source": "Mapcarta / Mindat",
+      "display_name": "Tirunesh Beijing General Hospital, Akaki Kality, Addis Ababa"
+    },
+    "UNHCR Ethiopia Urban GBV Protection and Case Management (Addis Ababa)": {
+      "lat": 8.99275,
+      "lng": 38.78326,
+      "source": "GeoView / Mapcarta (UNHCR Representation Ethiopia)",
+      "display_name": "UNHCR Representation Ethiopia, Ethio-Chinese Friendship Road House No. 179B, Kirkos Woreda 03, Addis Ababa"
+    },
+    "Wag Himra Zone One-Stop Center": {
+      "lat": 12.620971,
+      "lng": 39.033662,
+      "source": "OpenStreetMap Nominatim (Tefera Hailu Memorial Hospital)",
+      "display_name": "Tefera Hailu Memorial Hospital, Sekota, Wag Himra, Amhara"
+    },
+    "Wolaita Sodo University Hospital One-Stop Center": {
+      "lat": 6.8586,
+      "lng": 37.7783,
+      "source": "Mapcarta (Wolaita Sodo University Teaching Referral Hospital)",
+      "display_name": "Wolaita Sodo University Teaching and Referral Hospital, Otona, Wolaita Sodo, South Ethiopia"
+    },
+    "Woldia Hospital One-Stop Center": {
+      "lat": 11.832672,
+      "lng": 39.599862,
+      "source": "OpenStreetMap Nominatim",
+      "display_name": "Woldia Comprehensive Specialized Hospital, Woldia, North Wollo, Amhara"
+    }
+  },
+  "cities": {},
+  "_meta": {
+    "policy": "exact_facility_only_no_city_center_approximation",
+    "previous_city_count": 36
+  }
+}

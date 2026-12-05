@@ -1,0 +1,20 @@
+{
+  "generated_at": "2026-12-03T22:11:42.071904+00:00",
+  "total_chunks": 279,
+  "unique_sources": 69,
+  "by_tier": {
+    "curated_metadata": 198,
+    "curated_override": 3,
+    "curated_playbook": 70,
+    "verified_directory": 8
+  },
+  "by_lang": {
+    "am": 57,
+    "en": 69,
+    "om": 51,
+    "so": 51,
+    "ti": 51
+  },
+  "output_file": "data\\rag\\corpus_chunks.jsonl",
+  "size_bytes": 321767
+}
