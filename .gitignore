@@ -1,0 +1,11 @@
+# Non-Next.js static prototype in /frontend/
+/frontend/.github/
+/frontend/.openai/
+/frontend/dist/
+/frontend/docs/
+/frontend/scripts/
+/frontend/server/
+/frontend/tests/
+/frontend/.gitignore
+/frontend/package.json
+/frontend/README.md
